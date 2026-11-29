@@ -1,5 +1,32 @@
 # Workout Log
 
+## 2026-11-29 — ME Upper (Flat Bench — MAX ATTEMPT)
+
+**Feel:** —
+**Notes:** Upper day, alternating off Friday's sumo. **Real max attempt.** Flat bench is the stalest upper lift — 225 on 10/3, 57 days ago — while floor press (205x3), pin press (205x3), close-grip (195x3) and strict OHP (130x3) have all moved since. Aim **235**.
+
+Timing: the deload is due next week. Testing bench now means the post-deload speed wave resets off a current number.
+
+First day of the block (11/28 was rest) — lower tomorrow (11/30), rest 12/1. Safety arms just below chest height. Small jumps from 215 up. Keep Valsalva moderate; stop at form breakdown.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Bench Press (work up to a max single) | Ramp → top single | 45 / 95 / 135 / 165 / 185 / 205 / 225 / **235** | Push past 225 (10/3). Small jumps at the top |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
+| DB Incline Press | 4 x 10–12 | 35 lb DBs | Different angle from the ME lift |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Adjust to feel after the rows |
+| Cross-Body Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Across the chest |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-11-28 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day after 11/25 and 11/27.
+
+---
+
 ## 2026-11-27 — ME Lower (Sumo Deadlift — MAX TEST) ✓
 
 **Feel:** —
