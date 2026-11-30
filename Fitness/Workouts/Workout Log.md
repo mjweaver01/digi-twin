@@ -1,6 +1,26 @@
 # Workout Log
 
-## 2026-11-29 — ME Upper (Flat Bench — MAX ATTEMPT)
+## 2026-11-30 — DE Lower (Wave 2 of 3 — 55%)
+
+**Feel:** —
+**Notes:** Lower day, alternating off yesterday's bench. Wave position 2 of 3 = 55%. Box squats 170 (55% of 305), speed deadlifts 190 (55% of 345). Straight weight, no bands. Wide stance (11/22 was normal). **Bar speed governs.**
+
+Second day of the block — rest tomorrow (12/1), then deload week. Accessories picked by longest gap; nothing repeats from 11/27 or 11/29.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Box Squats — wide stance | 10–12 x 2 | **170 lbs** | 55% of 305. Sit back, pause, explode up. 45–60s rest |
+| Speed Deadlifts | 6–8 x 1 | **190 lbs** | 55% of 345. Full reset each rep, explosive pull. 45–60s rest |
+| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven, snap the hips |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW or weighted | Vertical pull |
+| DB Curls | 3 x 10–12 | 25–35 lb DBs | Supinated |
+| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Toes-to-Bar | 3 x 10–15 | BW | Full ROM |
+
+---
+
+## 2026-11-29 — ME Upper (Flat Bench — MAX ATTEMPT) ✓
 
 **Feel:** —
 **Notes:** Upper day, alternating off Friday's sumo. **Real max attempt.** Flat bench is the stalest upper lift — 225 on 10/3, 57 days ago — while floor press (205x3), pin press (205x3), close-grip (195x3) and strict OHP (130x3) have all moved since. Aim **235**.
@@ -11,7 +31,7 @@ First day of the block (11/28 was rest) — lower tomorrow (11/30), rest 12/1. S
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Bench Press (work up to a max single) | Ramp → top single | 45 / 95 / 135 / 165 / 185 / 205 / 225 / **235** | Push past 225 (10/3). Small jumps at the top |
+| Bench Press (work up to a max single) | Ramp → top single | 45 / 95 / 135 / 165 / 185 / 205 / **225 ✓** / 235 ✗ | Matched the 225 PR (10/3). 235 missed — too heavy |
 | Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
 | DB Incline Press | 4 x 10–12 | 35 lb DBs | Different angle from the ME lift |
 | EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Adjust to feel after the rows |
