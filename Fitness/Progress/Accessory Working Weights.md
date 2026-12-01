@@ -35,23 +35,23 @@ status: current
 
 The speed wave is a **3-session pendulum** — 50% → 55% → 60% of the current max, then reset to 50% and recalculate off any new PRs. **Position advances per DE session of that type, not per calendar week.** Upper and lower run independent waves.
 
-| Wave position | Speed Bench (of **225**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
+| Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
-| **1** — 50% | **115** | **155** | **175** |
-| **2** — 55% | **125** | **170** | **190** |
-| **3** — 60% | **135** | **185** | **205** |
+| **1** — 50% | **120** | **155** | **175** |
+| **2** — 55% | **130** | **170** | **190** |
+| **3** — 60% | **140** | **185** | **205** |
 | → reset | recalc off new bench | recalc off new box squat | recalc off new DL |
 
-*All recalculated off tested maxes: bench 225 (10/3), box squat 305 (10/19), conventional deadlift 345 (11/3).*
+*All recalculated off tested maxes: bench 235 (11/30), box squat 305 (10/19), conventional deadlift 345 (11/3).*
 
 ### Current position
 
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
-| **DE Upper** | 2026-11-25 | 2 of 3 (125) | **3 of 3 — 135** |
+| **DE Upper** | 2026-11-25 | 2 of 3 (125) | **Deload next**, then **reset off 235 → 120** |
 | **DE Lower** | 2026-11-30 | 2 of 3 — 170 / 190 | **Deload next**, then 3 of 3 — 185 / 205 |
 
-✅ **All three speed lifts run off tested maxes** — bench 225 (10/3), box squat 305 (10/19), conventional deadlift 345 (11/3). No estimates in the wave.
+✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), conventional deadlift 345 (11/3). No estimates in the wave.
 
 ### EZ Bar
 **EZ bar = 15.5 lbs** (confirmed 2026-09-03). Loadable in 5 lb pairs (2.5s if available), so achievable totals are 15.5 / 25.5 / 35.5 / 45.5 / 55.5 / 65.5 …
@@ -85,7 +85,7 @@ Use these when a movement isn't in the table yet. Percentages are of the relevan
 
 | Movement type | % of main lift | Reference lift |
 |---|---|---|
-| Barbell Row (8–12) | 60–70% | Bench (225) |
+| Barbell Row (8–12) | 60–70% | Bench (235) |
 | RDL / Stiff-Leg (8–10) | 55–65% | Conventional DL (325) |
 | Good Morning (8–10) | 30–40% | Conventional DL |
 | Overhead Press (3–5) | 55–65% | Bench |

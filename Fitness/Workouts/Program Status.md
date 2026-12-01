@@ -18,14 +18,14 @@ status: current
 
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
-| **DE Upper** | 2026-11-25 | 2 of 3 — 125 | **3 of 3 — 135** |
+| **DE Upper** | 2026-11-25 | 2 of 3 — 125 | **Deload next**, then **reset off 235 → 1 of 3 — 120** |
 | **DE Lower** | 2026-11-30 | 2 of 3 — 170 / 190 | **Deload next**, then 3 of 3 — 185 / 205 |
 
-| Wave position | Speed Bench (of **225**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
+| Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
-| 1 — 50% | **115** | **155** | **175** |
-| 2 — 55% | **125** | **170** | **190** |
-| 3 — 60% | **135** | **185** | **205** |
+| 1 — 50% | **120** | **155** | **175** |
+| 2 — 55% | **130** | **170** | **190** |
+| 3 — 60% | **140** | **185** | **205** |
 
 **Straight weight — no bands.** Mike dislikes banded barbell work. Bar speed is the governor: when speed visibly drops, the set is over.
 
@@ -39,7 +39,8 @@ status: current
 
 | Date | Variation | Result |
 |---|---|---|
-| 2026-11-29 | Flat Bench | **225** (matched PR) — 235 missed |
+| 2026-11-30 | Flat Bench (retest) | **235 PR** |
+| 2026-11-29 | Flat Bench | 225 (matched PR) — 235 missed |
 | 2026-11-20 | Overhead Press (strict) | **130x3 strict PR** |
 | 2026-11-12 | **Pin Press** ⭐ | **205x3 PR** |
 | 2026-11-06 | Close-Grip Bench | **195x3 PR** |
@@ -91,7 +92,7 @@ status: current
 | Last deload | **2026-10-21 → 10-26** (planned). 4 light/moderate sessions, no max attempts. Back to full training 10/28 |
 | Before that | 2026-09-15 → 09-17 (Cincinnati trip) |
 | Prior | None since restarting 2026-06-04 |
-| Guideline | Light week every ~6 weeks of hard training, or when Feel trends ≤ 5. **Next due ~early December** — first stall signal showed up 11/29 (bench matched 225, missed 235) |
+| Guideline | Light week every ~6 weeks of hard training, or when Feel trends ≤ 5. **Next due ~early December** — bench stalled 11/29 then hit 235 on 11/30, but two max attempts on back-to-back days is extra fatigue; deload starts 12/2 |
 
 **Deload: 2026-10-21 → 10-26.** Seven PRs in 17 days before it (bench 225, front squat 200x3, incline 185, paused squat 225x3, Larsen 185x3, box squat 305 — plus deficit 275x3 just before). No max attempts that week. Shifted a day: moderate upper 10/25, moderate lower 10/26, rest 10/27, resume normal rotation 10/28.
 

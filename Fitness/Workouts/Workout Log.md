@@ -1,9 +1,9 @@
 # Workout Log
 
-## 2026-11-30 — DE Lower (Wave 2 of 3 — 55%)
+## 2026-11-30 — DE Lower (Wave 2 of 3 — 55%) + Bench Retest ✓
 
 **Feel:** —
-**Notes:** Lower day, alternating off yesterday's bench. Wave position 2 of 3 = 55%. Box squats 170 (55% of 305), speed deadlifts 190 (55% of 345). Straight weight, no bands. Wide stance (11/22 was normal). **Bar speed governs.**
+**Notes:** Completed — everything hit. **Also retested bench 1RM after the lower work: 235 PR** (missed it the day before). Lower day, alternating off yesterday's bench. Wave position 2 of 3 = 55%. Box squats 170 (55% of 305), speed deadlifts 190 (55% of 345). Straight weight, no bands. Wide stance (11/22 was normal). **Bar speed governs.**
 
 Second day of the block — rest tomorrow (12/1), then deload week. Accessories picked by longest gap; nothing repeats from 11/27 or 11/29.
 
@@ -17,6 +17,7 @@ Second day of the block — rest tomorrow (12/1), then deload week. Accessories 
 | Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 | Toes-to-Bar | 3 x 10–15 | BW | Full ROM |
+| **Bench Press — 1RM retest** | Ramp → top single | **235 (PR)** | ✓ +10 over 225 (10/3). Missed it 11/29, made it 11/30. Recalibrates the speed bench wave |
 
 ---
 
