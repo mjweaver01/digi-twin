@@ -1,5 +1,31 @@
 # Workout Log
 
+## 2026-12-02 — DELOAD — Upper (light)
+
+**Feel:** —
+**Notes:** **Deload week, day 1.** Fewer sets, nothing heavy, no grinding. Comes after a run of PRs since the October deload (deadlift 345, sumo 315, deficit 290x3, floor 205x3, pin 205x3, Anderson 235x3, strict OHP 130x3, bench 235) plus two bench max attempts on back-to-back days. Every set should feel easy — stop any set that gets hard.
+
+Speed bench at 50% of the new 235 but 6 sets instead of 9. Accessories cut to 2–3 sets.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Bench Press | 6 x 3 | **120 lbs** | 50% of 235. Rotate grip: 2 close / 2 medium / 2 wide. Crisp, fast |
+| Lawnmowers | 3 x 10 | 35 lb DB | Single-arm |
+| Arnold Press | 2 x 10 | 35 lb DBs | Easy |
+| Rolling DB Tricep Extensions | 2 x 10 | 25 lb DBs | Light |
+| EZ Bar Curls | 2 x 10–12 | **25/side (65.5)** | |
+| Cross-Body Hammer Curls | 2 x 12 | 25–35 lb DBs | |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-01 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day after 11/29–11/30. Deload week starts tomorrow.
+
+---
+
 ## 2026-11-30 — DE Lower (Wave 2 of 3 — 55%) + Bench Retest ✓
 
 **Feel:** —

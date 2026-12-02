@@ -89,6 +89,7 @@ status: current
 
 | Field | Value |
 |---|---|
+| Current deload | **2026-12-02 → 12-07** — light upper 12/2, light lower 12/3, rest 12/4, moderate upper 12/5, moderate lower 12/6, rest 12/7. Resume normal rotation 12/8 |
 | Last deload | **2026-10-21 → 10-26** (planned). 4 light/moderate sessions, no max attempts. Back to full training 10/28 |
 | Before that | 2026-09-15 → 09-17 (Cincinnati trip) |
 | Prior | None since restarting 2026-06-04 |
