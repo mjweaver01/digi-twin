@@ -1,5 +1,24 @@
 # Workout Log
 
+## 2026-12-03 — DELOAD — Lower (light) + Yard Work
+
+**Feel:** —
+**Notes:** **Deload week, day 2.** Raking leaves for ~1 hour, so everything the raking already covers is cut. Speed work stays below normal Wave 1 with fewer sets. Rest tomorrow (12/4).
+
+**Cut because raking covers it:** KB swings (repeated hip hinging), the pulling accessory (lats / upper back / grip from the raking pull), hammer curls (grip, forearms, brachioradialis), and core (an hour of bracing and trunk rotation).
+
+**Kept because raking doesn't touch it:** squatting, explosive barbell pulling, and the biceps.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Box Squats | 8 x 2 | **145 lbs** | ~47% of 305. Sit back, pause, explode. 45–60s rest |
+| Speed Deadlifts | 5 x 1 | **165 lbs** | ~48% of 345. Full reset each rep |
+| DB Curls | 2 x 10–12 | 25–35 lb DBs | |
+| Band Pull-Aparts / Face Pulls | 2 x 20 | Band | Rear delts — raking pulls forward, this balances it |
+| Raking leaves | ~1 hour | — | Covers hinge, pull, grip, and trunk work |
+
+---
+
 ## 2026-12-02 — DELOAD — Upper (light)
 
 **Feel:** —
