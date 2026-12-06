@@ -1,5 +1,22 @@
 # Workout Log
 
+## 2026-12-06 — DELOAD — Lower (moderate)
+
+**Feel:** —
+**Notes:** **Deload week, final session.** A few heavier triples to keep the squat groove sharp, but **no max attempt**. Box squat at ~70% of 305 — 3 crisp sets, then stop. Accessories at 2–3 sets. Rest tomorrow (12/7); normal training resumes 12/8.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Box Squat | Warm-up → 3 x 3 | 45 / 135 / 185 / **215 x3 x3** | ~70% of 305. Sit back, pause, explode. Every rep fast — no grinding |
+| KB Swings | 2 x 15 | 35 lb KB | Hip-driven |
+| Barbell Rows — Supinated | 3 x 10 | **135 lbs** | One step lighter than normal |
+| EZ Bar Curls | 2 x 10–12 | **25/side (65.5)** | |
+| Cross-Body Hammer Curls | 2 x 12 | 25–35 lb DBs | |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Toes-to-Bar | 2 x 10 | BW | |
+
+---
+
 ## 2026-12-05 — DELOAD — Upper (moderate)
 
 **Feel:** —
