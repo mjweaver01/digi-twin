@@ -48,8 +48,8 @@ The speed wave is a **3-session pendulum** — 50% → 55% → 60% of the curren
 
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
-| **DE Upper** | 2026-11-25 | 2 of 3 (125) | **Deload next**, then **reset off 235 → 120** |
-| **DE Lower** | 2026-11-30 | 2 of 3 — 170 / 190 | **Deload next**, then 3 of 3 — 185 / 205 |
+| **DE Upper** | 2026-12-08 | 1 of 3 (120) | **2 of 3 — 130** |
+| **DE Lower** | 2026-11-30 (pre-deload) | 2 of 3 (170 / 190) | **Reset → Wave 1 — 155 / 175** |
 
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), conventional deadlift 345 (11/3). No estimates in the wave.
 

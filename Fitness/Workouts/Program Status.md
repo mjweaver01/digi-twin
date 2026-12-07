@@ -18,8 +18,8 @@ status: current
 
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
-| **DE Upper** | 2026-11-25 | 2 of 3 — 125 | **Deload next**, then **reset off 235 → 1 of 3 — 120** |
-| **DE Lower** | 2026-11-30 | 2 of 3 — 170 / 190 | **Deload next**, then 3 of 3 — 185 / 205 |
+| **DE Upper** | 2026-12-08 | 1 of 3 — 120 (first off 235, post-deload) | **2 of 3 — 130** |
+| **DE Lower** | 2026-11-30 (pre-deload) | 2 of 3 — 170 / 190 | **Reset → 1 of 3 — 155 / 175** |
 
 | Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
@@ -89,11 +89,11 @@ status: current
 
 | Field | Value |
 |---|---|
-| Current deload | **2026-12-02 → 12-07** — light upper 12/2, light lower 12/3, rest 12/4, moderate upper 12/5, moderate lower 12/6, rest 12/7. Resume normal rotation 12/8 |
-| Last deload | **2026-10-21 → 10-26** (planned). 4 light/moderate sessions, no max attempts. Back to full training 10/28 |
-| Before that | 2026-09-15 → 09-17 (Cincinnati trip) |
+| Last deload | **2026-12-02 → 12-07** — 4 light/moderate sessions (one cut short for yard work), no max attempts. Back to full training 12/8 |
+| Before that | **2026-10-21 → 10-26** (planned) |
+| Earlier | 2026-09-15 → 09-17 (Cincinnati trip) |
 | Prior | None since restarting 2026-06-04 |
-| Guideline | Light week every ~6 weeks of hard training, or when Feel trends ≤ 5. **Next due ~early December** — bench stalled 11/29 then hit 235 on 11/30, but two max attempts on back-to-back days is extra fatigue; deload starts 12/2 |
+| Guideline | Light week every ~6 weeks of hard training, or when Feel trends ≤ 5. **Next due ~mid-January 2027** |
 
 **Deload: 2026-10-21 → 10-26.** Seven PRs in 17 days before it (bench 225, front squat 200x3, incline 185, paused squat 225x3, Larsen 185x3, box squat 305 — plus deficit 275x3 just before). No max attempts that week. Shifted a day: moderate upper 10/25, moderate lower 10/26, rest 10/27, resume normal rotation 10/28.
 

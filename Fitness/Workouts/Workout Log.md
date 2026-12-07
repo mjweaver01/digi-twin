@@ -1,5 +1,31 @@
 # Workout Log
 
+## 2026-12-08 — DE Upper (Wave 1 of 3 — 50%, new cycle)
+
+**Feel:** —
+**Notes:** **First session back after the deload.** Upper day, alternating off Sunday's lower. New wave — first speed bench off the **235** PR: position 1 of 3 = 50% ≈ **120**. Straight weight, no bands. Rotate grip close/medium/wide, 3 sets each. **Bar speed governs** — after a deload it should feel fast.
+
+Full volume is back: 9 sets of speed bench, 3–4 sets on accessories. Accessories picked by longest gap; nothing repeats from 12/5 or 12/6.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Bench Press | 9 x 3 | **120 lbs** | 50% of 235. Rotate grip: 3 close / 3 medium / 3 wide. 45–60s rest |
+| Lawnmowers | 4 x 10 | 35 lb DB | Single-arm, brace hard |
+| Flat DB Press | 4 x 10–12 | 35 lb DBs | Chest |
+| JM Press | 3 x 8–10 | **25/side (65.5)** | Bar to throat, elbows forward |
+| DB Curls | 3 x 10–12 | 25–35 lb DBs | Supinated |
+| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-07 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day — end of the deload week.
+
+---
+
 ## 2026-12-06 — DELOAD — Lower (moderate)
 
 **Feel:** —
