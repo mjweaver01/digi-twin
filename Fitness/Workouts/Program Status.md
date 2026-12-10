@@ -39,6 +39,7 @@ status: current
 
 | Date | Variation | Result |
 |---|---|---|
+| 2026-12-11 | Incline (30°) | *planned — heavy triple, 170x3* |
 | 2026-11-30 | Flat Bench (retest) | **235 PR** |
 | 2026-11-29 | Flat Bench | 225 (matched PR) — 235 missed |
 | 2026-11-20 | Overhead Press (strict) | **130x3 strict PR** |

@@ -1,6 +1,40 @@
 # Workout Log
 
-## 2026-12-08 — DE Upper (Wave 1 of 3 — 50%, new cycle)
+## 2026-12-11 — ME Upper (Incline Bench)
+
+**Feel:** —
+**Notes:** Upper day — planned lower (12/9) skipped after two days off (eye procedure on 12/9, company on 12/10). Last lower was 12/6, so **next session should be lower.**
+
+⚠️ **Eye procedure on 12/9.** Many eye procedures come with a no-heavy-lifting / no-straining window. Confirm clearance before going heavy. If there's any restriction or doubt, skip the incline triple and do only the accessories at moderate effort — no breath-holding, no grinding.
+
+ME rotation → **incline**, the stalest upper variation (185 single on 10/9, 63 days ago, 30°). Running it as a **heavy triple, not a max single** — triples build more size, and it keeps the strain down a few days after the procedure. A triple off a 185 single lands around 170. Aim **170x3**, every rep clean.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Incline Bench Press (heavy triple — no max) | Ramp → top triple | 45 / 95 / 135 / 155 / **170 x3** | **30°**. Stop if a rep grinds. Skip entirely if not cleared to lift |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull |
+| Arnold Press | 4 x 10–12 | 35 lb DBs | Delts |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Across the chest |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-10 — Rest Day
+
+**Feel:** —
+**Notes:** No workout — had company.
+
+---
+
+## 2026-12-09 — Rest Day
+
+**Feel:** —
+**Notes:** No workout — stressful day and an eye procedure at the eye doctor. Planned DE Lower skipped.
+
+---
+
+## 2026-12-08 — DE Upper (Wave 1 of 3 — 50%, new cycle) ✓
 
 **Feel:** —
 **Notes:** **First session back after the deload.** Upper day, alternating off Sunday's lower. New wave — first speed bench off the **235** PR: position 1 of 3 = 50% ≈ **120**. Straight weight, no bands. Rotate grip close/medium/wide, 3 sets each. **Bar speed governs** — after a deload it should feel fast.
