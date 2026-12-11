@@ -19,7 +19,7 @@ status: current
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
 | **DE Upper** | 2026-12-08 | 1 of 3 — 120 (first off 235, post-deload) | **2 of 3 — 130** |
-| **DE Lower** | 2026-11-30 (pre-deload) | 2 of 3 — 170 / 190 | **Reset → 1 of 3 — 155 / 175** |
+| **DE Lower** | 2026-12-12 | 1 of 3 — box 155 (speed deads skipped — bruised shin) | **2 of 3 — 170 / 190** (deads only once shin is pain-free) |
 
 | Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
@@ -39,7 +39,7 @@ status: current
 
 | Date | Variation | Result |
 |---|---|---|
-| 2026-12-11 | Incline (30°) | *planned — heavy triple, 170x3* |
+| 2026-12-11 | Incline (30°) | **185x3 and 205x1 — both PRs** |
 | 2026-11-30 | Flat Bench (retest) | **235 PR** |
 | 2026-11-29 | Flat Bench | 225 (matched PR) — 235 missed |
 | 2026-11-20 | Overhead Press (strict) | **130x3 strict PR** |

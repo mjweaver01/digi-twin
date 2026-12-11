@@ -17,7 +17,7 @@ status: current
 | Lift | PR | Date |
 |---|---|---|
 | Bench Press | 235 | 2026-11-30 |
-| Incline Bench | 185 (30°) | 2026-10-09 |
+| Incline Bench | 205 (30°); triple 185x3 | 2026-12-11 |
 | Floor Press | 205x3 | 2026-10-31 |
 | Box Squat | 305 | 2026-10-19 |
 | Conventional Deadlift | 345 | 2026-11-03 |
@@ -37,6 +37,7 @@ status: current
 
 | Date | Lift | Weight | Notes |
 |---|---|---|---|
+| 2026-12-11 | Incline Bench | 205 / 185x3 | Single +20 over 185 (10/9); first logged incline triple. Both at 30° |
 | 2026-11-30 | Bench Press | 235 | +10 over 225 (10/3). Missed 235 on 11/29, made it next day. Recalibrates speed bench |
 | 2026-11-27 | Sumo Deadlift | 315 | +10 over 305 (9/12). ~91% of conventional (345) |
 | 2026-11-20 | Overhead Press (strict) | 130x3 | First strict triple above 125 — no leg drive. Strict single still 135 (9/27) |

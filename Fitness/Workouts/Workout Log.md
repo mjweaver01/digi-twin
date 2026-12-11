@@ -1,6 +1,28 @@
 # Workout Log
 
-## 2026-12-11 — ME Upper (Incline Bench)
+## 2026-12-12 — DE Lower (Wave 1 of 3 — 50%) — shin-safe
+
+**Feel:** —
+**Notes:** Lower day, alternating off yesterday's incline. First lower since 12/6. **Shin bruised 12/11** (missed the J-hook, bailed the bar) — **no deadlift variations** until it's pain-free, since the bar drags along the shins. Speed deadlifts dropped; nothing else touches the shin.
+
+Box squats restart the lower wave after the deload: position 1 of 3 = 50% of 305 ≈ **155**. Straight weight, no bands. Normal stance (11/30 was wide). **Bar speed governs.** Safety arms set ~1" below the box on every set.
+
+Second day of the block — rest tomorrow (12/13).
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Box Squats — normal stance | 10–12 x 2 | **155 lbs** | 50% of 305. Sit back, pause, explode up. 45–60s rest |
+| ~~Speed Deadlifts~~ | — | — | ⛔ Skipped — bruised shin, bar contact |
+| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven. Bell travels between the legs, clear of the shins |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
+| DB Curls | 3 x 10–12 | 25–35 lb DBs | Adjust to feel after the rows |
+| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Toes-to-Bar | 3 x 10–15 | BW | Full ROM |
+
+---
+
+## 2026-12-11 — ME Upper (Incline Bench) ✓
 
 **Feel:** —
 **Notes:** Upper day — planned lower (12/9) skipped after two days off (eye procedure on 12/9, company on 12/10). Last lower was 12/6, so **next session should be lower.**
@@ -11,7 +33,7 @@ ME rotation → **incline**, the stalest upper variation (185 single on 10/9, 63
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Incline Bench Press (heavy triple — no max) | Ramp → top triple | 45 / 95 / 135 / 155 / **170 x3** | **30°**. Stop if a rep grinds. Skip entirely if not cleared to lift |
+| Incline Bench Press | Ramp → top triple, then single | 45 / 95 / 135 / 155 / 170 / **185 x3 (PR)** → **205 x1 (PR)** | ✓ **30°**. Triple +15 over target; single +20 over 185 (10/9) |
 | Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull |
 | Arnold Press | 4 x 10–12 | 35 lb DBs | Delts |
 | EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
