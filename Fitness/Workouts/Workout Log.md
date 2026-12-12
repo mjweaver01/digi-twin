@@ -27,7 +27,7 @@ Second day of the block — rest tomorrow (12/13).
 **Feel:** —
 **Notes:** Upper day — planned lower (12/9) skipped after two days off (eye procedure on 12/9, company on 12/10). Last lower was 12/6, so **next session should be lower.**
 
-⚠️ **Eye procedure on 12/9.** Many eye procedures come with a no-heavy-lifting / no-straining window. Confirm clearance before going heavy. If there's any restriction or doubt, skip the incline triple and do only the accessories at moderate effort — no breath-holding, no grinding.
+Eye procedure on 12/9 — confirmed **no lifting restrictions**.
 
 ME rotation → **incline**, the stalest upper variation (185 single on 10/9, 63 days ago, 30°). Running it as a **heavy triple, not a max single** — triples build more size, and it keeps the strain down a few days after the procedure. A triple off a 185 single lands around 170. Aim **170x3**, every rep clean.
 
