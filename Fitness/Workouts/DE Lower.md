@@ -54,6 +54,6 @@ Things that look like different exercises but do the same job. Never stack these
 *(Anti-movement core — dead bugs, Pallof, planks — was a July 2026 accommodation for a thoracic injury. Mike is healthy; default back to loaded flexion.)*
 
 ### ⛔ Do not program
-Banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts — Mike dislikes these.
+Banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts — Mike dislikes these. Bands on the barbell are optional, never mandatory.
 
 **Rest:** 45–60s on speed sets, 60–90s on accessories

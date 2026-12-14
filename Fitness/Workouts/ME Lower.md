@@ -62,6 +62,6 @@ Things that look like different exercises but do the same job. Never stack these
 - **Trunk** — carries, planks, dead bugs, Pallof. One block only.
 
 ### ⛔ Do not program
-Banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts — Mike dislikes these.
+Banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts — Mike dislikes these. Bands on the barbell are optional, never mandatory.
 
 **Rest:** 3–5 min on ME sets, 60–90s on accessories

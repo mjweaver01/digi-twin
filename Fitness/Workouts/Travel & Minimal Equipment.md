@@ -71,4 +71,4 @@ No equipment beyond what you packed. Keep rest short, chase the pump, don't pret
 Resume the normal rotation at the wave position you left off — **do not restart the wave** and do not try to "make up" missed sessions. If you were away 4+ days, the first session back should be a DE day rather than a max attempt: the break blunts technical sharpness before it touches strength, and a max on a rusty groove is how form breaks down.
 
 ## ⛔ Do not program
-Bulgarian split squats · banded leg curls · Nordic curls · slider curls · back raises · farmer's & suitcase carries · preacher curls · hanging leg raises (when toes-to-bar is possible) — Mike dislikes these.
+Banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts — Mike dislikes these. Bands on the barbell are optional, never mandatory.

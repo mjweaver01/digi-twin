@@ -101,6 +101,9 @@ Fat + protein dominant — slow-digesting, no blood sugar spike, won't disrupt s
 Main gap is calories, not protein. For evening, lean on fat-based foods rather than carb-heavy shakes.
 
 ## Program Principles
+
+*Full operating manual for programming Mike's training: [[Fitness/Coaching Handoff]].*
+
 - **Split:** conjugate 4-day — ME Upper, ME Lower, DE Upper, DE Lower. **Alternate upper/lower; never two of the same region back to back.**
 - **DE loading:** wave bar weight on a **3-session pendulum** (50/55/60%), position advancing per DE session of that type — not per calendar week. **Straight weight, no bands** — Mike dislikes banded barbell work. Bar speed is the governor: when speed drops, the set is over.
 - **ME emphasis:** bias heavy **3s/5s over true singles** for mass; singles for testing only. **Rotate the ME variation every 1–2 weeks; never repeat one within 3 weeks.** Deep rotation pools live in [[Fitness/Workouts/ME Upper]] and [[Fitness/Workouts/ME Lower]].
@@ -108,6 +111,6 @@ Main gap is calories, not protein. For evening, lean on fat-based foods rather t
 - **Prescribe real weights** — never "loaded barbell" or "EZ bar" with no number. Pull from [[Fitness/Progress/Accessory Working Weights]].
 - **⛔ Do not program:** banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts.
 - **Hinge accessory:** KB swings only.
-- **Rep-effort work:** dips + high-rep DB pressing to failure for hypertrophy.
+- **DB work:** dumbbells top out at 35 lb — program DB accessories off logged numbers (e.g. 35s for 10–12), not off barbell strength.
 - **Weak points:** forward lean on squats = upper-back/bracing — prioritize heavy rows + ab/bracing work every lower day.
 - Good movement foundation from CrossFit background.

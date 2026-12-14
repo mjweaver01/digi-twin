@@ -96,21 +96,27 @@ status: current
 | Prior | None since restarting 2026-06-04 |
 | Guideline | Light week every ~6 weeks of hard training, or when Feel trends ≤ 5. **Next due ~mid-January 2027** |
 
-**Deload: 2026-10-21 → 10-26.** Seven PRs in 17 days before it (bench 225, front squat 200x3, incline 185, paused squat 225x3, Larsen 185x3, box squat 305 — plus deficit 275x3 just before). No max attempts that week. Shifted a day: moderate upper 10/25, moderate lower 10/26, rest 10/27, resume normal rotation 10/28.
 
 ---
 
 ## Current status
 
-✅ **Every lift on the board is current** (tested within 5 weeks). No stale numbers.
-✅ **All three speed lifts run off tested maxes** — no estimates in the wave.
-⚠️ **Barbell accessory weights are still ESTIMATES** — see [[Fitness/Progress/Accessory Working Weights]]. Replace with actuals as they're logged.
+✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
+⚠️ **Stalest ME lifts:** front squat (10/5), paused squat (10/12), Larsen press (10/14), box squat (10/19). Rotate these in next.
+⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
+⚠️ **Feel scores have never been collected** — start asking (1–10) after each session; it's the deload signal.
 
-**Off-the-floor gap:** deficit deadlift retested 11/18 — 275x3 → 290x3, back to ~84% of the 345 conventional. Holding inside the normal range. Bottom-of-squat gap closing: Anderson squat went 205x3 → 235x3 (11/11), now ~77% of the 305 box squat, up from 72%.
+**Weak points:**
+- **Bottom of the squat / forward lean** — Anderson squat 205x3 → 235x3 (11/11), now ~77% of the 305 box squat (was 72%). Still the main lower-body focus.
+- **Off the floor** — deficit deadlift 275x3 → 290x3 (11/18), ~84% of the 345 conventional. Holding in the normal 85–90% range.
+
+**Health:** shin struck by the bar 12/11 — scabbed, cleared for deadlifts 12/14, keep it covered. Eye procedure 12/9 — no restrictions.
 
 ---
 
 ## Related
+
+- [[Fitness/Coaching Handoff]] — **how the program runs** (rules, preferences, conventions)
 
 - [[Fitness/Workouts/Workout Log]] — the actual sessions
 - [[Fitness/Progress/PR Log]] — PR source of truth

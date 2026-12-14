@@ -59,6 +59,6 @@ Plus **Band Pull-Aparts / Face Pulls 3 x 20** — shoulder health, trivial cost,
 - **Traps/grip** — carries, shrugs. Pick one.
 
 ### ⛔ Do not program
-Preacher curls · banded leg curls · Nordic curls · farmer's & suitcase carries · back raises — Mike dislikes these. Bands on the barbell are optional, never mandatory.
+Banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts — Mike dislikes these. Bands on the barbell are optional, never mandatory.
 
 **Rest:** 3–5 min on ME work, 60–90s on accessories

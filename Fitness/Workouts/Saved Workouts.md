@@ -1,5 +1,7 @@
 # Saved Workouts
 
+> ⚠️ **SUPERSEDED — historical only (July 2026).** Don't program from this file. Several things here are out of date (mandatory band tension, taking 35 lb DBs to failure, a fixed ME Upper → ME Lower → DE Upper → DE Lower order, movements Mike has since rejected). The current rules live in the four day templates — [[ME Upper]], [[ME Lower]], [[DE Upper]], [[DE Lower]] — and in [[Fitness/Coaching Handoff]].
+
 Pull these up and go. Log weights every session — progressive overload is the whole game.
 
 > **Program principles:** the canonical list lives in [[Fitness Profile]] → *Program Principles* (ME 3s/5s over singles; DE 50/55/60% pendulum + band tension; back/hamstring/lower-back accessory priority). Read it before programming — don't duplicate it here.
