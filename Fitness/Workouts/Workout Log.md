@@ -26,7 +26,7 @@ First day of the block (12/13 was rest) — lower tomorrow (12/15), rest 12/16. 
 
 ---
 
-## 2026-12-12 — DE Lower (Wave 1 of 3 — 50%) — shin-safe
+## 2026-12-12 — DE Lower (Wave 1 of 3 — 50%) — shin-safe ✓
 
 **Feel:** —
 **Notes:** Lower day, alternating off yesterday's incline. First lower since 12/6. **Shin bruised 12/11** (missed the J-hook, bailed the bar) — **no deadlift variations** until it's pain-free, since the bar drags along the shins. Speed deadlifts dropped; nothing else touches the shin.
