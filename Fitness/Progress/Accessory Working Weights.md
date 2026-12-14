@@ -51,7 +51,7 @@ Speed lifts cycle through three sessions — **50% → 55% → 60%** of the curr
 | 3 — 60% | **140** | **185** | **205** |
 | *Based on* | *bench 235 (11/30)* | *box squat 305 (10/19)* | *deadlift 345 (11/3)* |
 
-**Next up:** DE Upper → step 2 (**130**). DE Lower → step 2 (**170 / 190**) — speed deadlifts paused until the bruised shin is pain-free. Full detail in [[Fitness/Workouts/Program Status]].
+**Next up:** DE Upper → step 3 (**140**). DE Lower → step 2 (**170 / 190**) — speed deadlifts back on (shin healed; cover the scab). Full detail in [[Fitness/Workouts/Program Status]].
 
 ---
 

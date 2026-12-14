@@ -1,5 +1,31 @@
 # Workout Log
 
+## 2026-12-14 — DE Upper (Wave 2 of 3 — 55%)
+
+**Feel:** —
+**Notes:** Upper day, alternating off Saturday's lower. Wave position 2 of 3 = 55% of 235 ≈ **130**. Straight weight, no bands. Rotate grip close/medium/wide, 3 sets each. **Bar speed governs.**
+
+First day of the block (12/13 was rest) — lower tomorrow (12/15), rest 12/16. Accessories picked by longest gap; nothing repeats from 12/11 or 12/12.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Bench Press | 9 x 3 | **130 lbs** | 55% of 235. Rotate grip: 3 close / 3 medium / 3 wide. 45–60s rest |
+| Lawnmowers | 4 x 10 | 35 lb DB | Single-arm, brace hard |
+| DB Incline Press | 4 x 10–12 | 35 lb DBs | Upper chest |
+| EZ Bar Skull Crushers | 3 x 8–12 | **20/side (55.5)** | Elbows tight, full stretch |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Across the chest |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-13 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day after 12/11–12/12.
+
+---
+
 ## 2026-12-12 — DE Lower (Wave 1 of 3 — 50%) — shin-safe
 
 **Feel:** —

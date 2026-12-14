@@ -18,8 +18,8 @@ status: current
 
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
-| **DE Upper** | 2026-12-08 | 1 of 3 — 120 (first off 235, post-deload) | **2 of 3 — 130** |
-| **DE Lower** | 2026-12-12 | 1 of 3 — box 155 (speed deads skipped — bruised shin) | **2 of 3 — 170 / 190** (deads only once shin is pain-free) |
+| **DE Upper** | 2026-12-14 | 2 of 3 — 130 | **3 of 3 — 140** |
+| **DE Lower** | 2026-12-12 | 1 of 3 — box 155 (speed deads skipped — bruised shin) | **2 of 3 — 170 / 190** (shin healed — deads back, cover the scab) |
 
 | Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
