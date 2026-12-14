@@ -104,7 +104,7 @@ status: current
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
 ⚠️ **Stalest ME lifts:** front squat (10/5), paused squat (10/12), Larsen press (10/14), box squat (10/19). Rotate these in next.
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
-⚠️ **Feel scores have never been collected** — start asking (1–10) after each session; it's the deload signal.
+**Feel scores** started 2026-12-14 (DE Upper: 9). Ask (1–10) after each session; it's the deload signal.
 
 **Weak points:**
 - **Bottom of the squat / forward lean** — Anderson squat 205x3 → 235x3 (11/11), now ~77% of the 305 box squat (was 72%). Still the main lower-body focus.

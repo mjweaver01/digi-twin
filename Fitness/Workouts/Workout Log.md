@@ -1,8 +1,8 @@
 # Workout Log
 
-## 2026-12-14 — DE Upper (Wave 2 of 3 — 55%)
+## 2026-12-14 — DE Upper (Wave 2 of 3 — 55%) ✓
 
-**Feel:** —
+**Feel:** 9
 **Notes:** Upper day, alternating off Saturday's lower. Wave position 2 of 3 = 55% of 235 ≈ **130**. Straight weight, no bands. Rotate grip close/medium/wide, 3 sets each. **Bar speed governs.**
 
 First day of the block (12/13 was rest) — lower tomorrow (12/15), rest 12/16. Accessories picked by longest gap; nothing repeats from 12/11 or 12/12.
