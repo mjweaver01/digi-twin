@@ -1,5 +1,24 @@
 # Workout Log
 
+## 2026-12-15 — ME Lower (Front Squat)
+
+**Feel:** —
+**Notes:** Lower day, alternating off today's DE Upper. Last lower (12/12) was DE, so this one is **ME**. **Front squat** — the stalest eligible lower lift (200x3 on 10/5, rep 3 bounced). Aim a **clean 200x3**; if it moves well, take **205x3**. Jumps in 5s near the top. Brace hard, elbows high, drive the upper back into the bar — it exposes the forward lean. Safety arms ~1" below the bottom on every set. Moderate Valsalva.
+
+Second day of the block (12/14 was day 1) — rest 12/16. Shin is fine for this: nothing drags the bar along it.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Front Squat | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 190 / **200 x3** → 205 x3 if clean | Last 200x3 (10/5), rep 3 bounced |
+| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows and lawnmowers ran 12/12 and 12/14 |
+| DB Curls | 3 x 10–12 | 25–35 lb DBs | Supinated |
+| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Toes-to-Bar | 3 x 10–15 | BW | Full ROM |
+
+---
+
 ## 2026-12-14 — DE Upper (Wave 2 of 3 — 55%) ✓
 
 **Feel:** 9
