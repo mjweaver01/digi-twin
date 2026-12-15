@@ -1,6 +1,32 @@
 # Workout Log
 
-## 2026-12-15 — ME Lower (Front Squat)
+## 2026-12-17 — ME Upper (Larsen Press)
+
+**Feel:** —
+**Notes:** Upper day, alternating off 12/15's lower. Last upper (12/14) was DE, so this one is **ME**. Incline ran 12/11, so it's out; **Larsen press** is the stalest eligible upper lift (185x3 on 10/14) and next in the sequence. Bench has gone 225 → 235 since then, so aim **195x3**; if 185 moves slowly, stop at 190. Jumps in 5s near the top. Feet up on the bench, no leg drive. Safety arms ~1" below the chest. Moderate Valsalva.
+
+First day of the block (12/16 rest). Lower next (12/18): DE Lower, wave 2 (box 170, speed deads 190). Accessories picked by longest gap; nothing repeats from 12/14 or 12/15.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Larsen Press | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / **195 x3** | Last 185x3 (10/14). Feet up |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
+| Arnold Press | 4 x 10–12 | 35 lb DBs | Overhead, to balance the horizontal ME lift |
+| Rolling DB Tricep Extensions | 3 x 10–12 | 25 lb DBs | |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | 35 lb DBs | 35s for half the curls on 12/15. Drop to 25s if form slips |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-16 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day after 12/14–12/15.
+
+---
+
+## 2026-12-15 — ME Lower (Front Squat) ✓
 
 **Feel:** —
 **Notes:** Lower day, alternating off today's DE Upper. Last lower (12/12) was DE, so this one is **ME**. **Front squat** — the stalest eligible lower lift (200x3 on 10/5, rep 3 bounced). Aim a **clean 200x3**; if it moves well, take **205x3**. Jumps in 5s near the top. Brace hard, elbows high, drive the upper back into the bar — it exposes the forward lean. Safety arms ~1" below the bottom on every set. Moderate Valsalva.
@@ -9,11 +35,11 @@ Second day of the block (12/14 was day 1) — rest 12/16. Shin is fine for this:
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Front Squat | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 190 / **200 x3** → 205 x3 if clean | Last 200x3 (10/5), rep 3 bounced |
+| Front Squat | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 190 / 200 / **205 x3 (PR)** | ✓ +5 over 200x3 (10/5), hit as prescribed |
 | KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven |
 | Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows and lawnmowers ran 12/12 and 12/14 |
-| DB Curls | 3 x 10–12 | 25–35 lb DBs | Supinated |
-| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
+| DB Curls | 3 x 10–12 | 25–35 lb DBs | ✓ 35s for about half the sets |
+| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | ✓ 35s for about half the sets |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 | Toes-to-Bar | 3 x 10–15 | BW | Full ROM |
 

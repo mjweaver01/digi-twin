@@ -23,7 +23,7 @@ status: current
 | Conventional Deadlift | 345 | 2026-11-03 |
 | Sumo Deadlift | 315 | 2026-11-27 |
 | Deficit Deadlift | 290x3 | 2026-11-18 |
-| Front Squat | 200x3 | 2026-10-05 |
+| Front Squat | 205x3 | 2026-12-15 |
 | Larsen Press | 185x3 | 2026-10-14 |
 | Paused Squat | 225x3 | 2026-10-12 |
 | Pin Press | 205x3 | 2026-11-12 |
@@ -37,6 +37,7 @@ status: current
 
 | Date | Lift | Weight | Notes |
 |---|---|---|---|
+| 2026-12-15 | Front Squat | 205x3 | +5 over 200x3 (10/5), which needed a bounce on rep 3. ~67% of box squat (305) |
 | 2026-12-11 | Incline Bench | 205 / 185x3 | Single +20 over 185 (10/9); first logged incline triple. Both at 30° |
 | 2026-11-30 | Bench Press | 235 | +10 over 225 (10/3). Missed 235 on 11/29, made it next day. Recalibrates speed bench |
 | 2026-11-27 | Sumo Deadlift | 315 | +10 over 305 (9/12). ~91% of conventional (345) |

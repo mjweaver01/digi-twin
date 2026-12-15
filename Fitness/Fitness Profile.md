@@ -51,7 +51,7 @@ status: current
 | Curl bar | EZ bar |
 | Squat rack | Full rack **+ safety arms** (added Sept 2026) — enables pin press, Anderson squats, pin pulls, and safe solo maxing |
 | Bench | Adjustable |
-| Dumbbells | 25 lb, 35 lb |
+| Dumbbells | 25 lb, 35 lb (45 lb pair ordered 12/15, not in hand yet) |
 | Kettlebells | 25 lb, 35 lb |
 | Plates | 45 / 25 / 15 / 10 / 5 lb — added 4x extra 45s (Aug 2026), **~400 lb total loadable** |
 | Bands | Light–heavy (DE work + accessories) |
@@ -111,6 +111,6 @@ Main gap is calories, not protein. For evening, lean on fat-based foods rather t
 - **Prescribe real weights** — never "loaded barbell" or "EZ bar" with no number. Pull from [[Fitness/Progress/Accessory Working Weights]].
 - **⛔ Do not program:** banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts.
 - **Hinge accessory:** KB swings only.
-- **DB work:** dumbbells top out at 35 lb — program DB accessories off logged numbers (e.g. 35s for 10–12), not off barbell strength.
+- **DB work:** dumbbells top out at 35 lb (45s on order as of 12/15 — don't program them until they arrive) — program DB accessories off logged numbers (e.g. 35s for 10–12), not off barbell strength.
 - **Weak points:** forward lean on squats = upper-back/bracing — prioritize heavy rows + ab/bracing work every lower day.
 - Good movement foundation from CrossFit background.

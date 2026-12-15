@@ -58,12 +58,13 @@ status: current
 | 2026-08-17 | Flat Bench | **215 PR** |
 | 2026-08-11 | Overhead Press | 125x3 |
 
-**Eligible next** (3+ weeks clear): Incline, Larsen Press, Floor Press, Close-Grip. Never run: **Board Press** (needs DIY boards), **EZ Bar Floor Press**.
+**Eligible next** (3+ weeks clear): Larsen Press, Floor Press, Close-Grip. Incline ran 12/11 (eligible again 1/1). Never run: **Board Press** (needs DIY boards), **EZ Bar Floor Press**.
 
 ### ME Lower — recent (newest first)
 
 | Date | Variation | Result |
 |---|---|---|
+| 2026-12-15 | Front Squat | **205x3 PR** (clean, as prescribed) |
 | 2026-11-27 | Sumo Deadlift | **315 PR** |
 | 2026-11-18 | Deficit Deadlift | **290x3 PR** |
 | 2026-11-11 | **Anderson Squat** ⭐ | **235x3 PR** |
@@ -80,7 +81,7 @@ status: current
 | 2026-08-15 | Front Squat | 185x3 |
 | 2026-08-09 | Deficit Deadlift | 255x3 |
 
-**Eligible next** (3+ weeks clear): Front Squat, Paused Squat, Box Squat. Never run: **Rack/Pin Pulls** ⭐(newly unlocked), **Zercher Squat**.
+**Eligible next** (3+ weeks clear): Paused Squat, Box Squat. Never run: **Rack/Pin Pulls** ⭐(newly unlocked), **Zercher Squat**.
 
 > ✅ **Safety arms added 2026-09-19** — **Pin Press**, **Anderson Squat**, and **Rack/Pin Pulls** are now available and never run. All three are fresh stimulus and target lockout / dead-stop strength.
 
@@ -102,9 +103,10 @@ status: current
 ## Current status
 
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
-⚠️ **Stalest ME lifts:** front squat (10/5), paused squat (10/12), Larsen press (10/14), box squat (10/19). Rotate these in next.
+⚠️ **Stalest ME lifts:** paused squat (10/12), Larsen press (10/14, planned 12/17), box squat (10/19). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
-**Feel scores** started 2026-12-14 (DE Upper: 9). Ask (1–10) after each session; it's the deload signal.
+**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: not given.
+**Equipment:** 45 lb dumbbells ordered 12/15 — **not in hand yet, don't program them** until Mike says they arrived. Then use them for DB press and lawnmowers. Ask (1–10) after each session; it's the deload signal.
 
 **Weak points:**
 - **Bottom of the squat / forward lean** — Anderson squat 205x3 → 235x3 (11/11), now ~77% of the 305 box squat (was 72%). Still the main lower-body focus.
