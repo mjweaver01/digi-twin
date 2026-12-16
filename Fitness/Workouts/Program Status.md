@@ -105,7 +105,7 @@ status: current
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
 ⚠️ **Stalest ME lifts:** paused squat (10/12), Larsen press (10/14, planned 12/17), box squat (10/19). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
-**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: not given.
+**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard).
 **Equipment:** 45 lb dumbbells ordered 12/15 — **not in hand yet, don't program them** until Mike says they arrived. Then use them for DB press and lawnmowers. Ask (1–10) after each session; it's the deload signal.
 
 **Weak points:**

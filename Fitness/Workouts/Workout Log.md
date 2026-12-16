@@ -28,7 +28,7 @@ First day of the block (12/16 rest). Lower next (12/18): DE Lower, wave 2 (box 1
 
 ## 2026-12-15 — ME Lower (Front Squat) ✓
 
-**Feel:** —
+**Feel:** 7 — front squats were hard
 **Notes:** Lower day, alternating off today's DE Upper. Last lower (12/12) was DE, so this one is **ME**. **Front squat** — the stalest eligible lower lift (200x3 on 10/5, rep 3 bounced). Aim a **clean 200x3**; if it moves well, take **205x3**. Jumps in 5s near the top. Brace hard, elbows high, drive the upper back into the bar — it exposes the forward lean. Safety arms ~1" below the bottom on every set. Moderate Valsalva.
 
 Second day of the block (12/14 was day 1) — rest 12/16. Shin is fine for this: nothing drags the bar along it.
