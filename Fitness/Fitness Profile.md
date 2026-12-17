@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, profile]
 owner: Mike
-updated: 2026-09-13
+updated: 2026-12-17
 status: current
 ---
 
@@ -50,7 +50,7 @@ status: current
 | Barbell | Olympic (45 lb) |
 | Curl bar | EZ bar |
 | Squat rack | Full rack **+ safety arms** (added Sept 2026) — enables pin press, Anderson squats, pin pulls, and safe solo maxing |
-| Bench | Adjustable |
+| Bench | Adjustable — a little unstable, so no feet-up work (Larsen press on hold, 12/17) |
 | Dumbbells | 25 lb, 35 lb (45 lb pair ordered 12/15, not in hand yet) |
 | Kettlebells | 25 lb, 35 lb |
 | Plates | 45 / 25 / 15 / 10 / 5 lb — added 4x extra 45s (Aug 2026), **~400 lb total loadable** |

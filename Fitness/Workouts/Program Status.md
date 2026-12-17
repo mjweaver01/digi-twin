@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, status]
 owner: Mike
-updated: 2026-09-13
+updated: 2026-12-17
 status: current
 ---
 
@@ -58,7 +58,7 @@ status: current
 | 2026-08-17 | Flat Bench | **215 PR** |
 | 2026-08-11 | Overhead Press | 125x3 |
 
-**Eligible next** (3+ weeks clear): Larsen Press, Floor Press, Close-Grip. Incline ran 12/11 (eligible again 1/1). Never run: **Board Press** (needs DIY boards), **EZ Bar Floor Press**.
+**Eligible next** (3+ weeks clear): Floor Press (planned 12/17), Close-Grip, Pin Press, Overhead Press. ⛔ Larsen Press on hold — bench too unstable for feet-up (12/17). Incline ran 12/11 (eligible again 1/1). Never run: **Board Press** (needs DIY boards), **EZ Bar Floor Press**.
 
 ### ME Lower — recent (newest first)
 
@@ -103,7 +103,7 @@ status: current
 ## Current status
 
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
-⚠️ **Stalest ME lifts:** paused squat (10/12), Larsen press (10/14, planned 12/17), box squat (10/19). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat).
+⚠️ **Stalest ME lifts:** paused squat (10/12), box squat (10/19), floor press (10/31, planned 12/17 — replaces Larsen, which is on hold for bench stability). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
 **Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard).
 **Equipment:** 45 lb dumbbells ordered 12/15 — **not in hand yet, don't program them** until Mike says they arrived. Then use them for DB press and lawnmowers. Ask (1–10) after each session; it's the deload signal.

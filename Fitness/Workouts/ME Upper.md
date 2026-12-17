@@ -18,7 +18,7 @@
 | **Close-Grip Bench** | Triceps, lockout | Hands ~shoulder width, elbows tucked |
 | **Board Press** (1/2/3 board) | Specific sticking point | DIY boards — cheap; pick height matching the sticking point |
 | **Banded Bench** | Accommodating resistance | Bands over the bar, anchored under bench/feet |
-| **Larsen Press** | Raw pressing, no leg drive | Feet up on the bench — kills leg drive |
+| ~~**Larsen Press**~~ ⛔ | Raw pressing, no leg drive | Feet up on the bench — kills leg drive. **On hold (12/17):** Mike's bench is a little unstable and he can't balance without his feet down. Skip it in the sequence until he says the bench is solid |
 | **Overhead / Strict Press** | Shoulders, overhead strength | Standing, strict — no push press |
 | **Reverse-Band Bench** | Overload at lockout | Bands anchored overhead in the rack |
 | EZ Bar Floor Press | Tricep-biased pressing | EZ bar, dead-stop |

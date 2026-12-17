@@ -1,14 +1,22 @@
 # Workout Log
 
-## 2026-12-17 — ME Upper (Larsen Press)
+## 2026-12-17 — ME Upper (Floor Press)
 
 **Feel:** —
-**Notes:** Upper day, alternating off 12/15's lower. Last upper (12/14) was DE, so this one is **ME**. Incline ran 12/11, so it's out; **Larsen press** is the stalest eligible upper lift (185x3 on 10/14) and next in the sequence. Bench has gone 225 → 235 since then, so aim **195x3**; if 185 moves slowly, stop at 190. Jumps in 5s near the top. Feet up on the bench, no leg drive. Safety arms ~1" below the chest. Moderate Valsalva.
+**Notes:** Upper day, alternating off 12/15's lower. Last upper (12/14) was DE, so this one is **ME**. Larsen press is out: Mike's bench is a little unstable and he needs his feet down for balance. **Floor press** is the next-stalest eligible lift (205x3 on 10/31) and needs no bench at all. Bench has gone 225 → 235 since then, so aim **210x3**; if 200 moves slowly, stop at 205. Jumps in 5s near the top. Dead-stop each rep, elbows ~45°, knees bent and feet flat. Safety arms just below where the bar sits at elbow touch. Moderate Valsalva.
 
-First day of the block (12/16 rest). Lower next (12/18): DE Lower, wave 2 (box 170, speed deads 190). Accessories picked by longest gap; nothing repeats from 12/14 or 12/15.
+First day of the block (12/16 rest). Lower next (12/18): DE Lower, wave 2 (box 170, speed deads 190). Floor press is a lockout press, so no tricep accessory. Accessories picked by longest gap.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
+| Floor Press | Ramp → top triple | 45 / 95 / 135 / 165 / 185 / 200 / **210 x3** | Last 205x3 (10/31). Dead-stop, feet flat |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
+| Arnold Press | 4 x 10–12 | 35 lb DBs | Overhead, to balance the horizontal ME lift. Seated with back support, or standing if the bench wobbles |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | 35 lb DBs | 35s for half the curls on 12/15. Drop to 25s if form slips |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---|---|---|---|
 | Larsen Press | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / **195 x3** | Last 185x3 (10/14). Feet up |
 | Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
 | Arnold Press | 4 x 10–12 | 35 lb DBs | Overhead, to balance the horizontal ME lift |
