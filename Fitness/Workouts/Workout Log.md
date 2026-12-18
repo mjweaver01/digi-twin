@@ -22,7 +22,7 @@ Second day of the block (12/17 was day 1) — rest 12/19. Accessories picked by 
 
 ## 2026-12-17 — ME Upper (Floor Press) ✓
 
-**Feel:** —
+**Feel:** 8
 **Notes:** Upper day, alternating off 12/15's lower. Last upper (12/14) was DE, so this one is **ME**. Larsen press is out: Mike's bench is a little unstable and he needs his feet down for balance. **Floor press** is the next-stalest eligible lift (205x3 on 10/31) and needs no bench at all. Bench has gone 225 → 235 since then, so aim **210x3**; if 200 moves slowly, stop at 205. Jumps in 5s near the top. Dead-stop each rep, elbows ~45°, knees bent and feet flat. Safety arms just below where the bar sits at elbow touch. Moderate Valsalva.
 
 First day of the block (12/16 rest). Lower next (12/18): DE Lower, wave 2 (box 170, speed deads 190). Floor press is a lockout press, so no tricep accessory. Accessories picked by longest gap.
