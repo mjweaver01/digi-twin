@@ -1,6 +1,26 @@
 # Workout Log
 
-## 2026-12-17 — ME Upper (Floor Press)
+## 2026-12-18 — DE Lower (Wave 2 of 3 — 55%)
+
+**Feel:** —
+**Notes:** Lower day, alternating off 12/17's floor press. Last lower (12/15) was ME, so this one is **DE**. Wave position 2 of 3 = 55%: box squats **170** (of 305), speed deadlifts **190** (of 345). Deads are back; cover the shin scab. **Wide stance** (12/12 was normal). Straight weight, no bands. **Bar speed governs.** Safety arms ~1" below the box on every set.
+
+Second day of the block (12/17 was day 1) — rest 12/19. Accessories picked by longest gap; curls alternate with 12/17.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Box Squats — wide stance | 10–12 x 2 | **170 lbs** | 55% of 305. Knees out, sit back, pause, explode up. 45–60s rest |
+| Speed Deadlifts | 6–8 x 1 | **190 lbs** | 55% of 345. Full reset each rep, explosive pull. Cover the shin |
+| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven, slower eccentric |
+| Lawnmowers | 4 x 10 | 35 lb DB | Single-arm, brace hard |
+| DB Curls | 3 x 10–12 | 25–35 lb DBs | 35s for about half the sets on 12/15 |
+| Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
+
+---
+
+## 2026-12-17 — ME Upper (Floor Press) ✓
 
 **Feel:** —
 **Notes:** Upper day, alternating off 12/15's lower. Last upper (12/14) was DE, so this one is **ME**. Larsen press is out: Mike's bench is a little unstable and he needs his feet down for balance. **Floor press** is the next-stalest eligible lift (205x3 on 10/31) and needs no bench at all. Bench has gone 225 → 235 since then, so aim **210x3**; if 200 moves slowly, stop at 205. Jumps in 5s near the top. Dead-stop each rep, elbows ~45°, knees bent and feet flat. Safety arms just below where the bar sits at elbow touch. Moderate Valsalva.
@@ -9,18 +29,9 @@ First day of the block (12/16 rest). Lower next (12/18): DE Lower, wave 2 (box 1
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Floor Press | Ramp → top triple | 45 / 95 / 135 / 165 / 185 / 200 / **210 x3** | Last 205x3 (10/31). Dead-stop, feet flat |
+| Floor Press | Ramp → top triple + single | 45 / 95 / 135 / 165 / 185 / 200 / **225 x1 (PR)** / **210 x3 (PR)** | ✓ Triple +5 over 205x3 (10/31), hit as prescribed. 225 single is the best floor press logged (~96% of the 235 bench) |
 | Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
 | Arnold Press | 4 x 10–12 | 35 lb DBs | Overhead, to balance the horizontal ME lift. Seated with back support, or standing if the bench wobbles |
-| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
-| Cross-Body Hammer Curls | 3 x 12–15 | 35 lb DBs | 35s for half the curls on 12/15. Drop to 25s if form slips |
-| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
-
----|---|---|---|
-| Larsen Press | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / **195 x3** | Last 185x3 (10/14). Feet up |
-| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
-| Arnold Press | 4 x 10–12 | 35 lb DBs | Overhead, to balance the horizontal ME lift |
-| Rolling DB Tricep Extensions | 3 x 10–12 | 25 lb DBs | |
 | EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
 | Cross-Body Hammer Curls | 3 x 12–15 | 35 lb DBs | 35s for half the curls on 12/15. Drop to 25s if form slips |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |

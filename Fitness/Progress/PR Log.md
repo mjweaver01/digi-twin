@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, prs]
 owner: Mike
-updated: 2026-09-13
+updated: 2026-12-17
 status: current
 ---
 
@@ -18,7 +18,7 @@ status: current
 |---|---|---|
 | Bench Press | 235 | 2026-11-30 |
 | Incline Bench | 205 (30°); triple 185x3 | 2026-12-11 |
-| Floor Press | 205x3 | 2026-10-31 |
+| Floor Press | 225; triple 210x3 | 2026-12-17 |
 | Box Squat | 305 | 2026-10-19 |
 | Conventional Deadlift | 345 | 2026-11-03 |
 | Sumo Deadlift | 315 | 2026-11-27 |
@@ -37,6 +37,7 @@ status: current
 
 | Date | Lift | Weight | Notes |
 |---|---|---|---|
+| 2026-12-17 | Floor Press | 225 / 210x3 | Triple +5 over 205x3 (10/31); single is the best floor press logged, ~96% of the 235 bench. Feet flat, no bench needed |
 | 2026-12-15 | Front Squat | 205x3 | +5 over 200x3 (10/5), which needed a bounce on rep 3. ~67% of box squat (305) |
 | 2026-12-11 | Incline Bench | 205 / 185x3 | Single +20 over 185 (10/9); first logged incline triple. Both at 30° |
 | 2026-11-30 | Bench Press | 235 | +10 over 225 (10/3). Missed 235 on 11/29, made it next day. Recalibrates speed bench |

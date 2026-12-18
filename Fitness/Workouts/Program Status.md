@@ -39,6 +39,7 @@ status: current
 
 | Date | Variation | Result |
 |---|---|---|
+| 2026-12-17 | Floor Press | **210x3 and 225x1 — both PRs** |
 | 2026-12-11 | Incline (30°) | **185x3 and 205x1 — both PRs** |
 | 2026-11-30 | Flat Bench (retest) | **235 PR** |
 | 2026-11-29 | Flat Bench | 225 (matched PR) — 235 missed |
@@ -58,7 +59,7 @@ status: current
 | 2026-08-17 | Flat Bench | **215 PR** |
 | 2026-08-11 | Overhead Press | 125x3 |
 
-**Eligible next** (3+ weeks clear): Floor Press (planned 12/17), Close-Grip, Pin Press, Overhead Press. ⛔ Larsen Press on hold — bench too unstable for feet-up (12/17). Incline ran 12/11 (eligible again 1/1). Never run: **Board Press** (needs DIY boards), **EZ Bar Floor Press**.
+**Eligible next** (3+ weeks clear): Close-Grip, Pin Press, Overhead Press. ⛔ Larsen Press on hold — bench too unstable for feet-up (12/17). Incline ran 12/11 (eligible again 1/1). Floor Press ran 12/17 (eligible again 1/7). Never run: **Board Press** (needs DIY boards), **EZ Bar Floor Press**.
 
 ### ME Lower — recent (newest first)
 
@@ -103,7 +104,7 @@ status: current
 ## Current status
 
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
-⚠️ **Stalest ME lifts:** paused squat (10/12), box squat (10/19), floor press (10/31, planned 12/17 — replaces Larsen, which is on hold for bench stability). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat).
+⚠️ **Stalest ME lifts:** paused squat (10/12), box squat (10/19), close-grip (11/6). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
 **Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard).
 **Equipment:** 45 lb dumbbells ordered 12/15 — **not in hand yet, don't program them** until Mike says they arrived. Then use them for DB press and lawnmowers. Ask (1–10) after each session; it's the deload signal.
