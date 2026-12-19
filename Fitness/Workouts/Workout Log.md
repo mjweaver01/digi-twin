@@ -1,11 +1,11 @@
 # Workout Log
 
-## 2026-12-18 — DE Lower (Wave 2 of 3 — 55%)
+## 2026-12-19 — DE Lower (Wave 2 of 3 — 55%)
 
 **Feel:** —
 **Notes:** Lower day, alternating off 12/17's floor press. Last lower (12/15) was ME, so this one is **DE**. Wave position 2 of 3 = 55%: box squats **170** (of 305), speed deadlifts **190** (of 345). Deads are back; cover the shin scab. **Wide stance** (12/12 was normal). Straight weight, no bands. **Bar speed governs.** Safety arms ~1" below the box on every set.
 
-Second day of the block (12/17 was day 1) — rest 12/19. Accessories picked by longest gap; curls alternate with 12/17.
+Moved from 12/18 (rested that day). First day of the block (12/18 rest) — upper next (12/20): DE Upper, wave 3 (speed bench 140), then rest 12/21. Accessories picked by longest gap; curls alternate with 12/17.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
@@ -17,6 +17,13 @@ Second day of the block (12/17 was day 1) — rest 12/19. Accessories picked by 
 | Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Neutral grip |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 | Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
+
+---
+
+## 2026-12-18 — Rest Day
+
+**Feel:** —
+**Notes:** Rested instead of the planned DE Lower; moved it to 12/19.
 
 ---
 
