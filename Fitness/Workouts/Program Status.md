@@ -107,7 +107,7 @@ status: current
 ⚠️ **Stalest ME lifts:** paused squat (10/12), box squat (10/19), close-grip (11/6). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
 **Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard).
-**Equipment:** 45 lb dumbbells **arrived 12/19** — now used for DB press, lawnmowers and hammer curls at fewer reps (4 x 6–8 / 3 x 6–8, build up before going heavier). Arnold press stays 35s; DB curls 35s. Ask Feel (1–10) after each session; it's the deload signal.
+**Equipment:** 45 lb dumbbells **arrived 12/19** — now used for DB press and lawnmowers at fewer reps (4 x 6–8, build up before going heavier). Arnold press stays 35s. **No curls with 45s** (Mike can't curl them, 12/19): curls stay 25–35s. Ask Feel (1–10) after each session; it's the deload signal.
 
 **Weak points:**
 - **Bottom of the squat / forward lean** — Anderson squat 205x3 → 235x3 (11/11), now ~77% of the 305 box squat (was 72%). Still the main lower-body focus.

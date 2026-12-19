@@ -111,6 +111,6 @@ Main gap is calories, not protein. For evening, lean on fat-based foods rather t
 - **Prescribe real weights** — never "loaded barbell" or "EZ bar" with no number. Pull from [[Fitness/Progress/Accessory Working Weights]].
 - **⛔ Do not program:** banded leg curls · Nordic curls · slider curls · back raises / bench back extensions · hanging leg raises · farmer's & suitcase carries · Bulgarian split squats · preacher curls · good mornings · RDLs / stiff-leg deadlifts · hip thrusts.
 - **Hinge accessory:** KB swings only.
-- **DB work:** dumbbells go 25 / 35 / 45 lb (45s arrived 12/19). Use 45s for DB press and lawnmowers at fewer reps (start 4 x 6–8, build to 10–12 before more weight); Arnold press stays 35s for now; curls 35s, hammer curls can use 45s for low reps. Program DB accessories off logged numbers, not off barbell strength.
+- **DB work:** dumbbells go 25 / 35 / 45 lb (45s arrived 12/19). Use 45s for DB press and lawnmowers at fewer reps (start 4 x 6–8, build to 10–12 before more weight); Arnold press stays 35s for now; all curls stay on 25–35s (Mike can't curl the 45s, 12/19). Program DB accessories off logged numbers, not off barbell strength.
 - **Weak points:** forward lean on squats = upper-back/bracing — prioritize heavy rows + ab/bracing work every lower day.
 - Good movement foundation from CrossFit background.
