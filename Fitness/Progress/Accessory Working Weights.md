@@ -32,8 +32,8 @@ What to load for every accessory. Main lifts and PRs live in [[Fitness/Progress/
 | Rolling DB Tricep Extensions | **25 lb DBs** | 3 x 10–12 | ✅ |
 | **— Arms —** | | | |
 | EZ Bar Curls | **65.5** (25/side) | 3 x 10–12 | ⚠️ |
-| DB Curls | **35 lb DBs** | 3 x 8–10 | ✅ 12/15 (35s ~half the sets). All sets at 35 from 12/19 |
-| Hammer / Cross-Body Hammer Curls | **35 lb DBs** | 3 x 8–10 | ✅ 12/15 (35s ~half the sets). All sets at 35 from 12/19. No 45s for curls |
+| DB Curls | **25–35 lb DBs** | 3 x 10–12 | ✅ 12/15. Half the sets at 25s, half at 35s. No 45s for curls |
+| Hammer / Cross-Body Hammer Curls | **25–35 lb DBs** | 3 x 12–15 | ✅ 12/15. Half the sets at 25s, half at 35s. No 45s for curls |
 | **— Hinge & Core —** | | | |
 | KB Swings | **35 lb KB** | 3 x 15–20 | ✅ |
 | Toes-to-Bar | **BW** | 3 x 10–15 | ✅ |

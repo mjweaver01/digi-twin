@@ -5,7 +5,7 @@
 **Feel:** —
 **Notes:** Lower day, alternating off 12/17's floor press. Last lower (12/15) was ME, so this one is **DE**. Wave position 2 of 3 = 55%: box squats **170** (of 305), speed deadlifts **190** (of 345). Deads are back; cover the shin scab. **Wide stance** (12/12 was normal). Straight weight, no bands. **Bar speed governs.** Safety arms ~1" below the box on every set.
 
-Moved from 12/18 (rested that day). First day of the block (12/18 rest) — upper next (12/20): DE Upper, wave 3 (speed bench 140), then rest 12/21. Accessories picked by longest gap; curls alternate with 12/17. 45 lb dumbbells arrived 12/19: heavier, fewer reps on the DB work.
+Moved from 12/18 (rested that day). First day of the block (12/18 rest) — upper next (12/20): DE Upper, wave 3 (speed bench 140), then rest 12/21. Accessories picked by longest gap; curls alternate with 12/17. 45 lb dumbbells arrived 12/19: lawnmowers move to 45s for fewer reps. Curls stay half 25s, half 35s.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
@@ -13,8 +13,8 @@ Moved from 12/18 (rested that day). First day of the block (12/18 rest) — uppe
 | Speed Deadlifts | 6–8 x 1 | **190 lbs** | 55% of 345. Full reset each rep, explosive pull. Cover the shin |
 | KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven, slower eccentric |
 | Lawnmowers | 4 x 6–8 | **45 lb DB** | First session with the 45s (was 35 x 10). Single-arm, brace hard. Build to 10 before going heavier |
-| DB Curls | 3 x 8–10 | **35 lb DBs** | All sets at 35 now (was half the sets on 12/15), fewer reps |
-| Hammer Curls | 3 x 8–10 | **35 lb DBs** | Neutral grip. All sets at 35, fewer reps (45s are too heavy to curl) |
+| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
+| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Neutral grip. Half the sets at 25s, half at 35s |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 | Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
 
