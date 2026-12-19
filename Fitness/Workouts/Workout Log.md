@@ -1,18 +1,37 @@
 # Workout Log
 
-## 2026-12-19 — DE Lower (Wave 2 of 3 — 55%)
+## 2026-12-20 — DE Upper (Wave 3 of 3 — 60%)
 
 **Feel:** —
+**Notes:** Upper day, alternating off 12/19's lower. Last upper (12/17) was ME, so this one is **DE**. Wave position 3 of 3 = 60% of 235 ≈ **140**. Straight weight, no bands. Rotate grip close/medium/wide, 3 sets each. **Bar speed governs.**
+
+Second day of the block (12/18 rest) — rest 12/21, then lower (12/22): ME Lower. Accessories picked by longest gap; nothing repeats from 12/17 or 12/19. Flat DB press is the first press with the 45s.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Bench Press | 9 x 3 | **140 lbs** | 60% of 235. Rotate grip: 3 close / 3 medium / 3 wide. 45–60s rest |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows ran 12/17, lawnmowers 12/19 |
+| Flat DB Press | 4 x 6–8 | **45 lb DBs** | First press with the 45s (was 35s x 10–12). Feet planted. Build to 10–12 before going heavier |
+| Rolling DB Tricep Extensions | 3 x 10–12 | 25 lb DBs | Longest gap of the tricep options |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Half the sets at 25s, half at 35s. All 25s on 12/19 |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-19 — DE Lower (Wave 2 of 3 — 55%) ✓
+
+**Feel:** 6
 **Notes:** Lower day, alternating off 12/17's floor press. Last lower (12/15) was ME, so this one is **DE**. Wave position 2 of 3 = 55%: box squats **170** (of 305), speed deadlifts **190** (of 345). Deads are back; cover the shin scab. **Wide stance** (12/12 was normal). Straight weight, no bands. **Bar speed governs.** Safety arms ~1" below the box on every set.
 
 Moved from 12/18 (rested that day). First day of the block (12/18 rest) — upper next (12/20): DE Upper, wave 3 (speed bench 140), then rest 12/21. Accessories picked by longest gap; curls alternate with 12/17. 45 lb dumbbells arrived 12/19: lawnmowers move to 45s for fewer reps. Curls stay half 25s, half 35s.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Speed Box Squats — wide stance | 10–12 x 2 | **170 lbs** | 55% of 305. Knees out, sit back, pause, explode up. 45–60s rest |
-| Speed Deadlifts | 6–8 x 1 | **190 lbs** | 55% of 345. Full reset each rep, explosive pull. Cover the shin |
+| Speed Box Squats — wide stance | 10–12 x 2 | **185 lbs** | ✓ Same sets and reps as prescribed, at 185 instead of the planned 170 (55% of 305). 185 is the 60% wave weight |
+| Speed Deadlifts | 6–8 x 1 | **195 lbs** | ✓ Same sets and reps as prescribed, at 195 instead of the planned 190 (55% of 345) |
 | KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven, slower eccentric |
-| Lawnmowers | 4 x 6–8 | **45 lb DB** | First session with the 45s (was 35 x 10). Single-arm, brace hard. Build to 10 before going heavier |
+| Lawnmowers | 4 x 6–8 | **45 lb DB** | ✓ First session with the 45s (was 35 x 10). Reps not reported. Build to 10 before going heavier |
 | DB Curls | 3 x 10–12 | **25 lb DBs** | ✓ 25s for all sets (planned half 25 / half 35). Reps not reported |
 | Hammer Curls | 3 x 12–15 | **25 lb DBs** | ✓ 25s for all sets (planned half 25 / half 35). Reps not reported |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |

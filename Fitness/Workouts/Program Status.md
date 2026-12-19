@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, status]
 owner: Mike
-updated: 2026-12-17
+updated: 2026-12-19
 status: current
 ---
 
@@ -19,7 +19,7 @@ status: current
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
 | **DE Upper** | 2026-12-14 | 2 of 3 — 130 | **3 of 3 — 140** |
-| **DE Lower** | 2026-12-12 | 1 of 3 — box 155 (speed deads skipped — bruised shin) | **2 of 3 — 170 / 190** (shin healed — deads back, cover the scab) |
+| **DE Lower** | 2026-12-19 | 2 of 3 — planned 170 / 190, **did 185 / 195** (Feel 6) | **3 of 3 — 185 / 205** (normal stance; box 185 already moved on 12/19) |
 
 | Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
@@ -106,7 +106,7 @@ status: current
 ✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
 ⚠️ **Stalest ME lifts:** paused squat (10/12), box squat (10/19), close-grip (11/6). Rotate these in next. Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
-**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard).
+**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard). 12/17 ME Upper: 8. 12/19 DE Lower: 6 (went heavier than planned on the speed lifts).
 **Equipment:** 45 lb dumbbells **arrived 12/19** — now used for DB press and lawnmowers at fewer reps (4 x 6–8, build up before going heavier). Arnold press stays 35s. **No curls with 45s** (Mike can't curl them, 12/19): curls stay half the sets at 25s, half at 35s. Ask Feel (1–10) after each session; it's the deload signal.
 
 **Weak points:**
