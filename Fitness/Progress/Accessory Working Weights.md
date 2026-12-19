@@ -98,6 +98,7 @@ Use these to estimate a first weight, then mark it ⚠️ until it's logged.
 
 | Date | Exercise | Weight x Reps | Notes |
 |---|---|---|---|
+| 2026-12-19 | DB Curls + Hammer Curls | 25 lb DBs, all sets | Reps not reported. Plan was half 25s / half 35s |
 | 2026-12-15 | DB Curls + Hammer Curls | 35 lb DBs for about half the sets, 25s for the rest | Reps not reported. Building toward all sets at 35 |
 | 2026-11-12 | Barbell Rows — supinated | 145 x 8, 4 sets | Up from 140 |
 | 2026-09-24 | Barbell Rows | 140 — 2 sets supinated + 2 sets snatch grip | Same load either grip |

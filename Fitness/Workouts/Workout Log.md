@@ -13,8 +13,8 @@ Moved from 12/18 (rested that day). First day of the block (12/18 rest) — uppe
 | Speed Deadlifts | 6–8 x 1 | **190 lbs** | 55% of 345. Full reset each rep, explosive pull. Cover the shin |
 | KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven, slower eccentric |
 | Lawnmowers | 4 x 6–8 | **45 lb DB** | First session with the 45s (was 35 x 10). Single-arm, brace hard. Build to 10 before going heavier |
-| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
-| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Neutral grip. Half the sets at 25s, half at 35s |
+| DB Curls | 3 x 10–12 | **25 lb DBs** | ✓ 25s for all sets (planned half 25 / half 35). Reps not reported |
+| Hammer Curls | 3 x 12–15 | **25 lb DBs** | ✓ 25s for all sets (planned half 25 / half 35). Reps not reported |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 | Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
 
