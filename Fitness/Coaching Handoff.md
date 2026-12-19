@@ -156,7 +156,7 @@ Always put each day in its own entry with a single ISO date. **No date ranges** 
 | Slot | Default | Alternates |
 |---|---|---|
 | Pull | **Supinated barbell rows** (preferred grip) · **lawnmowers** | Pull-ups/chin-ups, snatch-grip rows (same 140 load) |
-| Press | DB incline / flat (35s), Arnold press (35s) | |
+| Press | DB incline / flat (45s, from 12/19), Arnold press (35s) | |
 | Triceps | Rolling DB tricep extensions (he likes these) · JM press · skull crushers | Dips (he's swapped them out before) |
 | Arms | DB curls + hammer curls · EZ curls + cross-body hammer curls | Keep curls even with supinated rows — he adjusts curl weight by feel |
 | Hinge | **KB swings only** | — |
@@ -169,7 +169,7 @@ Banded leg curls · Nordic curls · slider curls · back raises / bench back ext
 ### Weights
 - **Always prescribe a real number.** Never "loaded barbell" or "EZ bar" with no weight. Pull from [[Fitness/Progress/Accessory Working Weights]].
 - **EZ bar = 15.5 lb.** Prescribe **plates per side** (25/side = 65.5). He always knew the bar weight — don't present it as news.
-- **Dumbbells top out at 35.** **Don't infer dumbbell difficulty from barbell numbers** — 35 lb lawnmowers at 4x10 are appropriately hard for him. (I once called them "light for you" and he rightly called it fake.)
+- **Dumbbells: 25 / 35 / 45** (45s arrived 12/19; start them at 6–8 reps). **Don't infer dumbbell difficulty from barbell numbers** — 35 lb lawnmowers at 4x10 are appropriately hard for him. (I once called them "light for you" and he rightly called it fake.)
 - When he reports a real accessory number, replace the estimate and add it to "Logged sets."
 
 ---

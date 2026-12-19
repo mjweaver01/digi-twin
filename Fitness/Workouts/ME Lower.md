@@ -35,7 +35,7 @@ Ramp slowly. If form breaks down, drop weight. (Watch the forward lean / bar pat
 
 ## Accessories
 
-> **Don't assume DB weights from barbell numbers.** Barbell strength doesn't transfer to single-arm rows or DB pressing — different leverage, different stabilizer demand. Program DB work off what's actually in the log (35s for ~10–12 reps), not off inference.
+> **Don't assume DB weights from barbell numbers.** Barbell strength doesn't transfer to single-arm rows or DB pressing — different leverage, different stabilizer demand. Program DB work off what's actually in the log (35s for ~10–12 reps; 45s, which arrived 12/19, start at 6–8 reps for press and lawnmowers), not off inference.
 
 > **Programming rule: ONE movement per job. 4 accessories total, max.**
 > The ME lift is the session. Accessories support it — they don't become a second workout.

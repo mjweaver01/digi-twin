@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, weights, reference]
 owner: Mike
-updated: 2026-09-24
+updated: 2026-12-19
 status: current
 ---
 
@@ -21,10 +21,10 @@ What to load for every accessory. Main lifts and PRs live in [[Fitness/Progress/
 | **— Pulling —** | | | |
 | Barbell Rows — supinated | **145** | 4 x 8–12 | ✅ 11/12 (4x8) |
 | Barbell Rows — snatch grip | **140** | 4 x 8–12 | ✅ 9/24 |
-| Lawnmowers | **35 lb DB** | 4 x 10 | ✅ |
+| Lawnmowers | **45 lb DB** | 4 x 6–8 | ⚠️ new 45s 12/19 (35s x 10 logged before). Build to 10 |
 | Pull-ups / Chin-ups | **BW** | 4 x 6–12 | ✅ |
 | **— Pressing —** | | | |
-| DB Incline / Flat Press | **35 lb DBs** | 4 x 10–12 | ✅ |
+| DB Incline / Flat Press | **45 lb DBs** | 4 x 6–8 | ⚠️ new 45s 12/19 (35s x 10–12 logged before). Build to 10–12 |
 | Arnold Press | **35 lb DBs** | 4 x 10–12 | ✅ |
 | **— Triceps —** | | | |
 | JM Press | **65.5** (25/side) | 3 x 8–10 | ⚠️ |
@@ -32,8 +32,8 @@ What to load for every accessory. Main lifts and PRs live in [[Fitness/Progress/
 | Rolling DB Tricep Extensions | **25 lb DBs** | 3 x 10–12 | ✅ |
 | **— Arms —** | | | |
 | EZ Bar Curls | **65.5** (25/side) | 3 x 10–12 | ⚠️ |
-| DB Curls | **25–35 lb DBs** | 3 x 10–12 | ✅ 12/15 (35s ~half the sets) |
-| Hammer / Cross-Body Hammer Curls | **25–35 lb DBs** | 3 x 12–15 | ✅ 12/15 (35s ~half the sets) |
+| DB Curls | **35 lb DBs** | 3 x 8–10 | ✅ 12/15 (35s ~half the sets). All sets at 35 from 12/19 |
+| Hammer / Cross-Body Hammer Curls | **45 lb DBs** | 3 x 6–8 | ⚠️ new 45s 12/19 (35s ~half the sets 12/15). Drop to 35s if form slips |
 | **— Hinge & Core —** | | | |
 | KB Swings | **35 lb KB** | 3 x 15–20 | ✅ |
 | Toes-to-Bar | **BW** | 3 x 10–15 | ✅ |
@@ -74,7 +74,7 @@ When the top set reaches the **top of the rep range with 2+ reps left**, go up n
 
 - **Barbell:** +10–20 lbs
 - **EZ bar:** +5–10 lbs (one plate size per side)
-- **Dumbbells:** next size up — or keep adding reps until the jump is manageable
+- **Dumbbells:** next size up (25 → 35 → 45) — or keep adding reps until the jump is manageable. Heaviest pair is 45
 
 **Right now:** supinated rows are at 4x8 @ 145 — build to 4x10–12 before going to 155.
 

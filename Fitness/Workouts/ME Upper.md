@@ -38,7 +38,7 @@
 > The ME lift is the session. Accessories support it — they don't become a second workout.
 > Before adding anything, ask what job it does and whether something already in the session does that job. If yes, don't add it.
 
-> **Don't assume DB weights from barbell numbers.** Barbell strength doesn't transfer to single-arm rows or DB pressing — different leverage, different stabilizer demand. Program DB work off what's actually in the log (35s for ~10–12 reps), not off inference.
+> **Don't assume DB weights from barbell numbers.** Barbell strength doesn't transfer to single-arm rows or DB pressing — different leverage, different stabilizer demand. Program DB work off what's actually in the log (35s for ~10–12 reps; 45s, which arrived 12/19, start at 6–8 reps for press and lawnmowers), not off inference.
 
 > ### ⚠️ Alternate A/B every session
 > **"Preferred" does not mean "every time."** Consecutive ME Upper days must not be the same exercises. Check the last ME Upper in the log and run the *other* variation.
