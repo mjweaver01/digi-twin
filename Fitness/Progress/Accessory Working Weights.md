@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, weights, reference]
 owner: Mike
-updated: 2026-12-19
+updated: 2026-12-20
 status: current
 ---
 
@@ -24,7 +24,7 @@ What to load for every accessory. Main lifts and PRs live in [[Fitness/Progress/
 | Lawnmowers | **45 lb DB** | 4 x 6–8 | ✅ 12/19 first session with 45s (reps not reported). Build to 10 |
 | Pull-ups / Chin-ups | **BW** | 4 x 6–12 | ✅ |
 | **— Pressing —** | | | |
-| DB Incline / Flat Press | **45 lb DBs** | 4 x 6–8 | ⚠️ new 45s 12/19 (35s x 10–12 logged before). Build to 10–12 |
+| DB Incline / Flat Press | **45 lb DBs** | 4 x 6–8 | ✅ 12/20 flat press with 45s (reps not reported). Build to 10–12 |
 | Arnold Press | **35 lb DBs** | 4 x 10–12 | ✅ |
 | **— Triceps —** | | | |
 | JM Press | **65.5** (25/side) | 3 x 8–10 | ⚠️ |
@@ -51,7 +51,7 @@ Speed lifts cycle through three sessions — **50% → 55% → 60%** of the curr
 | 3 — 60% | **140** | **185** | **205** |
 | *Based on* | *bench 235 (11/30)* | *box squat 305 (10/19)* | *deadlift 345 (11/3)* |
 
-**Next up:** DE Upper → step 3 (**140**, 12/20). DE Lower → step 3 (**185 / 205**); 12/19 step 2 ran at 185 / 195. Full detail in [[Fitness/Workouts/Program Status]].
+**Next up:** DE Upper → step 1 (**120**); 12/20 step 3 ran at 140. DE Lower → step 3 (**185 / 205**); 12/19 step 2 ran at 185 / 195. Full detail in [[Fitness/Workouts/Program Status]].
 
 ---
 
@@ -98,6 +98,8 @@ Use these to estimate a first weight, then mark it ⚠️ until it's logged.
 
 | Date | Exercise | Weight x Reps | Notes |
 |---|---|---|---|
+| 2026-12-20 | Flat DB Press | 45 lb DBs | First press with the 45s. Reps not reported |
+| 2026-12-20 | Cross-Body Hammer Curls | 25 lb DBs, all sets | Reps not reported. Plan was half 25s / half 35s |
 | 2026-12-19 | Lawnmowers | 45 lb DB | First session with the 45s. Sets and reps not reported |
 | 2026-12-19 | DB Curls + Hammer Curls | 25 lb DBs, all sets | Reps not reported. Plan was half 25s / half 35s |
 | 2026-12-15 | DB Curls + Hammer Curls | 35 lb DBs for about half the sets, 25s for the rest | Reps not reported. Building toward all sets at 35 |

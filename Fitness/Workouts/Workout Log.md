@@ -1,20 +1,20 @@
 # Workout Log
 
-## 2026-12-20 — DE Upper (Wave 3 of 3 — 60%)
+## 2026-12-20 — DE Upper (Wave 3 of 3 — 60%) ✓
 
-**Feel:** —
+**Feel:** 8
 **Notes:** Upper day, alternating off 12/19's lower. Last upper (12/17) was ME, so this one is **DE**. Wave position 3 of 3 = 60% of 235 ≈ **140**. Straight weight, no bands. Rotate grip close/medium/wide, 3 sets each. **Bar speed governs.**
 
 Second day of the block (12/18 rest) — rest 12/21, then lower (12/22): ME Lower. Accessories picked by longest gap; nothing repeats from 12/17 or 12/19. Flat DB press is the first press with the 45s.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Speed Bench Press | 9 x 3 | **140 lbs** | 60% of 235. Rotate grip: 3 close / 3 medium / 3 wide. 45–60s rest |
-| Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows ran 12/17, lawnmowers 12/19 |
-| Flat DB Press | 4 x 6–8 | **45 lb DBs** | First press with the 45s (was 35s x 10–12). Feet planted. Build to 10–12 before going heavier |
-| Rolling DB Tricep Extensions | 3 x 10–12 | 25 lb DBs | Longest gap of the tricep options |
-| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
-| Cross-Body Hammer Curls | 3 x 12–15 | 25–35 lb DBs | Half the sets at 25s, half at 35s. All 25s on 12/19 |
+| Speed Bench Press | 9 x 3 | **140 lbs** | ✓ Done. Weight not reported, logged as planned (60% of 235). Rotate grip: 3 close / 3 medium / 3 wide |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | ✓ Vertical pull; rows ran 12/17, lawnmowers 12/19 |
+| Flat DB Press | 4 x 6–8 | **45 lb DBs** | ✓ First press with the 45s (was 35s x 10–12). Reps not reported. Build to 10–12 before going heavier |
+| Rolling DB Tricep Extensions | 3 x 10–12 | **25 lb DBs** | ✓ 25s as planned |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | ✓ Assumed 25/side as planned ("25s for the rest") |
+| Cross-Body Hammer Curls | 3 x 12–15 | **25 lb DBs** | ✓ 25s for all sets (planned half 25 / half 35). Reps not reported |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 
 ---
