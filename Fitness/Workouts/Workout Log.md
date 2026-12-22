@@ -1,5 +1,24 @@
 # Workout Log
 
+## 2026-12-22 — ME Lower (Paused Squat)
+
+**Feel:** —
+**Notes:** Lower day, alternating off 12/20's DE Upper. Last lower (12/19) was DE, so this one is **ME**. **Paused squat** hits the named weak point (bottom of the squat / forward lean) and is the stalest eligible lower lift (225x3 on 10/12). Front squat (205x3) and Anderson (235x3) have both moved since, so aim **230x3**; if 225 moves well, try **235x3**. Jumps in 5s near the top. Full **2–3s pause** at the bottom, stay tight, chest up, drive the upper back into the bar. Safety arms ~1" below the bottom on every set. Moderate Valsalva.
+
+First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/24. Box squat (305 on 10/19) is the other stale lift; test it before the DE Lower wave resets. Accessories picked by longest gap; heavy rows also work the forward lean.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Paused Squat | Ramp → top triple | 45 / 95 / 135 / 165 / 185 / 205 / 215 / 225 / **230** | 2–3s pause each rep. Target 230x3 (+5 over 225x3, 10/12); 235x3 if it moves well |
+| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
+| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
+| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
+
+---
+
 ## 2026-12-20 — DE Upper (Wave 3 of 3 — 60%) ✓
 
 **Feel:** 8
