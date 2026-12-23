@@ -1,8 +1,8 @@
 # Workout Log
 
-## 2026-12-22 — ME Lower (Paused Squat)
+## 2026-12-22 — ME Lower (Paused Squat) ✓
 
-**Feel:** —
+**Feel:** 7
 **Notes:** Lower day, alternating off 12/20's DE Upper. Last lower (12/19) was DE, so this one is **ME**. **Paused squat** hits the named weak point (bottom of the squat / forward lean) and is the stalest eligible lower lift (225x3 on 10/12). Front squat (205x3) and Anderson (235x3) have both moved since, so aim **230x3**; if 225 moves well, try **235x3**. Jumps in 5s near the top. Full **2–3s pause** at the bottom, stay tight, chest up, drive the upper back into the bar. Safety arms ~1" below the bottom on every set. Moderate Valsalva.
 
 First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/24. Box squat (305 on 10/19) is the other stale lift; test it before the DE Lower wave resets. Accessories picked by longest gap; heavy rows also work the forward lean.
@@ -11,13 +11,13 @@ First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/
 |---|---|---|---|
 | Paused Squat | Ramp → top triple | 45 / 95 / 135 / 165 / 185 / 205 / 215 / 225 / **235 x3 (PR)** | ✓ +10 over 225x3 (10/12). Went to the 235x3 option. Ramp sets not reported, logged as planned |
 | ~~KB Swings~~ | — | — | ⛔ Skipped — hot Pilates tomorrow (12/23) |
-| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
-| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
-| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
-| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | ✓ Done. Weight and reps not reported, logged as planned |
+| DB Curls | 3 x 10–12 | **25–35 lb DBs** | ✓ Done. Weights and reps not reported, logged as planned (half 25s, half 35s) |
+| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | ✓ Done. Weights and reps not reported, logged as planned (half 25s, half 35s) |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | ✓ Done |
 | ~~Toes-to-Bar~~ | — | — | ⛔ Skipped — hot Pilates tomorrow (12/23) |
 
-**Update 12/22 (in progress):** paused squat 235x3 PR done. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (the day planned as ME Upper; schedule unchanged for now). Rows, curls and pull-aparts not reported yet.
+**Result 12/22:** paused squat 235x3 PR. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (the day planned as ME Upper; schedule unchanged for now). Rows, curls and pull-aparts done, numbers not reported. Feel 7.
 
 ---
 
