@@ -9,13 +9,15 @@ First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Paused Squat | Ramp → top triple | 45 / 95 / 135 / 165 / 185 / 205 / 215 / 225 / **230** | 2–3s pause each rep. Target 230x3 (+5 over 225x3, 10/12); 235x3 if it moves well |
-| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven |
+| Paused Squat | Ramp → top triple | 45 / 95 / 135 / 165 / 185 / 205 / 215 / 225 / **235 x3 (PR)** | ✓ +10 over 225x3 (10/12). Went to the 235x3 option. Ramp sets not reported, logged as planned |
+| ~~KB Swings~~ | — | — | ⛔ Skipped — hot Pilates tomorrow (12/23) |
 | Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
 | DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
 | Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
-| Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
+| ~~Toes-to-Bar~~ | — | — | ⛔ Skipped — hot Pilates tomorrow (12/23) |
+
+**Update 12/22 (in progress):** paused squat 235x3 PR done. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (the day planned as ME Upper; schedule unchanged for now). Rows, curls and pull-aparts not reported yet.
 
 ---
 
