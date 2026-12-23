@@ -1,5 +1,37 @@
 # Workout Log
 
+## 2026-12-25 — Rest Day
+
+**Feel:** —
+**Notes:** Christmas: driving to Youngstown in the morning and back. Rest.
+
+---
+
+## 2026-12-24 — ME Upper (Close-Grip Bench)
+
+**Feel:** —
+**Notes:** Upper day, moved from 12/23 (hot Pilates). Last upper (12/20) was DE, so this one is **ME**. **Close-grip bench** is the stalest eligible upper lift (195x3 on 11/6). Bench has gone 225 → 235 since, so aim **200x3**; if 195 moves well, try **205x3**. Jumps in 5s near the top. Hands about shoulder width, elbows tucked, **feet planted** (no Larsen). Safety arms set just below the chest. Moderate Valsalva.
+
+Second day of the block (12/23 Pilates, 12/22 lifting), then rest 12/25 for the Youngstown drive. Close-grip is a lockout press, so no tricep accessory. Accessories run the A side, since 12/17 ran rows, Arnold press and EZ curls; arms take the pair not used on 12/22.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Close-Grip Bench | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / 195 / **200** | Target 200x3 (+5 over 195x3, 11/6); 205x3 if it moves well |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows ran 12/22 |
+| DB Incline Press | 4 x 6–8 | **45 lb DBs** | Feet planted. Flat press ran 12/20 with the 45s. Build to 10–12 before going heavier |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. Drop to 25s if form slips |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-23 — Recovery (Hot Pilates)
+
+**Feel:** —
+**Notes:** Hot Pilates, no lifting. Took the place of the planned ME Upper, which moves to 12/24.
+
+---
+
 ## 2026-12-22 — ME Lower (Paused Squat) ✓
 
 **Feel:** 7
@@ -17,7 +49,7 @@ First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | ✓ Done |
 | ~~Toes-to-Bar~~ | — | — | ⛔ Skipped — hot Pilates tomorrow (12/23) |
 
-**Result 12/22:** paused squat 235x3 PR. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (the day planned as ME Upper; schedule unchanged for now). Rows, curls and pull-aparts done, numbers not reported. Feel 7.
+**Result 12/22:** paused squat 235x3 PR. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (ME Upper moved to 12/24). Rows, curls and pull-aparts done, numbers not reported. Feel 7.
 
 ---
 
