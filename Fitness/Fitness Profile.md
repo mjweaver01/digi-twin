@@ -14,9 +14,10 @@ status: current
 - Peak CrossFit physique: ~170 lbs lean
 - Stopped training → drifted to 175 lbs, accumulating fat
 - Inadvertent fast over ~5 months → dropped to 155–160 lbs (lost muscle alongside fat)
-- **Current goal (since 2026-12-24): get stronger while slimming down.** Mike's words: "i want to get stronger but try to 'slim down' if i can, i feel heavy and i think 170-180 is the comfortable weight for me"
+- **Current goal (since 2026-12-24): keep getting stronger, hold bodyweight steady, ideally lose some body fat.** Not a cut. Mike's words: "i want to get stronger", then "really not 'slimming down' just maintaining weight but ideally losing some body fat"
   - Strength still comes from progressive overload on ME/DE days; the conjugate program stays as it is
-  - Lose slowly so strength keeps climbing (starting estimate: 180 first, ~0.5–0.75 lb/week)
+  - Starting estimate: hold about 180–187. Track progress by waist at the navel (morning, before eating), since the scale won't show much
+  - Note: he said 170–180 feels like his comfortable weight (12/24). That's context, not a target
   - Still strength training, not a CrossFit conditioning mindset — no metcons
 - **Previous goal (Jun–Dec 2026): bulk** — Westside-style mass and strength. Took him from 155–160 to 187 (12/24)
 
@@ -24,7 +25,7 @@ status: current
 | Field | Value |
 |---|---|
 | Weight | See [[Fitness/Progress/Weight Log]] — **single source of truth** (don't duplicate the number here) |
-| Target | Stronger at 170–180 lbs (his comfortable range); 180 first |
+| Target | Stronger at a steady bodyweight (~180–187, starting estimate), less body fat |
 | Training Experience | Advanced — CrossFit certified, works at Westside Barbell |
 
 ## Training
@@ -71,7 +72,7 @@ status: current
 
 **Morning + lunch, estimate:** ~1,100–1,300 cal / ~125–155g protein. ⚠️ Estimate: assumes 2% cottage cheese (~203 cal / 31g protein / ~918mg sodium per cup) and Kodiak waffles at ~250 cal / 12g protein per 2. Red Bull size and cottage cheese brand unknown. Dinner and snacks not yet described.
 
-**Calorie target (starting estimate, 2026-12-24):** ~2,400 cal/day, for ~0.5–0.75 lb/week loss toward 180 first. Adjust from the average of 2–3 morning weigh-ins a week. (Bulk era, Jun–Dec 2026: 2800–3000+ cal/day surplus.)
+**Calorie target (starting estimate, 2026-12-24):** ~2,700 cal/day, roughly maintenance, to hold bodyweight steady. Adjust from the average of 2–3 morning weigh-ins a week and the waist trend. (Bulk era, Jun–Dec 2026: 2800–3000+ cal/day surplus.)
 **Protein target (starting estimate):** 160–185g/day — kept high to hold strength and muscle while losing
 
 ### Supplements (Optimum Nutrition)
@@ -82,7 +83,7 @@ status: current
 
 ## Calorie & Protein Boosters
 
-> ⚠️ **Written for the bulk (Jun–Dec 2026).** While slimming down, don't use these to add calories. Use them only to reach the protein target within the calorie target, favoring the lean, high-protein items.
+> ⚠️ **Written for the bulk (Jun–Dec 2026).** While holding weight, don't use these to add calories. Use them only to reach the protein target within the calorie target, favoring the lean, high-protein items.
 
 ### Daytime (anytime)
 Bulk-era additions (small volume, high density):

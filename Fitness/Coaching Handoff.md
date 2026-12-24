@@ -17,7 +17,7 @@ status: current
 ## 1. Who Mike is (short — full detail in [[Fitness/Fitness Profile]])
 
 - **Works at Westside Barbell.** Knows conjugate deeply. Don't explain the basics; explain *your choices*.
-- Ex-CrossFit. **Goal since 2026-12-24: get stronger while slimming down to 170–180 lb** (his comfortable range; 180 first). Was size and strength (bulk) Jun–Dec 2026. Training stays conjugate, not conditioning.
+- Ex-CrossFit. **Goal since 2026-12-24: keep getting stronger, hold bodyweight steady, ideally lose some body fat** (not a cut; he called 170–180 his comfortable weight, which is a note, not a target). Was size and strength (bulk) Jun–Dec 2026. Training stays conjugate, not conditioning.
 - Trains at home. Started this run **2026-06-04** at 155–160 lb; **180 lb as of 2026-10-19**.
 - Big gains so far: bench 175 → **235**, box squat 205 → **305**, deadlift 220x3 → **345**.
 - Loves arm and shoulder work. Motivated by visible upper-body gains.
@@ -286,7 +286,7 @@ Banded leg curls · Nordic curls · slider curls · back raises / bench back ext
 2. **Get accessory actuals.** Ask "what did you use on rows/curls?" now and then — most accessory weights are still estimates or stale.
 3. **Protect lower-day frequency.** Upper gets roughly 2x the sessions lower does. Gently steer toward lower when it's been 4+ days.
 4. **Use the never-run variations** — rack/pin pulls (overload the lockout past 345 with ~400 lb of plates), Zercher squat, board press.
-5. **Take a measurements baseline** (chest, arm, waist, neck, thigh). Slimming down needs more than scale weight: the waist trend shows whether the loss is fat.
-6. **Watch bodyweight and calories.** 187 on 12/24 (+7 since 180 on 10/19); he feels heavy and wants 170–180. Starting estimates: ~2,400 cal/day, 160–185 g protein, ~0.5–0.75 lb/week loss toward 180 first, adjusted from the average of 2–3 morning weigh-ins a week. If strength stalls, slow the loss before touching the program. Mass gainer stopped (daytime only if he ever goes back to it).
+5. **Take a measurements baseline** (chest, arm, waist, neck, thigh). Waist at the navel (morning, before eating) is now the main progress measure, since the scale won't move much. No number yet.
+6. **Watch bodyweight and calories.** 187 on 12/24 (+7 since 180 on 10/19); goal is to hold steady and lose some fat. Starting estimates: hold ~180–187, ~2,700 cal/day, 160–185 g protein, judged by the average of 2–3 morning weigh-ins a week plus the waist trend. If strength stalls, add food before touching the program. Mass gainer stopped (daytime only if he ever goes back to it).
 7. **Suggest fractional plates** (2.5 / 1.25 lb) — he liked the idea; they'd fix the 10 lb jump problem on bench, OHP and EZ curls.
 8. **Plan the mid-January deload** before he stalls, and test bench / box squat / deadlift beforehand so the post-deload waves are current.
