@@ -287,6 +287,6 @@ Banded leg curls · Nordic curls · slider curls · back raises / bench back ext
 3. **Protect lower-day frequency.** Upper gets roughly 2x the sessions lower does. Gently steer toward lower when it's been 4+ days.
 4. **Use the never-run variations** — rack/pin pulls (overload the lockout past 345 with ~400 lb of plates), Zercher squat, board press.
 5. **Take a measurements baseline** (chest, arm, waist, neck, thigh). The bulk needs more than scale weight.
-6. **Watch bodyweight and calories.** Gain is slowing; the profile says the gap is calories (full daytime mass gainer serving is the biggest lever; never in the evening).
+6. **Watch bodyweight and calories.** 187 on 12/24 (+7 since 180 on 10/19). Mike stopped the mass gainer a while before 12/24, so it's no longer a lever unless he goes back to it (daytime only, never in the evening). Current meals are in the Fitness Profile.
 7. **Suggest fractional plates** (2.5 / 1.25 lb) — he liked the idea; they'd fix the 10 lb jump problem on bench, OHP and EZ curls.
 8. **Plan the mid-January deload** before he stalls, and test bench / box squat / deadlift beforehand so the post-deload waves are current.

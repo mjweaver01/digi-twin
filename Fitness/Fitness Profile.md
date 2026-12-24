@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, profile]
 owner: Mike
-updated: 2026-12-19
+updated: 2026-12-24
 status: current
 ---
 
@@ -59,22 +59,22 @@ status: current
 *No reverse hyper, no chains, no monolift — program around this accordingly*
 
 ## Nutrition
-**Meal structure:** 2 meals/day + shakes
+**Meal structure:** 2 meals/day + shakes (updated 2026-12-24 from Mike's description)
 
 | Meal | Details |
 |---|---|
-| Pre-lunch | Protein shake |
-| Lunch | Chicken or salmon + rice or yams + avocado, almonds/mixed nuts, cheese, egg, or baby greens w/ balsamic |
+| Morning | 30g protein shake + a Red Bull |
+| Lunch (daily) | 2 Kodiak waffles, 2–3 cups cottage cheese, strawberries, 20g Chobani protein drink |
 | Dinner | Eat to fullness — no strict structure |
-| Supplements | Mass gainer (daytime only), pre-workout with creatine (daily) |
+| Supplements | Pre-workout with creatine (daily). Mass gainer **stopped** a while before 12/24 |
 
-**Typical lunch macros:** ~870–970 cal / ~46–57g protein / ~80–87g carbs / ~34–43g fat
+**Morning + lunch, estimate:** ~1,100–1,300 cal / ~125–155g protein. ⚠️ Estimate: assumes 2% cottage cheese (~203 cal / 31g protein / ~918mg sodium per cup) and Kodiak waffles at ~250 cal / 12g protein per 2. Red Bull size and cottage cheese brand unknown. Dinner and snacks not yet described.
 
 **Caloric goal:** 2800–3000+ cal/day (aggressive surplus for bulk)
 **Protein target:** 155–185g/day (1.0–1.2g per lb bodyweight)
 
 ### Supplements (Optimum Nutrition)
-- **Mass gainer (full serving):** ~1250 cal / ~50g protein — highest calorie/protein density item in the diet. Half serving = ~625 cal / ~25g protein.
+- **Mass gainer — stopped** (Mike said 12/24 he stopped it a while ago). If he goes back to it: full serving ~1250 cal / ~50g protein, half serving ~625 cal / ~25g protein.
   - ⚠️ **DAYTIME ONLY** — evening/nighttime use causes blood sugar spike, sweating, and disrupted sleep. Take in the morning, pre-workout, or post-workout only. Do NOT suggest as an evening calorie closer.
 - **Pre-workout w/ creatine:** 1 scoop morning + 1 scoop before workout = 1 full serving (daily)
 - **Whey (Gold Standard) + whole milk:** ~270 cal / ~32g protein per shake
@@ -83,7 +83,7 @@ status: current
 
 ### Daytime (anytime)
 High-leverage additions to close the calorie gap — small volume, high density:
-- **Full mass gainer serving** — ~1250 cal / ~50g protein, single biggest lever (daytime only — see above)
+- **Mass gainer** — stopped; only if Mike chooses to go back to it (~1250 cal / ~50g protein per full serving, daytime only — see above)
 - **Double chicken at lunch** — 4oz → 8oz adds ~200 cal / 50g protein
 - **Olive oil on rice** — 1 tbsp = ~120 cal, tasteless
 - **4–6 eggs** — ~70 cal / 6g protein each
