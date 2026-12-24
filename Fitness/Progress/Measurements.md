@@ -16,5 +16,5 @@ Body measurements — scale weight alone hides whether the change is fat or musc
 
 ## Notes
 
-- **Waist at the navel is the main progress measure now** (goal since 12/24: hold bodyweight, lose some fat). Measure in the morning, before eating. Waist down + chest/arm holding at a steady weight = losing fat, keeping muscle (bulk era: chest/arm up + waist flat = clean bulk)
+- **Waist at the navel is a main progress measure now**, alongside bodyweight (goal since 12/24: 175 lb, mainly fat loss). Measure in the morning, before eating. Waist down + chest/arm holding = losing fat, keeping muscle (bulk era: chest/arm up + waist flat = clean bulk)
 - Measure with a soft tape, same landmarks each time (widest point of arm, nipple-line chest, navel waist)

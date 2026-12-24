@@ -8,7 +8,7 @@ status: current
 
 # Weight Log
 
-**Goal (since 2026-12-24):** keep getting stronger, hold bodyweight steady (~180–187, starting estimate), ideally lose some body fat. Not a cut. Mike said 170–180 feels like his comfortable weight; that's a note, not a target. Waist ([[Measurements]]) is the main progress measure. Previous goal (Jun–Dec 2026): rebuild lean mass from 155–160 back to 170+ (reached Aug 2026), then bulked on to 187.
+**Goal (since 2026-12-24):** get to **175 lbs**, mainly by losing body fat, while getting stronger. Starting estimate: at most ~0.5 lb/week (around June 2027). Mike finds 170–180 comfortable. Track waist ([[Measurements]]) alongside bodyweight. Previous goal (Jun–Dec 2026): rebuild lean mass from 155–160 back to 170+ (reached Aug 2026), then bulked on to 187.
 
 Track 2–3 morning weigh-ins a week; go by their average. Weigh in same conditions each time (morning, before eating, after bathroom).
 
@@ -43,6 +43,6 @@ Track 2–3 morning weigh-ins a week; go by their average. Weigh in same conditi
 ## Notes
 - Weight loss was unintentional — muscle loss likely alongside fat
 - Recomposition goal: add muscle, minimize fat gain
-- Maintenance (starting estimate, 12/24): the weekly average should stay roughly flat; judge by the average, not single readings. Fat loss shows up in the waist, not the scale
+- Toward 175 (starting estimate, 12/24): lose no more than ~0.5 lb/week; judge by the weekly average, not single readings. Waist should drop along with the scale
 - Bulk era (Jun–Dec 2026): expected ~0.5–1 lb/week gain on a clean surplus
 - Use progress photos alongside scale weight — scale alone is misleading during recomp

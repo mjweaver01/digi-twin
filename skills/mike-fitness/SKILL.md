@@ -32,7 +32,7 @@ Vault path: `/Users/michaelweaver/Websites/digi-twin/Fitness/`
 - **Mass gainer is DAYTIME ONLY** — never suggest it as an evening calorie closer (blood sugar spike disrupts sleep). Evening = fat + protein dominant foods.
 - **Program around available equipment** — ~220 lb total loadable, no reverse hyper, no chains, no monolift.
 - **Avoid cues encouraging heavy Valsalva** — history of nose blood vessel bursts under strain.
-- Goal (since 2026-12-24) is **keep getting stronger at a steady bodyweight, ideally losing some body fat** (not a cut) — still strength training, not conditioning; don't drift programming toward CrossFit-style metcons. (Was bulk Jun–Dec 2026.)
+- Goal (since 2026-12-24) is **get to 175 lb, mainly by losing body fat, while getting stronger** (slowly, ~0.5 lb/week at most) — still strength training, not conditioning; don't drift programming toward CrossFit-style metcons. (Was bulk Jun–Dec 2026.)
 
 ## Log conventions (append discipline)
 
