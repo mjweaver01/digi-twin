@@ -25,10 +25,10 @@ Second day of the block (12/23 Pilates, 12/22 lifting), then rest 12/25 for the 
 
 ---
 
-## 2026-12-23 — Recovery (Hot Pilates) ✓
+## 2026-12-23 — Recovery (Hot Power Pilates) ✓
 
-**Feel:** —
-**Notes:** Hot Pilates, no lifting. Done. Feel and details not reported. Took the place of the planned ME Upper, which moves to 12/24.
+**Feel:** 6
+**Notes:** Hot power Pilates, no lifting. Hard: Mike said "it was hard and I had to stop". Burned 256 calories, against his usual ~100–125 for Pilates. Took the place of the planned ME Upper, which moves to 12/24.
 
 ---
 
