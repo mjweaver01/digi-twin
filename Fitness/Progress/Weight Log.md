@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, weight]
 owner: Mike
-updated: 2026-09-24
+updated: 2026-12-24
 status: current
 ---
 
@@ -26,6 +26,7 @@ Track weekly. Weigh in same conditions each time (morning, before eating, after 
 | 2026-08-21 | 175 | Back to the pre-cut number, but lean this time. +5 lbs over the month. |
 | 2026-09-24 | 178 | +3 lbs in ~5 weeks. Includes the Cincinnati trip (9/15–9/17). |
 | 2026-10-19 | 180 | +2 lbs in ~4 weeks. Logged the day of the 305 box squat PR. |
+| 2026-12-24 | 187 | +7 lbs in ~9 weeks (~0.75 lb/week). Morning weigh-in, felt "full". |
 
 ---
 
