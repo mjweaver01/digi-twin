@@ -108,7 +108,7 @@ status: current
 ⚠️ **Stalest ME lifts:** box squat (10/19), close-grip (11/6). Rotate these in next. Paused squat refreshed 12/22 (235x3, ~77% of the 305 box squat). Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
 **Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard). 12/17 ME Upper: 8. 12/19 DE Lower: 6 (went heavier than planned on the speed lifts). 12/20 DE Upper: 8. 12/22 ME Lower: 7 (paused squat 235x3 PR).
-**Schedule:** 12/23 hot Pilates (recovery, no lifting). ME Upper moved to 12/24 (close-grip bench, target 200x3). 12/25 rest (Christmas drive to Youngstown and back). KB swings and toes-to-bar were skipped 12/22 to save for Pilates.
+**Schedule:** 12/23 hot Pilates done (recovery, no lifting). ME Upper moved to 12/24 (close-grip bench, target 200x3). 12/25 rest (Christmas drive to Youngstown and back). KB swings and toes-to-bar were skipped 12/22 to save for Pilates.
 **Equipment:** 45 lb dumbbells **arrived 12/19** — now used for DB press and lawnmowers at fewer reps (4 x 6–8, build up before going heavier). Arnold press stays 35s. **No curls with 45s** (Mike can't curl them, 12/19): curls stay half the sets at 25s, half at 35s. Ask Feel (1–10) after each session; it's the deload signal.
 
 **Weak points:**

@@ -25,10 +25,10 @@ Second day of the block (12/23 Pilates, 12/22 lifting), then rest 12/25 for the 
 
 ---
 
-## 2026-12-23 — Recovery (Hot Pilates)
+## 2026-12-23 — Recovery (Hot Pilates) ✓
 
 **Feel:** —
-**Notes:** Hot Pilates, no lifting. Took the place of the planned ME Upper, which moves to 12/24.
+**Notes:** Hot Pilates, no lifting. Done. Feel and details not reported. Took the place of the planned ME Upper, which moves to 12/24.
 
 ---
 
