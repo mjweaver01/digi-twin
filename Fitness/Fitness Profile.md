@@ -14,16 +14,17 @@ status: current
 - Peak CrossFit physique: ~170 lbs lean
 - Stopped training → drifted to 175 lbs, accumulating fat
 - Inadvertent fast over ~5 months → dropped to 155–160 lbs (lost muscle alongside fat)
-- **Current goal: get bulky — Westside-style mass and strength, not a lean/athletic build**
-  - Westside athletes are known for thick, powerful upper bodies, massive backs, and overall size
-  - Strength drives size — progressive overload on ME/DE days is the mechanism
-  - Shift away from CrossFit conditioning mindset; embrace heavier food, heavier lifts, more volume
+- **Current goal (since 2026-12-24): get stronger while slimming down.** Mike's words: "i want to get stronger but try to 'slim down' if i can, i feel heavy and i think 170-180 is the comfortable weight for me"
+  - Strength still comes from progressive overload on ME/DE days; the conjugate program stays as it is
+  - Lose slowly so strength keeps climbing (starting estimate: 180 first, ~0.5–0.75 lb/week)
+  - Still strength training, not a CrossFit conditioning mindset — no metcons
+- **Previous goal (Jun–Dec 2026): bulk** — Westside-style mass and strength. Took him from 155–160 to 187 (12/24)
 
 ## Current Stats
 | Field | Value |
 |---|---|
 | Weight | See [[Fitness/Progress/Weight Log]] — **single source of truth** (don't duplicate the number here) |
-| Target | Bulky, Westside-style build |
+| Target | Stronger at 170–180 lbs (his comfortable range); 180 first |
 | Training Experience | Advanced — CrossFit certified, works at Westside Barbell |
 
 ## Training
@@ -70,8 +71,8 @@ status: current
 
 **Morning + lunch, estimate:** ~1,100–1,300 cal / ~125–155g protein. ⚠️ Estimate: assumes 2% cottage cheese (~203 cal / 31g protein / ~918mg sodium per cup) and Kodiak waffles at ~250 cal / 12g protein per 2. Red Bull size and cottage cheese brand unknown. Dinner and snacks not yet described.
 
-**Caloric goal:** 2800–3000+ cal/day (aggressive surplus for bulk)
-**Protein target:** 155–185g/day (1.0–1.2g per lb bodyweight)
+**Calorie target (starting estimate, 2026-12-24):** ~2,400 cal/day, for ~0.5–0.75 lb/week loss toward 180 first. Adjust from the average of 2–3 morning weigh-ins a week. (Bulk era, Jun–Dec 2026: 2800–3000+ cal/day surplus.)
+**Protein target (starting estimate):** 160–185g/day — kept high to hold strength and muscle while losing
 
 ### Supplements (Optimum Nutrition)
 - **Mass gainer — stopped** (Mike said 12/24 he stopped it a while ago). If he goes back to it: full serving ~1250 cal / ~50g protein, half serving ~625 cal / ~25g protein.
@@ -81,8 +82,10 @@ status: current
 
 ## Calorie & Protein Boosters
 
+> ⚠️ **Written for the bulk (Jun–Dec 2026).** While slimming down, don't use these to add calories. Use them only to reach the protein target within the calorie target, favoring the lean, high-protein items.
+
 ### Daytime (anytime)
-High-leverage additions to close the calorie gap — small volume, high density:
+Bulk-era additions (small volume, high density):
 - **Mass gainer** — stopped; only if Mike chooses to go back to it (~1250 cal / ~50g protein per full serving, daytime only — see above)
 - **Double chicken at lunch** — 4oz → 8oz adds ~200 cal / 50g protein
 - **Olive oil on rice** — 1 tbsp = ~120 cal, tasteless
@@ -98,7 +101,7 @@ Fat + protein dominant — slow-digesting, no blood sugar spike, won't disrupt s
 - **Protein shake with milk** — ~270 cal / 32g protein; much lower carb than mass gainer
 - **Eggs (2–3 scrambled)** — ~210 cal / 18g protein; protein + fat, no spike
 
-Main gap is calories, not protein. For evening, lean on fat-based foods rather than carb-heavy shakes.
+During the bulk the main gap was calories, not protein. Evening rule still holds: lean on fat- and protein-based foods rather than carb-heavy shakes.
 
 ## Program Principles
 

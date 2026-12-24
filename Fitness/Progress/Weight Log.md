@@ -8,9 +8,9 @@ status: current
 
 # Weight Log
 
-**Goal:** Rebuild lean mass from 155–160 lbs back to 170+ lbs lean
+**Goal (since 2026-12-24):** get stronger while slimming down to Mike's comfortable 170–180 lbs, 180 first. Previous goal (Jun–Dec 2026): rebuild lean mass from 155–160 back to 170+ (reached Aug 2026), then bulked on to 187.
 
-Track weekly. Weigh in same conditions each time (morning, before eating, after bathroom).
+Track 2–3 morning weigh-ins a week; go by their average. Weigh in same conditions each time (morning, before eating, after bathroom).
 
 ---
 
@@ -43,5 +43,6 @@ Track weekly. Weigh in same conditions each time (morning, before eating, after 
 ## Notes
 - Weight loss was unintentional — muscle loss likely alongside fat
 - Recomposition goal: add muscle, minimize fat gain
-- Expect ~0.5–1 lb/week gain on a clean surplus
+- Slim-down (starting estimate, 12/24): aim to lose ~0.5–0.75 lb/week, judged by the weekly average, not single readings
+- Bulk era (Jun–Dec 2026): expected ~0.5–1 lb/week gain on a clean surplus
 - Use progress photos alongside scale weight — scale alone is misleading during recomp
