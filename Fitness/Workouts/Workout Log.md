@@ -1,18 +1,11 @@
 # Workout Log
 
-## 2026-12-25 — Rest Day
+## 2026-12-26 — ME Upper (Close-Grip Bench)
 
 **Feel:** —
-**Notes:** Christmas: driving to Youngstown in the morning and back. Rest.
+**Notes:** Upper day, moved from 12/23 (hot Pilates), then from 12/24 (no workout). Last upper (12/20) was DE, so this one is **ME**. **Close-grip bench** is the stalest eligible upper lift (195x3 on 11/6). Bench has gone 225 → 235 since, so aim **200x3**; if 195 moves well, try **205x3**. Jumps in 5s near the top. Hands about shoulder width, elbows tucked, **feet planted** (no Larsen). Safety arms set just below the chest. Moderate Valsalva.
 
----
-
-## 2026-12-24 — ME Upper (Close-Grip Bench)
-
-**Feel:** —
-**Notes:** Upper day, moved from 12/23 (hot Pilates). Last upper (12/20) was DE, so this one is **ME**. **Close-grip bench** is the stalest eligible upper lift (195x3 on 11/6). Bench has gone 225 → 235 since, so aim **200x3**; if 195 moves well, try **205x3**. Jumps in 5s near the top. Hands about shoulder width, elbows tucked, **feet planted** (no Larsen). Safety arms set just below the chest. Moderate Valsalva.
-
-Second day of the block (12/23 Pilates, 12/22 lifting), then rest 12/25 for the Youngstown drive. Close-grip is a lockout press, so no tricep accessory. Accessories run the A side, since 12/17 ran rows, Arnold press and EZ curls; arms take the pair not used on 12/22.
+First day of the block (12/24 and 12/25 rest). Lower next (12/27): DE Lower, wave 3 of 3 (box 185 / speed deads 205), then rest 12/28. Close-grip is a lockout press, so no tricep accessory. Accessories run the A side, since 12/17 ran rows, Arnold press and EZ curls; arms take the pair not used on 12/22.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
@@ -23,12 +16,24 @@ Second day of the block (12/23 Pilates, 12/22 lifting), then rest 12/25 for the 
 | Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. Drop to 25s if form slips |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 
+## 2026-12-25 — Rest Day
+
+**Feel:** —
+**Notes:** Christmas: driving to Youngstown in the morning and back. Rest.
+
+---
+
+## 2026-12-24 — Rest Day
+
+**Feel:** —
+**Notes:** No workout. The planned ME Upper moved to 12/26.
+
 ---
 
 ## 2026-12-23 — Recovery (Hot Power Pilates) ✓
 
 **Feel:** 6
-**Notes:** Hot power Pilates, no lifting. Hard: Mike said "it was hard and I had to stop". Burned 256 calories, against his usual ~100–125 for Pilates. Took the place of the planned ME Upper, which moves to 12/24.
+**Notes:** Hot power Pilates, no lifting. Hard: Mike said "it was hard and I had to stop". Burned 256 calories, against his usual ~100–125 for Pilates. Took the place of the planned ME Upper, which moved to 12/24 and then to 12/26.
 
 ---
 
@@ -49,7 +54,7 @@ First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | ✓ Done |
 | ~~Toes-to-Bar~~ | — | — | ⛔ Skipped — hot Pilates tomorrow (12/23) |
 
-**Result 12/22:** paused squat 235x3 PR. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (ME Upper moved to 12/24). Rows, curls and pull-aparts done, numbers not reported. Feel 7.
+**Result 12/22:** paused squat 235x3 PR. KB swings and toes-to-bar skipped to save the hips and core for hot Pilates on 12/23 (ME Upper later moved to 12/26). Rows, curls and pull-aparts done, numbers not reported. Feel 7.
 
 ---
 
