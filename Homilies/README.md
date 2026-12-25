@@ -20,6 +20,8 @@ Homilies distilled from favorited Philosophizer conversations. Each file is a co
 | [The Name That Is: Four Letters and the Ground of Being](2026-06-20-the-tetragrammaton.md) | lets dive deep about the tetragrammaton | 2026-06-20 |
 | [The War Begins in the Mind: Taking Every Thought Prisoner](2026-06-20-thoughts-into-captivity.md) | can you elaborate on "bring all thoughts into captivity" | 2026-06-20 |
 | [The Word and the Wave: A Universe Spoken in Light](2026-06-30-everything-is-made-of-light.md) | expound of my thought - if everything is made of light... | 2026-06-30 |
+| [The Word in the Silence: Keeping Watch on Christmas Eve](2026-12-24-the-word-in-the-silence.md) | None: written from the Philosophizer library | 2026-12-24 |
+| [The Long Way Home: The Night God Became the Road](2026-12-25-the-long-way-home.md) | None: written from the Philosophizer library | 2026-12-25 |
 
 ## Extracting more
 
