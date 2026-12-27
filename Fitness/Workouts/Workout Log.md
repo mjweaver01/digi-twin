@@ -3,9 +3,9 @@
 ## 2026-12-27 — ME Upper (Close-Grip Bench)
 
 **Feel:** —
-**Notes:** Upper day, moved from 12/23 (hot Pilates), then from 12/24 and 12/26 (no workout). Last upper (12/20) was DE, so this one is **ME**. **Close-grip bench** is the stalest eligible upper lift (195x3 on 11/6). Bench has gone 225 → 235 since, so aim **200x3**; if 195 moves well, try **205x3**. Jumps in 5s near the top. Hands about shoulder width, elbows tucked, **feet planted** (no Larsen). Safety arms set just below the chest. Moderate Valsalva.
+**Notes:** Upper day, moved from 12/23 (hot Pilates), then from 12/24 (no workout) and 12/26 (walking pad recovery). Last upper (12/20) was DE, so this one is **ME**. **Close-grip bench** is the stalest eligible upper lift (195x3 on 11/6). Bench has gone 225 → 235 since, so aim **200x3**; if 195 moves well, try **205x3**. Jumps in 5s near the top. Hands about shoulder width, elbows tucked, **feet planted** (no Larsen). Safety arms set just below the chest. Moderate Valsalva.
 
-First day of the block (12/24–12/26 rest). Lower next (12/28): DE Lower, wave 3 of 3 (box 185 / speed deads 205), then rest 12/29. Close-grip is a lockout press, so no tricep accessory. Accessories run the A side, since 12/17 ran rows, Arnold press and EZ curls; arms take the pair not used on 12/22.
+First day of the block (12/24–12/25 rest, 12/26 walking pad recovery). Lower next (12/28): DE Lower, wave 3 of 3 (box 185 / speed deads 205), then rest 12/29. Close-grip is a lockout press, so no tricep accessory. Accessories run the A side, since 12/17 ran rows, Arnold press and EZ curls; arms take the pair not used on 12/22.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
@@ -18,10 +18,10 @@ First day of the block (12/24–12/26 rest). Lower next (12/28): DE Lower, wave 
 
 ---
 
-## 2026-12-26 — Rest Day
+## 2026-12-26 — Recovery (Walking Pad) ✓
 
 **Feel:** —
-**Notes:** No workout. The planned ME Upper moved to 12/27.
+**Notes:** No lifting. Walked on the walking pad for 20 minutes. The planned ME Upper moved to 12/27.
 
 ---
 
