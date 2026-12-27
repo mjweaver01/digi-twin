@@ -67,6 +67,13 @@ First day of the block (12/21 rest). Upper next (12/23): ME Upper, then rest 12/
 
 ---
 
+## 2026-12-21 — Rest Day
+
+**Feel:** —
+**Notes:** Planned rest after the 12/20 DE Upper.
+
+---
+
 ## 2026-12-20 — DE Upper (Wave 3 of 3 — 60%) ✓
 
 **Feel:** 8
@@ -2919,6 +2926,13 @@ Accessories picked by longest gap since last use, and deliberately avoiding yest
 
 ---
 
+## 2026-06-07 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day. Added later on Mike's word (12/27).
+
+---
+
 ## 2026-06-06 — ME Lower (Deadlift)
 
 **Feel:** —
@@ -2932,6 +2946,13 @@ Accessories picked by longest gap since last use, and deliberately avoiding yest
 | Arnold Press | 4 x 10 | 20 lb DBs | |
 | Hanging Knee-to-Chest / Sit-ups | 3 x 12 | BW | |
 | Band Pull-Aparts | 3 x 15 | band | |
+
+---
+
+## 2026-06-05 — Rest Day
+
+**Feel:** —
+**Notes:** Rest day. Added later on Mike's word (12/27).
 
 ---
 
