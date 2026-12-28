@@ -1,8 +1,8 @@
 # Workout Log
 
-## 2026-12-27 — ME Upper (Close-Grip Bench)
+## 2026-12-27 — ME Upper (Close-Grip Bench) ✓
 
-**Feel:** —
+**Feel:** 7 — felt a bit weak, probably from the time off
 **Notes:** Upper day, moved from 12/23 (hot Pilates), then from 12/24 (no workout) and 12/26 (walking pad recovery). Last upper (12/20) was DE, so this one is **ME**. **Close-grip bench** is the stalest eligible upper lift (195x3 on 11/6). Bench has gone 225 → 235 since, so aim **200x3**; if 195 moves well, try **205x3**. Jumps in 5s near the top. Hands about shoulder width, elbows tucked, **feet planted** (no Larsen). Safety arms set just below the chest. Moderate Valsalva.
 
 First day of the block (12/24–12/25 rest, 12/26 walking pad recovery). Lower next (12/28): DE Lower, wave 3 of 3 (box 185 / speed deads 205), then rest 12/29. Close-grip is a lockout press, so no tricep accessory. Accessories run the A side, since 12/17 ran rows, Arnold press and EZ curls; arms take the pair not used on 12/22.
@@ -10,11 +10,13 @@ First day of the block (12/24–12/25 rest, 12/26 walking pad recovery). Lower n
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
 | Close-Grip Bench | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / 195 / 200 / **205 x3 (PR)** | ✓ +10 over 195x3 (11/6). Mike reported "I hit 205"; logged as a triple per the plan (reps assumed, he can correct). Ramp sets not reported |
-| Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows ran 12/22 |
-| DB Incline Press | 4 x 6–8 | **45 lb DBs** | Feet planted. Flat press ran 12/20 with the 45s. Build to 10–12 before going heavier |
-| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
-| Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. Drop to 25s if form slips |
-| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | ✓ Done as planned (no changes reported, reps not reported) |
+| DB Incline Press | 4 x 6–8 | **45 lb DBs** | ✓ Done as planned (no changes reported, reps not reported) |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | ✓ Done as planned (no changes reported, reps not reported) |
+| Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | ✓ Done as planned, half 25s / half 35s (no changes reported, reps not reported) |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | ✓ Done as planned |
+
+**Result 12/27:** close-grip bench 205x3 PR (triple assumed). Accessories as planned. Feel 7: Mike felt a bit weak, probably from the days off.
 
 ---
 
