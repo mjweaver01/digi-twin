@@ -6,11 +6,16 @@ Homilies distilled from favorited Philosophizer conversations. Each file is a co
 
 | Homily | Source Conversation | Date |
 |---|---|---|
+| [The Words He Put on Our Lips: Learning to Pray the Our Father](2026-01-03-the-lords-prayer.md) | tell me about the lords prayer | 2026-01-03 |
+| [In No Wise: How a Trembling Heart Can Know](2026-01-04-truly-saved.md) | How can I know if I am truly saved according to the Puritans? | 2026-01-04 |
+| [The Name He Chose: Why the Son of God Called Himself the Son of Man](2026-01-11-son-of-man.md) | why does jesus call himself the son of man, if he is the son of god? | 2026-01-11 |
+| [The Towel and the Cup: On the Night He Was Betrayed](2026-04-02-maundy-thursday.md) | tell me about maundy thursday | 2026-04-02 |
 | [The School of Ascent: Why the Infinite Meets Us in a Finite World](2026-04-03-foreknowledge-and-freedom.md) | if god knows all, why does he choose for us to operate under free will | 2026-04-03 |
 | [Tremble and Stay: The Still, Dark Center of History](2026-04-03-good-friday.md) | today is good friday - dig deep on it | 2026-04-03 |
 | [The Day the Universe Changed Its Mind About Death](2026-04-05-easter-sunday-deep-dive.md) | Today is Easter Sunday - dig deep on it | 2026-04-05 |
 | [The Name Spoken in the Garden: An Easter Sunday of Sacred Reading](2026-04-05-easter-sunday-overview.md) | Today is Easter Sunday - can you give me an overview... | 2026-04-05 |
 | [The Veil Lifted: Reading Scripture as an Encounter, Not a Conquest](2026-04-05-how-to-read-the-bible.md) | How should I read the Bible? | 2026-04-05 |
+| [Ground to Stand On: How to Face the Last River](2026-04-27-facing-death.md) | How should I face death? | 2026-04-27 |
 | [Eternity in a Heart of Seasons](2026-06-20-a-time-for-everything.md) | elaborate on the ecclesiastes verse of time and a season | 2026-06-20 |
 | [The Restless Heart and the Open Door](2026-06-20-augustine-before-christ.md) | tell me about st augustine before he found christ | 2026-06-20 |
 | [Beautiful in Its Time: The Artistry of God and the Eternity in Our Hearts](2026-06-20-beautiful-in-its-time.md) | elaborate on "He has made everything beautiful in its time" | 2026-06-20 |
