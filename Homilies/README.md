@@ -27,6 +27,7 @@ Homilies distilled from favorited Philosophizer conversations. Each file is a co
 | [The Word and the Wave: A Universe Spoken in Light](2026-06-30-everything-is-made-of-light.md) | expound of my thought - if everything is made of light... | 2026-06-30 |
 | [The Word in the Silence: Keeping Watch on Christmas Eve](2026-12-24-the-word-in-the-silence.md) | None: written from the Philosophizer library | 2026-12-24 |
 | [The Long Way Home: The Night God Became the Road](2026-12-25-the-long-way-home.md) | None: written from the Philosophizer library | 2026-12-25 |
+| [Where Every Line Crosses: The Whisper and the Word](2026-12-28-where-every-line-crosses.md) | What is the nature of the Forms? | 2026-12-28 |
 
 ## Extracting more
 
