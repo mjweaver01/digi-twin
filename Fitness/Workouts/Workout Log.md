@@ -9,7 +9,7 @@ First day of the block (12/24–12/25 rest, 12/26 walking pad recovery). Lower n
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Close-Grip Bench | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / 195 / **200** | Target 200x3 (+5 over 195x3, 11/6); 205x3 if it moves well |
+| Close-Grip Bench | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / 195 / 200 / **205 x3 (PR)** | ✓ +10 over 195x3 (11/6). Mike reported "I hit 205"; logged as a triple per the plan (reps assumed, he can correct). Ramp sets not reported |
 | Pull-ups / Chin-ups | 4 x 6–12 | BW | Vertical pull; rows ran 12/22 |
 | DB Incline Press | 4 x 6–8 | **45 lb DBs** | Feet planted. Flat press ran 12/20 with the 45s. Build to 10–12 before going heavier |
 | EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |

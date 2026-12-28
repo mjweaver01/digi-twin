@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, prs]
 owner: Mike
-updated: 2026-12-22
+updated: 2026-12-27
 status: current
 ---
 
@@ -29,7 +29,7 @@ status: current
 | Pin Press | 205x3 | 2026-11-12 |
 | Anderson Squat | 235x3 | 2026-11-11 |
 | Overhead Press (strict) | 130x3 (single: 135x1, 9/27) | 2026-11-20 |
-| Close-Grip Bench | 195x3 | 2026-11-06 |
+| Close-Grip Bench | 205x3 | 2026-12-27 |
 
 ---
 
@@ -37,6 +37,7 @@ status: current
 
 | Date | Lift | Weight | Notes |
 |---|---|---|---|
+| 2026-12-27 | Close-Grip Bench | 205x3 | +10 over 195x3 (11/6). ~87% of the 235 bench. Reported as "I hit 205"; triple assumed per the plan |
 | 2026-12-22 | Paused Squat | 235x3 | +10 over 225x3 (10/12); 2–3s pause. ~77% of the 305 box squat, matching the Anderson squat (235x3). Bottom-position strength still climbing |
 | 2026-12-17 | Floor Press | 225 / 210x3 | Triple +5 over 205x3 (10/31); single is the best floor press logged, ~96% of the 235 bench. Feet flat, no bench needed |
 | 2026-12-15 | Front Squat | 205x3 | +5 over 200x3 (10/5), which needed a bounce on rep 3. ~67% of box squat (305) |
