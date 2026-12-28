@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -32,7 +32,7 @@ How much of our misery comes from being out of season — grieving what we shoul
 
 The mystics of Israel heard something more in these verses. In the Zohar's vision, time is not merely chronological — it is *ontological*, a window into the very structure of divine reality. Each moment corresponds to a configuration of the divine emanations, the Sefirot: "a time to embrace and a time to refrain" reflects the interplay of Chesed's expansive mercy and Gevurah's contracting judgment; "a time for war and a time for peace" reflects the cosmic tension between the Other Side and the realm of holiness. The fourteen couplets are not merely human observations — they are a **map of divine rhythm**.
 
-And the Zohar reveals something breathtaking about time itself: eternity "refers at once to our past, present, and future, for time exists only with regard to those who are still confined to their egoistic desires." Qohelet's seasons, then, point to **spiritual states**, not merely calendar moments. The *time to die* may happen while you are biologically living — it may be the death of the ego. The *time to be born* may be a spiritual rebirth in the middle years of an ordinary life. Read this way, the poem becomes a ladder of inner transformation. So ask yourself honestly: what in you is being uprooted right now? What is being planted? What must be torn before it can be sewn?
+And Israel's own psalm says something breathtaking about time itself: *"For a thousand years in thy sight are but as yesterday when it is past, and as a watch in the night"* (Psalm 90:4). What stretches before us as a long line of days stands whole before God. Qohelet's seasons, then, point to **spiritual states**, not merely calendar moments. The *time to die* may happen while you are biologically living — it may be the death of the ego. The *time to be born* may be a spiritual rebirth in the middle years of an ordinary life. Read this way, the poem becomes a ladder of inner transformation. So ask yourself honestly: what in you is being uprooted right now? What is being planted? What must be torn before it can be sewn?
 
 Three voices — the theologian, the emperor, the mystic — and one converging teaching: every season, even the season of suffering, is divinely appointed for the soul's education; the wise flow with the season rather than resisting it; and time itself is a spiritual reality drawing all things toward unity.
 
@@ -60,7 +60,7 @@ Third, *hold it loosely*. Every season under heaven ends — that is both its na
 
 ---
 
-**Scripture & Sources:** Ecclesiastes 3:1–11 (*hevel* — breath, vapor); Origen of Alexandria (the three levels of Scripture, *apokatastasis*); Marcus Aurelius, *Meditations* (*amor fati*, the inner citadel, the Logos); the Zohar (the Sefirot — Chesed, Gevurah — and time as spiritual state).
+**Scripture & Sources:** Ecclesiastes 3:1–11 (*hevel* — breath, vapor); Psalm 90:4; Origen of Alexandria (the three levels of Scripture, *apokatastasis*); Marcus Aurelius, *Meditations* (*amor fati*, the inner citadel, the Logos); the Zohar (the Sefirot — Chesed, Gevurah).
 
 *Source: "elaborate on the ecclesiasties verse of time and a season..." — 2026-06-20 · Conversation ID: `97b13f72-ede2-41e0-88ce-e429bf292b8f`*
 

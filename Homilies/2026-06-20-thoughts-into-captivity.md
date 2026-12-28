@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -36,13 +36,13 @@ But there is more, and John Wesley will not let us miss it: sin is not just forg
 
 The heart must be *changed*, not just restrained. And God changes hearts through the ordinary, daily means of grace: Scripture read and meditated on every day; prayer that is not merely formal but conversational and desperate; the Lord's Supper received regularly; and accountability — Wesley's class meetings gathered weekly around one piercing question: *"How is it with your soul?"*
 
-And to the one who fights but keeps falling, Wesley speaks with striking tenderness:
+And to the one who fights, and the one who fights but keeps falling, Wesley speaks with striking honesty:
 
 > *"Art thou daily fighting against all sin? and daily more than Conqueror? I acknowledge thee for a Child of God. O stand fast in thy glorious Liberty."*
 
-> *"Art thou fighting, but not conquering; striving for the Mastery, but not able to attain? Then thou art not yet walking fully in the Spirit — but follow on; and thou shalt know the Lord."*
+> *"Art thou fighting, but not conquering? striving for the mastery, but not able to attain? Then thou art not yet a believer in Christ; but follow on, and thou shalt know the Lord."*
 
-Notice: he does not condemn the one who struggles. He tells him to press on. The struggle itself is evidence of grace.
+Notice: he does not flatter the one who struggles, and he does not turn him away. He tells him to press on, and he gives him a promise. He saves his sharpest word for the one who is not fighting at all: *"Awake, thou sleeper!"* If you are struggling, you are awake.
 
 ## How the Capture Happens
 
@@ -52,9 +52,9 @@ Put these voices together and a concrete strategy emerges for the daily fight.
 
 **Fill the mind before the battle starts.** *"Be transformed by the renewing of your mind"* (Romans 12:2). You cannot bring thoughts captive if you are not filling your mind daily with Scripture. The Word of God is your weapon — "the sword of the Spirit" (Ephesians 6:17). Hear it, read it, meditate on it, talk about it. Let it saturate your thinking so that when the temptation comes, there is already a Word in residence.
 
-**Pray specifically and honestly.** Do not pray vaguely about "sin." Name the specific thought, the specific temptation, the specific hour of the day it comes. Bring it to God by name — and then to a trusted brother or sister. Wesley's small groups asked every week: *"What known sin have you committed since we last met?"* That transparency, first with God and then with others, is itself a powerful force against sin.
+**Pray specifically and honestly.** Do not pray vaguely about "sin." Name the specific thought, the specific temptation, the specific hour of the day it comes. Bring it to God by name — and then to a trusted brother or sister. Wesley's small groups asked every week: *"What known sins have you committed since our last meeting?"* That transparency, first with God and then with others, is itself a powerful force against sin.
 
-**Then — the act of capture.** When a sinful thought arrives, Paul says to actively take it prisoner: not debate it, not entertain it "just for a moment," but arrest it. The Desert Fathers, who took Paul's words with absolute seriousness, taught: *"Don't argue with the thought. Simply refuse it and turn to Christ."* The moment you engage and debate, you have already given it power. Capture means immediate, deliberate redirection to Christ.
+**Then — the act of capture.** When a sinful thought arrives, Paul says to actively take it prisoner: not debate it, not entertain it "just for a moment," but arrest it. The Desert Fathers took Paul's words with absolute seriousness. A brother once told Abba Poemen that his many thoughts were putting him in danger. *"Expand your chest and do not breathe in,"* the old man said. The brother could not. *"If you cannot do that, no more can you prevent thoughts from arising, but you can resist them."* You cannot stop the thought from coming to the door. You can refuse to sit down with it. The moment you engage and debate, you have already given it power. Capture means immediate, deliberate redirection to Christ.
 
 ## The Relationship That Makes It Possible
 
@@ -62,7 +62,7 @@ But here is the heart of it all, and do not miss it: the relationship with the L
 
 So cultivate it deliberately. Begin each day with **morning surrender**: before the day's battles begin, give your mind to God. Literally say: *"Lord, my thoughts today are Yours. Guard what enters. What escapes my attention, catch."* Carry a **breath prayer** through the hours — a short phrase repeated all day: *"Lord Jesus, have mercy,"* or *"Be Thou my vision"* — that keeps the mind tethered to Him. And close with an **evening examination**: review where your mind went, confess honestly, and receive forgiveness — not to condemn yourself, but to maintain transparency before God.
 
-Wesley once said: *"Give me one hundred men who fear nothing but sin and desire nothing but God, and I will shake the world."* That is the aim — not a white-knuckled avoidance of evil, but a heart so captured by God that sin loses its grip.
+Wesley once wrote: *"Give me one hundred preachers who fear nothing but sin and desire nothing but God... such alone will shake the gates of hell and set up the kingdom of heaven upon earth."* That is the aim — not a white-knuckled avoidance of evil, but a heart so captured by God that sin loses its grip.
 
 ## Press On
 
@@ -76,6 +76,6 @@ The war is real. The weapons are given. The Lord is near. Bring the thoughts cap
 
 ---
 
-**Scripture & Sources:** 2 Corinthians 10:4-5; Romans 7-8; Romans 12:2; Ephesians 6:17; Augustine of Hippo, *Confessions*; John Wesley, sermons and class-meeting practice; the Desert Fathers on refusing the thought.
+**Scripture & Sources:** 2 Corinthians 10:4-5; Romans 7-8; Romans 12:2; Ephesians 6:17; Augustine of Hippo, *Confessions*; John Wesley, sermons and class-meeting practice; *The Sayings of the Desert Fathers* (Abba Poemen).
 
 *Source: "can you elaborate on the "bring all thoughts into captivity"..." — 2026-06-20 · Conversation ID: `1997ffdd-9d94-4049-929d-f9df6ab1fc1b`*

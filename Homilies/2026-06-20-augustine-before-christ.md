@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -38,7 +38,7 @@ By thirty-one, Augustine knew Christianity was true. And still he could not cros
 
 Then, one afternoon in a garden in Milan, weeping under a fig tree, he heard a child's voice singing: *"Tolle, lege"* — take up and read. He opened Paul's letter to the Romans: *"Put ye on the Lord Jesus Christ, and make not provision for the flesh."* And: *"No further would I read; nor needed I: for instantly at the end of this sentence, by a light as it were of serenity infused into my heart, all the darkness of doubt vanished away."*
 
-Mark the grammar of that sentence. Augustine does not say *I decided.* He says *a light was infused.* Conversion, in his telling, is not a human achievement of the will but a divine gift to the will — God doing in him what he could not do for himself. He did not feel coerced; he felt liberated. And looking back, he saw God's hand everywhere in the years he thought he was only following his own desires — the friend who died, the career that disappointed, the beggar on the street, Ambrose's words slipping in the back door, even the restlessness itself: *"Thou didst not suffer me to be swept away from Thee, but Thou pluckedst me back, by methods which I understand not."* Grace does not begin at conversion. It is the engine of the whole story.
+Mark the grammar of that sentence. Augustine does not say *I decided.* He says *a light was infused.* Conversion, in his telling, is not a human achievement of the will but a divine gift to the will — God doing in him what he could not do for himself. He did not feel coerced; he felt liberated. And looking back, he saw God's hand everywhere in the years he thought he was only following his own desires — the friend who died, the career that disappointed, the beggar on the street, Ambrose's words slipping in the back door, even the restlessness itself: *"For Thy hands, O my God, in the secret purpose of Thy providence, did not forsake my soul... and Thou didst deal with me by wondrous ways."* Grace does not begin at conversion. It is the engine of the whole story.
 
 *"Too late I loved Thee, O Thou Beauty of ancient days, yet ever new! Too late I loved Thee! And behold, Thou wert within, and I abroad, and there I searched for Thee."* God was not something Augustine finally found outside himself. God was *"more inward to me than my most inward part, and higher than my highest."* You are searching the world for what is closer to you than you are to yourself.
 
@@ -48,7 +48,7 @@ What does a man do after grace finds him? Augustine resigned the professorship. 
 
 For thirty-five years he served as Bishop of Hippo — preaching to fishermen and farmers, judging lawsuits, consoling widows, and contending for the truth. Against the Manichaeans: evil is not a substance but the absence of good. Against the Donatists: the Church is a mixed body of wheat and tares, and the sacraments rest on Christ, not on the purity of the priest. And against Pelagius — his greatest fight — who taught that humans can make themselves good. Augustine knew from his own flesh that this was false. He had tried. He had failed absolutely, until God intervened. When Rome fell in 410 and the world reeled, he wrote the *City of God*: *"Two cities have been formed by two loves: the earthly by the love of self, even to the contempt of God; the heavenly by the love of God, even to the contempt of self."* Empires wither like grass. The City built on the love of God does not.
 
-And even then, as a bishop and a saint in the making, he refused to pretend the struggle was over: *"I have become a problem to myself, like land which a farmer works only with great labor."* He was not narrating from a place of complete victory. He was a man still being made. So are you.
+And even then, as a bishop and a saint in the making, he refused to pretend the struggle was over: *"I have become a problem to myself, like land which a farmer works only with difficulty and at the cost of much sweat."* He was not narrating from a place of complete victory. He was a man still being made. So are you.
 
 Then comes the detail that tells you everything. In 430, with Vandal armies besieging Hippo, Augustine lay dying at seventy-five. He had written five million words — more than any other ancient author. And he asked for none of them. He asked for the seven penitential psalms — Psalms 6, 32, 38, 51, 102, 130, and 143 — to be written on the walls of his sickroom, and he spent his last days weeping and praying them. Not his arguments. Not his proofs. *"Have mercy upon me, O God, according to thy lovingkindness"* — not according to my repentance, my efforts, my years of service. *"Create in me a clean heart, O God"* — create, the word of Genesis, because the heart cannot be renovated; it must be made new. *"Enter not into judgment with thy servant: for in thy sight shall no man living be justified."* The great Doctor of Grace died as he had learned to live — not in the strength of his own merit, but in the mercy of God alone.
 

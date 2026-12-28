@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -36,9 +36,9 @@ And the City of God? She is the Church pilgriming through history — never full
 
 ## Weighed in the Balances
 
-The Reformers pressed the warning to its most uncomfortable point. Luther, Calvin, Knox, and after them Jonathan Edwards, dared to say that even the Church can become Babylon — that any institution, however holy its vestments, which places itself between the soul and God, demanding worship and obedience due only to Christ, has become Babylonian in spirit. The Beast, for Edwards, was Antichrist — not necessarily one future individual, but a principle and spirit of opposition to Christ operating through institutional religion and political power alike. In his *History of the Work of Redemption* he read all of history as Christ's Kingdom advancing against the powers of darkness, and over every proud power he heard the same sentence Daniel once read on a palace wall:
+The Reformers pressed the warning to its most uncomfortable point. Luther, Calvin, Knox, and after them Jonathan Edwards, dared to say that even the Church can become Babylon — that any institution, however holy its vestments, which places itself between the soul and God, demanding worship and obedience due only to Christ, has become Babylonian in spirit. The Beast, for Edwards, was Antichrist — not necessarily one future individual, but a principle and spirit of opposition to Christ operating through institutional religion and political power alike. In his *History of the Work of Redemption* he read all of history as Christ's Kingdom advancing against the powers of darkness. He paused over the night Babylon fell, when Daniel was called to read the writing on the palace wall: "Now that great city, which had long been an enemy to the city of God, was destroyed." And that writing still stands over every proud power:
 
-*"The doom went forth, and the record against her was written as against Great Babylon of old — 'MENE, MENE, TEKEL, UPHARSIN.' God hath numbered thy kingdom and finished it. Thou art weighed in the balances and found wanting."*
+*"MENE, MENE, TEKEL, UPHARSIN... God hath numbered thy kingdom, and finished it... Thou art weighed in the balances, and art found wanting"* (Daniel 5:25–27).
 
 No earthly power that sets itself against God's purposes will endure. The fall of Babylon is the fall of every tyranny — political, religious, spiritual. Every one.
 

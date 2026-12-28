@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -32,7 +32,7 @@ But beauty is not only a lesson to be learned; it is a summons to climb. Gregory
 
 Every beautiful thing in time is not the destination — it is an icon, a pointer. The beauty God makes in each moment is like a rung on an infinite ladder. We are meant to see it, be moved by it, and then reach beyond it toward the eternal Beauty from which it came. A child's laughter, a season changing, a prayer answered — each is God drawing your soul higher and deeper. Every beautiful moment is a divine lure.
 
-And Gregory gives us two sentences worth carrying for a lifetime: "Concepts create idols; only wonder grasps anything." And: "The soul that looks on beauty becomes beautiful." This is why the second half of the verse — *no one can fathom what God has done from beginning to end* — is not a discouragement. God is always infinitely more than we can grasp. The mystery is not a wall; it is an open horizon that calls us to keep ascending.
+And Gregory gives us two sentences worth carrying for a lifetime. One is a warning: every concept formed "by guessing at the divine nature constitutes an idol of God and does not proclaim God." The other is a promise: whoever rises above every lesser thing to find what alone is worth loving will "become himself as beautiful as the Beauty which he has touched and entered." This is why the second half of the verse — *no one can fathom what God has done from beginning to end* — is not a discouragement. God is always infinitely more than we can grasp. The mystery is not a wall; it is an open horizon that calls us to keep ascending.
 
 ## The Author of Order
 
@@ -40,7 +40,7 @@ Thomas Aquinas would add the metaphysical ground beneath all this. Beauty, for h
 
 When Ecclesiastes says God has made everything beautiful in its time, it declares that God is the author of order itself. Each created thing has its proper form, its proper proportion, its proper time — and when it exists in its fullness, it radiates the glory of its Creator. Even the formless and void of Genesis — *tohu wa-bohu* — is only the absence of form and beauty, not their negation. God moves over the chaos and brings forth order, proportion, and radiance. He is still doing it, in the chaos of your own life.
 
-Aquinas said, "The things that we love tell us what we are." What we call beautiful tells us what God has placed deep within us: a resonance with His own nature. We recognize beauty because we carry His image.
+Long before Aquinas, Augustine told his own congregation that "such is each one as is his love." What we call beautiful tells us what God has placed deep within us: a resonance with His own nature. We recognize beauty because we carry His image.
 
 ## The Eternity Sewn into Your Heart
 
@@ -56,11 +56,11 @@ So what shall we do with this verse? Believe what it actually says: there is no 
 
 Let every beauty you meet this week be a rung, not a resting place. Let the sunset move you, and then let it move you *upward*. Let the ache it leaves behind remind you that you were not made for passing things. Because He has placed eternity in your heart, you will never be fully at rest in any created beauty — and that is mercy, not cruelty. You were made for the Source.
 
-And when your own season feels formless and void, remember: that is not the negation of beauty, only its not-yet. The Spirit still moves over chaos. He has made everything beautiful — in its time. Wait for it. Look for it. And let the soul that looks on beauty become beautiful.
+And when your own season feels formless and void, remember: that is not the negation of beauty, only its not-yet. The Spirit still moves over chaos. He has made everything beautiful — in its time. Wait for it. Look for it. And let the soul that touches Beauty become beautiful.
 
 ---
 
-**Scripture & Sources:** Ecclesiastes 3:11; Genesis 1:2 (*tohu wa-bohu*); Romans 8:20 (creation subjected in hope); Augustine, *Confessions*; Origen, *On First Principles*; Gregory of Nyssa, *The Life of Moses* (*epektasis*); Thomas Aquinas on the transcendentals (*integritas*, *consonantia*, *claritas*); the Hebrew *olam* (עֹלָם).
+**Scripture & Sources:** Ecclesiastes 3:11; Genesis 1:2 (*tohu wa-bohu*); Romans 8:20 (creation subjected in hope); Augustine, *Confessions* and *Homilies on the First Epistle of John*; Origen, *On First Principles*; Gregory of Nyssa, *The Life of Moses* (*epektasis*) and *On Virginity*; Thomas Aquinas on the transcendentals (*integritas*, *consonantia*, *claritas*); the Hebrew *olam* (עֹלָם).
 
 *Source: "elaborate on "He has made everything beautiful in its time"..." — 2026-06-20 · Conversation ID: `cafb6073-3d2e-469b-a585-d87a7d5050dd`*
 

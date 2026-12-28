@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -38,7 +38,7 @@ Perhaps you object: love cannot be commanded. Feelings come and go; no decree ca
 
 C.S. Lewis, in *The Four Loves*, distinguishes four kinds of love: affection (*storge*), the warmth of familiarity; friendship (*philia*), the love of shared truth; romantic love (*eros*), passionate longing; and charity (*agape*), unconditional, self-giving love. The love Paul commands in Romans 13 is *agape*. This is not a feeling you wait to have. It is not romantic attraction or even natural affection. It is a willed commitment to the good of another person, regardless of whether they deserve it, regardless of how you feel.
 
-Lewis put the posture memorably: *"Humility is not thinking less of yourself, but thinking of yourself less."* Agape is exactly this — not a crushing of the self, but a *reorientation* of the self outward. It is the love that loves the unlovable, gives without requiring return, and works no ill even when ill is deserved.
+Lewis put the posture memorably. A really humble man, he wrote, *"will not be thinking about humility: he will not be thinking about himself at all."* Agape is exactly this — not a crushing of the self, but a *reorientation* of the self outward. It is the love that loves the unlovable, gives without requiring return, and works no ill even when ill is deserved.
 
 This is why Paul can *command* it. You cannot command a feeling. But you can command a posture of the will — a decision, renewed each morning, to seek the good of the other. And if you wonder what that decision looks like when it walks around in a life, Paul has already told us: *"Love is patient and kind; love does not envy or boast; it is not arrogant or rude... Love bears all things, believes all things, hopes all things, endures all things"* (1 Corinthians 13).
 
@@ -62,6 +62,6 @@ Go, then, as a debtor: owing everyone nothing but love, because Someone first lo
 
 ---
 
-**Scripture & Sources:** Romans 13:7–10 (KJV); Romans 5:5; 1 Corinthians 13; C.S. Lewis, *The Four Loves* (storge, philia, eros, agape); C.S. Lewis (attributed), "Humility is not thinking less of yourself, but thinking of yourself less."
+**Scripture & Sources:** Romans 13:7–10 (KJV); Romans 5:5; 1 Corinthians 13; C.S. Lewis, *The Four Loves* (storge, philia, eros, agape); C.S. Lewis, *Mere Christianity* (on the really humble man).
 
 *Source: "elaborate on "owe no man but love"" — 2026-06-20 · Conversation ID: `692438b2-633f-4224-b24f-e4406eff47e0`*

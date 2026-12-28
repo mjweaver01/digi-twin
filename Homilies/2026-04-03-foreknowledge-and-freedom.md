@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-04-03
+updated: 2026-12-27
 status: current
 ---
 
@@ -40,7 +40,7 @@ So do not curse your restlessness. It is not evidence that God has forgotten you
 
 And now perhaps the most extraordinary answer of all, from the great Kabbalist Isaac Luria. Before creation, he taught, God — the infinite Ein Sof — performed a cosmic act called **Tzimtzum**: He *contracted* Himself, withdrew His infinite light, to make an empty space in which finite existence could exist. He then sent divine light into that space through vessels — but the vessels **shattered** (*Shevirat HaKelim*), and divine sparks scattered and fell, becoming trapped inside the material world — embedded in every rock, every creature, every human experience.
 
-> *"Before anything was created, the Infinite Light filled all of reality. When it arose in His will to create the worlds, He contracted His light, withdrawing it to the sides, leaving a void."* — Etz Chaim
+> *"Know that before there was any emanation and before any creatures were created a simple higher light filled everything. There was no empty space in the form of a vacuum but all was filled with that simple infinite light."* — Etz Chaim, as his student Hayyim Vital recorded it
 
 So why do *we* operate in this dimension? Because **we are the ones sent to find the sparks**. The human soul descends into the physical world on a cosmic mission: through acts of love, prayer, moral choice, and spiritual attention — the sacred work called *Tikkun*, repair — we gather these hidden fragments of divine light and restore them to their source.
 

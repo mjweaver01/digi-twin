@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-04-03
+updated: 2026-12-27
 status: current
 ---
 
@@ -42,7 +42,7 @@ Across the four Gospels, tradition preserves seven sayings of Jesus from the cro
 
 **"Father, forgive them, for they know not what they do"** (Luke 23:34). His first word under torture is a prayer for his torturers. This is not passive resignation; it is active love under torture. The soldiers dividing his garments are not the only ones forgiven — "them" has no limit. It includes everyone who, in spiritual blindness, crucifies Love. It includes us.
 
-**"Today you will be with me in paradise"** (Luke 23:43). The most scandalous word of mercy in all of Scripture. The thief offers no confession of doctrine, no baptism, no sacrament — just *"remember me."* And Jesus answers: *Today.* The dying thief did not understand the Trinity or the atonement; he simply trusted the person hanging beside him. Faith precedes understanding. Spurgeon, who knew this wave-tossed grace, said it best: *"I have learned to kiss the wave that throws me against the Rock of Ages."*
+**"Today you will be with me in paradise"** (Luke 23:43). The most scandalous word of mercy in all of Scripture. The thief offers no confession of doctrine, no baptism, no sacrament — just *"remember me."* And Jesus answers: *Today.* The dying thief did not understand the Trinity or the atonement; he simply trusted the person hanging beside him. Faith precedes understanding. Spurgeon said it plainly: *"The thief upon the cross was justified the moment that he turned the eye of faith to Jesus."*
 
 **"Woman, behold your son... Behold your mother"** (John 19:26-27). Pastoral care from the cross. Dying by slow asphyxiation, Jesus takes the time to ensure his mother will be cared for — and in doing so forms a new family at the foot of the cross, a kinship not of blood but of love, in which no one is left orphaned.
 
@@ -54,7 +54,7 @@ Even Viktor Frankl, in Auschwitz — the closest modern analog to crucifixion �
 
 **"It is finished"** (John 19:30). In Greek, a single word: *Tetelestai* — written across certificates of debt when they were paid in full, called out by runners completing the race, spoken by artists finishing a masterpiece. It is the cry of a victor, not a victim. Not "I am dying." Not "I have failed." A declaration: it is accomplished. Paul saw the ledger: God cancelled *"the record of debt that stood against us with its legal demands... nailing it to the cross"* (Colossians 2:14). Done. Done completely. Done with surplus.
 
-**"Father, into thy hands I commit my spirit"** (Luke 23:46). Psalm 31:5 — the Psalms are the prayer book of Jesus even on the cross. The first word from the cross was "Father"; the last word is "Father." This is the most complete act of trust ever performed: everything — existence itself — deposited into Another's hands. Eckhart taught that the soul grows by subtraction, not addition. At the seventh word the subtraction is total — and precisely there, in total self-giving, is the fullness.
+**"Father, into thy hands I commit my spirit"** (Luke 23:46). Psalm 31:5 — the Psalms are the prayer book of Jesus even on the cross. The first word from the cross was "Father"; the last word is "Father." This is the most complete act of trust ever performed: everything — existence itself — deposited into Another's hands. Eckhart taught that God is found in the soul not by adding anything, but by a process of subtraction. At the seventh word the subtraction is total — and precisely there, in total self-giving, is the fullness.
 
 ## The Torn Veil and the Torn Heart
 
@@ -62,9 +62,9 @@ All three synoptic Gospels record that from noon until three, darkness covered t
 
 But the mystics will not let the cross remain an event outside us. It must become an event in the soul. Paul: *"I have been crucified with Christ. It is no longer I who live, but Christ who lives in me"* (Galatians 2:20). The Christian does not merely benefit from the crucifixion; the Christian participates in it. The old self — bound to selfishness, fear, and death — is crucified. A new self rises. Good Friday is not only about what happened *to* Christ; it is about what happens *in* us.
 
-Eckhart said, *"God is at home. It is we who have gone out for a walk"* — and the cross is the day we begin to come home, because it strips away the false self and opens the ground of the soul where God already dwells. John of the Cross reached the same place through his *nada*: on that hill, Christ has nothing — no home, no dignity, no followers, no consolation — and from that absolute nothingness, everything emerges. *"Where there is no love, put love — and you will find love."* And Teresa of Ávila stood fiercely against any spirituality that would climb past the wounded humanity of Jesus to some purer height. That humanity is the gate. *"Christ has no body now but yours. No hands, no feet on earth but yours."* The cross is not only something to contemplate. It is something to embody.
+Eckhart said, *"God is at home; we are abroad"* — and the cross is the day we begin to come home, because it strips away the false self and opens the ground of the soul where God already dwells. John of the Cross reached the same place through his *nada*: on that hill, Christ has nothing — no home, no dignity, no followers, no consolation — and from that absolute nothingness, everything emerges. *"Where there is no love, put love, and you will draw out love."* And Teresa of Ávila stood fiercely against any spirituality that would climb past the wounded humanity of Jesus to some purer height. That humanity is the gate. *"I have seen clearly,"* she wrote, *"that this is the door by which we are to enter."* And no one may stop at the door: to be truly spiritual, she told her sisters, is to be *"branded with His mark, which is the cross."* The cross is not only something to contemplate. It is something to embody.
 
-For see what this day reveals about God. God is not a safe God — this God bleeds. God's love is not conditional — it moves toward us while we are still enemies. God takes justice seriously and love seriously at once — the cross is where *"justice and mercy kiss"* (Psalm 85:10). And God enters the worst of human experience — betrayal by a friend, denial by companions, mockery, injustice, the death of dignity, the feeling of being utterly forsaken. Whatever you are suffering, he has been there. Not theologically. Actually.
+For see what this day reveals about God. God is not a safe God — this God bleeds. God's love is not conditional — it moves toward us while we are still enemies. God takes justice seriously and love seriously at once — the cross is where *"mercy and truth are met together; righteousness and peace have kissed each other"* (Psalm 85:10). And God enters the worst of human experience — betrayal by a friend, denial by companions, mockery, injustice, the death of dignity, the feeling of being utterly forsaken. Whatever you are suffering, he has been there. Not theologically. Actually.
 
 And do not miss what the cross says about you. If the Son of God died for humanity — if this was the price worth paying — then every human being carries a dignity beyond calculation. The cross does not merely rescue. It dignifies.
 
@@ -86,6 +86,6 @@ Tremble. And stay.
 
 ---
 
-**Scripture & Sources:** Isaiah 53:5; Psalms 22, 31:5, 85:10; Exodus 12; Leviticus 16; Matthew 27:45-46; Mark 15:33-34; Luke 23:34, 43, 44, 46; John 1:29, 4:10, 19:26-36; Romans 5:8-10; 1 Corinthians 1:18; 2 Corinthians 5:21; Galatians 2:20; Philippians 2:7; Colossians 2:14-15 · Paul the Apostle; Augustine (*City of God* X, *Confessions*); Thomas Aquinas (*Summa Theologica* III); Martin Luther (*theologia crucis*); C.S. Lewis (*Mere Christianity*, *The Lion, the Witch and the Wardrobe*, *The Problem of Pain*); Origen; Gregory of Nyssa; Jonathan Edwards; Charles Spurgeon; Meister Eckhart; John of the Cross (*Dark Night of the Soul*); Teresa of Ávila; Maimonides (*Guide for the Perplexed*); the Zohar; Isaac Luria; Nachman of Breslov; Viktor Frankl (*Man's Search for Meaning*); the spiritual "Were You There"
+**Scripture & Sources:** Isaiah 53:5; Psalms 22, 31:5, 85:10; Exodus 12; Leviticus 16; Matthew 27:45-46; Mark 15:33-34; Luke 23:34, 43, 44, 46; John 1:29, 4:10, 19:26-36; Romans 5:8-10; 1 Corinthians 1:18; 2 Corinthians 5:21; Galatians 2:20; Philippians 2:7; Colossians 2:14-15 · Paul the Apostle; Augustine (*City of God* X, *Confessions*); Thomas Aquinas (*Summa Theologica* III); Martin Luther (*theologia crucis*); C.S. Lewis (*Mere Christianity*, *The Lion, the Witch and the Wardrobe*, *The Problem of Pain*); Origen; Gregory of Nyssa; Jonathan Edwards; Charles Spurgeon (*Morning and Evening*); Meister Eckhart; John of the Cross (*Dark Night of the Soul*); Teresa of Ávila (*Life*, *The Interior Castle*); Maimonides (*Guide for the Perplexed*); the Zohar; Isaac Luria; Nachman of Breslov; Viktor Frankl (*Man's Search for Meaning*); the spiritual "Were You There"
 
 *Source: "today is good friday - dig deep on it" — 2026-04-03 · Conversation ID: `c7b1d67f-289f-469f-bd87-af5d1b4e43df`*

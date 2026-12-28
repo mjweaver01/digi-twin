@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-04-05
+updated: 2026-12-27
 status: current
 ---
 
@@ -30,7 +30,7 @@ Before Easter, death was the final word. The last sentence of every human story.
 
 Paul names it with cold clarity: *"The last enemy that shall be destroyed is death"* (1 Corinthians 15:26). The resurrection does not explain death. It does not make it painless. It does not pretend it isn't real. What it does is strip it of its finality. Death goes from being the period at the end of the sentence to a comma. It is no longer the last word — it is a word in the middle.
 
-This is not wishful thinking. Paul's argument is forensic: a specific man, on a specific Sunday, walked out of a specific tomb. If that happened, death has already been beaten once — which means it can be beaten. The category of "impossible" no longer applies to resurrection. C.S. Lewis, the former atheist, called it the moment when myth became fact: *"The old myth of the Dying God... had at last really happened — once, at a definite moment in history, in a particular place — and it had happened to a real, historical man."* And his trilemma presses in with full force on Easter morning: a man who rises from the dead either rose, or didn't. If He didn't and His disciples invented it, they were frauds who died for a lie. If He didn't and they believed it, they were mad. But if He did — then He is exactly who He said He was, and everything changes.
+This is not wishful thinking. Paul's argument is forensic: a specific man, on a specific Sunday, walked out of a specific tomb. If that happened, death has already been beaten once — which means it can be beaten. The category of "impossible" no longer applies to resurrection. C.S. Lewis, the former atheist, called it the moment when myth became fact: *"The old myth of the Dying God, without ceasing to be myth, comes down from the heaven of legend and imagination to the earth of history. It happens — at a particular date, in a particular place, followed by definable historical consequences."* And his trilemma presses in with full force on Easter morning: a man who rises from the dead either rose, or didn't. If He didn't and His disciples invented it, they were frauds who died for a lie. If He didn't and they believed it, they were mad. But if He did — then He is exactly who He said He was, and everything changes.
 
 ## Guilt: The Verdict Has Been Pronounced
 
@@ -60,7 +60,7 @@ Before the resurrection, your identity was ultimately defined by biology and mor
 
 Against that, Paul makes an astonishing claim: *"Therefore, if anyone is in Christ, he is a new creation. The old has passed away; behold, the new has come"* (2 Corinthians 5:17). Not improved. Not reformed. New creation. Paul's word for believers is not "better humans" — it is *in Christ*, repeated over 160 times in his letters: you are no longer merely a mortal creature, but a mortal creature grafted into the life of the eternal.
 
-And this new life has no ceiling. Gregory of Nyssa taught that the resurrection is the restoration of man to his original state — and more than restoration. Through what he called *epektasis*, perpetual progress, even the resurrected soul never arrives; it eternally advances into the infinite beauty of God: *"This truly is the vision of God: never to be satisfied in the desire to see him."* Easter is not a destination but the beginning of an eternal adventure into God. Heaven is not a static rest but an ever-deepening communion with the infinite. *"Concepts create idols,"* Gregory cried; *"only wonder grasps anything."* On Easter morning, all our concepts shatter. Only wonder remains.
+And this new life has no ceiling. Gregory of Nyssa taught that the resurrection is the restoration of man to his original state — and more than restoration. Through what he called *epektasis*, perpetual progress, even the resurrected soul never arrives; it eternally advances into the infinite beauty of God: *"This truly is the vision of God: never to be satisfied in the desire to see him."* Easter is not a destination but the beginning of an eternal adventure into God. Heaven is not a static rest but an ever-deepening communion with the infinite. Gregory warned that every concept formed *"by guessing at the divine nature constitutes an idol of God and does not proclaim God."* On Easter morning, all our concepts shatter. Only wonder remains.
 
 ## History: An Arrow, Not a Wheel
 
@@ -70,9 +70,9 @@ The resurrection inserts a vector into history. One event has already happened t
 
 ## No Comfortable Middle Ground
 
-Kierkegaard will not let us leave this as a lecture. You cannot inherit Easter. You cannot attend it as a spectator. Every generation must encounter the risen Christ anew, and that encounter demands a leap — *"from objective thinking into subjective faith, with the consciousness of sin as the driving power... Nor is it gained once for all, but must ever be maintained."* Easter is the supreme paradox: the eternal God enters time, the infinite becomes finite, death becomes life. Reason cannot resolve it; only faith can embrace it. Easter forces us off the fence.
+Kierkegaard will not let us leave this as a lecture. You cannot inherit Easter. You cannot attend it as a spectator. Every generation must encounter the risen Christ anew, for *"in Christ's life here on earth there is nothing past... His life here on earth attends every generation, and every generation severally."* And that encounter demands a leap, from looking on to trusting, made with the whole self and never finished once for all. Easter is the supreme paradox: the eternal God enters time, the infinite becomes finite, death becomes life. Reason cannot resolve it; only faith can embrace it. Easter forces us off the fence.
 
-*"The most common form of despair,"* Kierkegaard wrote, *"is not being who you are."* Easter is the answer to that despair. In the risen Christ you discover who you were always meant to be.
+*"To will to be that self which one truly is,"* Kierkegaard wrote, *"is indeed the opposite of despair."* Easter is the answer to despair, because in the risen Christ you discover who you were always meant to be.
 
 So gather the changes and weigh them. Death: no longer the final word. Guilt: discharged — verdict, not guilty. Suffering: something that can be passed through. Matter: worth redeeming. Identity: re-constituted in Christ. History: moving toward a destination. If the resurrection is true, it changes the structure of reality itself — not as abstract theology, but as the ground on which you stand every morning when you wake up. And if it isn't true, Paul himself admits it plainly: *"your faith is futile... and we are of all people most to be pitied"* (1 Corinthians 15:17-19). He leaves no middle ground. The resurrection either changes everything, or it changes nothing.
 
@@ -82,7 +82,7 @@ Easter is the day the universe changed its mind about death — and the day we b
 
 ---
 
-**Scripture & Sources:** Matthew 28:6; 1 Corinthians 15:17-26; Galatians 2:20; Colossians 3:1; Romans 4:25, 6:23, 8:18; 2 Corinthians 5:17; Augustine, *Enchiridion* and *City of God*; Thomas Aquinas, *Summa Theologica* III; C.S. Lewis ("Myth Became Fact," *Mere Christianity*); Gregory of Nyssa (*epektasis*, *Life of Moses*); Søren Kierkegaard; Viktor Frankl, *Man's Search for Meaning*.
+**Scripture & Sources:** Matthew 28:6; 1 Corinthians 15:17-26; Galatians 2:20; Colossians 3:1; Romans 4:25, 6:23, 8:18; 2 Corinthians 5:17; Augustine, *Enchiridion* and *City of God*; Thomas Aquinas, *Summa Theologica* III; C.S. Lewis ("Myth Became Fact," *Mere Christianity*); Gregory of Nyssa (*epektasis*, *Life of Moses*); Søren Kierkegaard (*Preparation for a Christian Life*, *The Sickness Unto Death*); Viktor Frankl, *Man's Search for Meaning*.
 
 *Source: "Today is Easter Sunday - dig deep on it" — 2026-04-05 · Conversation ID: `1ce73399-9abb-4c2b-acf4-cbe47d874941`*
 

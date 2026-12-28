@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2026-06-20
+updated: 2026-12-27
 status: current
 ---
 
@@ -30,7 +30,7 @@ Gift-Love, Lewis writes, is the closest human beings can come to imitating God, 
 
 And then Lewis makes his most profound move: even our capacity for Gift-Love is itself *given to us*. We cannot manufacture this love on our own. Scripture says it plainly:
 
-> *"Not that we loved God, but that He loved us first."* — 1 John 4:19
+> *"We love because he first loved us."* — 1 John 4:19
 
 So "love is a giving thing" is true at every level. Love gives kindness, patience, and sacrifice. Love gives even when it costs something. And God gives love to us so that we might give it to others. We are not the source of the spring; we are channels dug by grace.
 
