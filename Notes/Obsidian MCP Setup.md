@@ -2,7 +2,7 @@
 type: context
 tags: [digi-twin, guide, mcp, obsidian]
 owner: Mike
-updated: 2026-05-22
+updated: 2026-12-29
 status: current
 ---
 
@@ -67,7 +67,22 @@ Set `OBSIDIAN_API_KEY` to your Local REST API key.
 
 ### Cursor
 
-Merge [.cursor/mcp.json.example](../.cursor/mcp.json.example) into `~/.cursor/mcp.json`. Restart **Settings → MCP → obsidian-mcp-tools** until status is green.
+Merge this into `~/.cursor/mcp.json`, with your own key:
+
+```json
+{
+  "mcpServers": {
+    "obsidian-mcp-tools": {
+      "command": "/Users/michaelweaver/Websites/digi-twin/.obsidian/plugins/mcp-tools/bin/mcp-server",
+      "env": {
+        "OBSIDIAN_API_KEY": "paste-your-local-rest-api-key-here"
+      }
+    }
+  }
+}
+```
+
+Restart **Settings → MCP → obsidian-mcp-tools** until status is green.
 
 Copy the skill:
 

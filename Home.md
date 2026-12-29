@@ -2,7 +2,7 @@
 type: context
 tags: [digi-twin, moc]
 owner: Mike
-updated: 2026-07-16
+updated: 2026-12-29
 status: current
 ---
 
@@ -30,5 +30,5 @@ Map of content for the vault — every domain, one hop away. (GitHub visitors: s
 
 ## Vault operations
 
-- [[Notes/Obsidian MCP Setup]] · [[Templates/Note]] — blank-note template
-- Conventions for editing this vault: `.cursor/rules/vault-maintenance.mdc` (mirrored in root `CLAUDE.md`)
+- [[Notes/Obsidian MCP Setup]]
+- Conventions for editing this vault: root `CLAUDE.md`

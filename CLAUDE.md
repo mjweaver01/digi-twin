@@ -1,8 +1,11 @@
 # Editing this vault
 
-This repo needs no per-project AI config when it's the *context source* for other projects — but when editing **this vault itself**, follow the conventions in [.cursor/rules/vault-maintenance.mdc](.cursor/rules/vault-maintenance.mdc). Highlights:
+This repo needs no per-project AI config when it's the *context source* for other projects — but when editing **this vault itself**, follow these conventions:
 
-- YAML frontmatter on notes: `type` / `tags` / `owner` / `updated` / `status` (log files exempt); bump `updated` on substantive edits. Blank-note template: [Templates/Note.md](Templates/Note.md)
+- YAML frontmatter on notes: `type` / `tags` / `owner` / `updated` / `status` (log files exempt); bump `updated` on substantive edits
+- Note types: `context`, `preference`, `stack`, `pattern`, `fitness`, `homily`, `plan`
+- Link related notes with Obsidian wikilinks: `[[Preferences/AI Behavior]]`, `[[Stacks/Bun Monolith]]`
+- Stack profiles describe architecture types, not individual repos
 - `Stacks/Index.md` is the canonical stack-detection order — changing it means updating the mirror tables in `skills/mike-digital-twin/SKILL.md` and `Notes/How to Use the Digital Twin.md`
 - Personal domains (`Fitness/`, `Chess/`, `Homilies/`, `Plans/`) never mix into coding context
 - Fitness logs: insert into existing structure, newest-first, templates stay at the bottom of the file — never append new headings or duplicate tables (conventions: `skills/mike-fitness/SKILL.md`)
