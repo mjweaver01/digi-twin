@@ -1,0 +1,135 @@
+@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-wght-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:Alegreya;src:url(fonts/alegreya-latin-ext-wght-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+@font-face{font-family:"IM Fell French Canon";src:url(fonts/im-fell-french-canon-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+
+:root{
+  color-scheme:light;
+  --head:"IM Fell French Canon","Iowan Old Style",Palatino,Georgia,serif;
+  --text:Alegreya,"Iowan Old Style",Palatino,Georgia,"Noto Serif Hebrew","Times New Roman",serif;
+  --small:"Alegreya Sans","Gill Sans",Optima,Candara,sans-serif;
+  --wall:#241737;--glow:#f6f0ff;--dim:#c9bbdf;
+  --bg:#fff;--ink:#221a2e;--soft:#655a75;--line:#e4dfec;--tint:#f5f2f9;
+  --advent:#3742a5;--christmas:#8c5600;--epiphany:#0b6a70;--lent:#6a2fa0;--holyweek:#a8152f;--easter:#1f6a94;--pentecost:#ad3608;--ordinary:#1c6a40;
+}
+@media (prefers-color-scheme:dark){:root{
+  color-scheme:dark;--wall:#1f1431;
+  --bg:#130d1d;--ink:#e6dff0;--soft:#a598b8;--line:#322742;--tint:#1c1429;
+  --advent:#a9b6ff;--christmas:#f1bd55;--epiphany:#6fd3cf;--lent:#cda4f5;--holyweek:#ff8f8c;--easter:#9fd6f2;--pentecost:#ffa36e;--ordinary:#86d09a;
+}}
+.advent{--c:var(--advent)}.christmas{--c:var(--christmas)}.epiphany{--c:var(--epiphany)}.lent{--c:var(--lent)}
+.holyweek{--c:var(--holyweek)}.easter{--c:var(--easter)}.pentecost{--c:var(--pentecost)}.ordinary{--c:var(--ordinary)}
+
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.25rem/1.6 var(--text);overflow-x:clip;overflow-wrap:break-word}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}
+a:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
+small,figcaption,.when,.back,.new span{font-family:var(--small);font-weight:500;font-size:1rem;line-height:1.4}
+
+/* the list */
+.hero{background:var(--wall);color:var(--glow)}
+.hero .in{max-width:76rem;margin:auto;padding:1.75rem 1.25rem 2.25rem;display:grid;gap:1.25rem;justify-items:center}
+.say{width:100%}
+.hero h1{font-size:3.25rem;line-height:1}
+.hero p{margin:0}
+.new{padding-top:.75rem;font:400 1.5rem/1.2 var(--head)}
+.new span{display:block;color:var(--dim)}
+.new a{text-decoration-thickness:1px;text-underline-offset:.2em}
+figure{margin:0;width:100%;max-width:26rem}
+figcaption{color:var(--dim);text-align:center;padding-top:1rem;text-wrap:balance}
+.rose{display:block;width:100%;height:auto}
+.rose .lead{fill:none}
+.rose a{cursor:pointer}
+.rose a:hover{filter:brightness(1.25)}
+.list{max-width:76rem;margin:auto;padding:0 1.25rem 4rem}
+.list section{padding-top:2.75rem}
+.list header{border-bottom:2px solid var(--c);padding-bottom:.5rem}
+.list h2{font-size:1.875rem;color:var(--c)}
+.list header p{margin:0;font:500 1rem/1.4 var(--small);color:var(--soft)}
+.list ol{list-style:none;margin:0;padding:0}
+.list li{border-bottom:1px solid var(--line)}
+.list li:last-child{border-bottom:0}
+.list li a{display:block;padding:1rem 0 1.05rem;text-decoration:none}
+.list .t{display:block;font:400 1.5rem/1.15 var(--head);text-wrap:balance}
+.list .s{display:block;padding-top:.2rem;line-height:1.35;font-size:1.125rem}
+.list small{display:block;padding-top:.35rem;color:var(--soft)}
+.list li a:hover .t{color:var(--c)}
+.colon{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre}
+
+/* a homily */
+.top{background:var(--wall);color:var(--glow)}
+.top .in,.page main>*,.steps{max-width:38rem;margin-inline:auto;padding-inline:1.25rem}
+.top .in{padding-top:.75rem;padding-bottom:2rem}
+.back{display:inline-flex;align-items:center;gap:.75rem;min-height:3.5rem;text-decoration:none;color:var(--dim)}
+.back:hover{color:var(--glow)}
+.mini{width:3.25rem;height:3.25rem;display:block;flex:none}
+.top h1{padding-top:1.25rem}
+.top .t{display:block;font-size:2.5rem;line-height:1.05}
+.top .s{display:block;padding-top:.6rem;font:italic 400 1.375rem/1.3 var(--text);text-wrap:balance}
+.when{margin:0;padding-top:1.1rem;color:var(--dim)}
+article{padding-top:2rem}
+article p,article ul,article ol,article blockquote{margin:0 0 1.15em}
+article h2{font-size:1.875rem;color:var(--c);padding-top:1.5rem;margin-bottom:.85rem}
+article h3{font-size:1.5rem;padding-top:1rem;margin-bottom:.6rem}
+article strong{font-weight:700}
+article ul,article ol{padding-inline-start:1.25em}
+article li{margin-bottom:.6em}
+article li::marker{color:var(--c)}
+article blockquote{padding:.25rem 0 .25rem 1.25rem;border-inline-start:1px solid var(--c);font-size:1.3125rem;line-height:1.5}
+article blockquote p:last-child{margin:0}
+article hr{border:0;height:1px;background:var(--line);margin:2.5rem 0}
+article img{max-width:100%;height:auto}
+article pre,article table{display:block;max-width:100%;overflow-x:auto}
+.epigraph{font-size:1.4375rem;line-height:1.45;color:var(--c);text-wrap:pretty;padding-bottom:.5rem}
+.ref{white-space:nowrap}
+.page .more{margin-top:1rem;margin-bottom:0}
+.more a{display:block;border:1px solid var(--c);border-radius:.5rem;padding:.8rem 1.1rem;color:var(--c);font:500 1.125rem/1.35 var(--small);text-decoration:none;text-align:center}
+.more a:hover{background:var(--tint)}
+.page main{padding-bottom:2.75rem}
+.page .notes{margin-top:2.5rem;font-size:1.0625rem;line-height:1.55;color:var(--soft)}
+.notes p{margin:0 0 1em}
+.notes>p:first-of-type{border-top:1px solid var(--line);padding-top:1.5rem}
+.notes strong{color:var(--ink)}
+.notes .source{font-size:1rem}
+.notes code{font:inherit;overflow-wrap:anywhere}
+.notes .related{color:var(--ink);font-size:1.1875rem}
+.notes a{color:var(--c);text-underline-offset:.18em}
+.steps{display:grid;gap:0;padding-bottom:4rem}
+.steps a{border-top:1px solid var(--line);padding:1rem 0 1.15rem;text-decoration:none}
+.steps small{display:block;color:var(--soft)}
+.steps span{font:400 1.5rem/1.2 var(--head)}
+.steps a:hover span{color:var(--c)}
+.bar{display:none}
+@supports (animation-timeline:scroll()){
+  .bar{display:block;position:fixed;z-index:1;inset:0 0 auto;height:3px;background:var(--c);transform-origin:0 50%;animation:read linear both;animation-timeline:scroll()}
+  @keyframes read{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+
+@media (min-width:46rem){
+  .hero .in{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center;gap:2.5rem;padding:3rem 2.5rem}
+  .hero h1{font-size:4.75rem}
+  .new{padding-top:1.75rem;font-size:1.875rem}
+  figure{max-width:38rem}
+  .list{padding-inline:2.5rem}
+  .top .in{padding-top:1.5rem;padding-bottom:3rem}
+  .top .t{font-size:3.25rem}
+  .top .s{font-size:1.625rem}
+  article{padding-top:3rem}
+  .steps{grid-template-columns:1fr 1fr;column-gap:2rem}
+  .steps .prev{order:-1}
+  .steps .next:last-child,.steps .prev+.next{text-align:end}
+  .steps .next{text-align:end}
+}
+@media (min-width:64rem){
+  .list section{display:grid;grid-template-columns:15rem minmax(0,1fr);column-gap:3rem;padding-top:4rem}
+  .list header{border-bottom:0;border-top:2px solid var(--c);padding-top:.9rem}
+  .list ol{display:grid;grid-template-columns:1fr 1fr;column-gap:3rem;border-top:2px solid var(--line)}
+  .list li,.list li:last-child{border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){.bar{animation:none;display:none}}
+@media print{.top,.hero{background:none;color:#000}.back,.steps,.bar,.more{display:none}body{font-size:12pt}}
