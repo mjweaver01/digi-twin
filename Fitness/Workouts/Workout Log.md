@@ -26,22 +26,22 @@ First day of the block (12/29 rest). Lower next (12/31): ME Lower. Speed bench i
 
 ---
 
-## 2026-12-28 — DE Lower (Wave 3 of 3 — 60%)
+## 2026-12-28 — DE Lower (Wave 3 of 3 — 60%) ✓
 
-**Feel:** —
+**Feel:** 8
 **Notes:** Lower day, alternating off 12/27's ME Upper. Last lower (12/22) was ME, so this one is **DE**. Wave position 3 of 3 = 60%: box squats **185** (of 305), speed deadlifts **205** (of 345). **Normal stance** (12/19 was wide). Box 185 already moved well on 12/19, so if it flies, that's a sign the 305 box squat max is stale; box squat is due for an ME test. Straight weight, no bands. **Bar speed governs.** Safety arms ~1" below the box on every set.
 
 Second day of the block (12/27 ME Upper), then rest 12/29. Accessories alternate from 12/19's DE Lower and skip what ran 12/27: supinated rows (pull-ups ran 12/27), DB + hammer curls (EZ + cross-body ran 12/27). The speed deads already hinge, so KB swings are the one extra hinge.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Speed Box Squats — normal stance | 10–12 x 2 | **185 lbs** | ✓ Assumed as planned (Mike reported only the deadlift weight). 60% of 305 |
+| Speed Box Squats — normal stance | 10–12 x 2 | **185 lbs** | ✓ Done as planned (no changes reported). 60% of 305 |
 | Speed Deadlifts | 6–8 x 1 | **215 lbs** | ✓ Mike: "I did 215 for deadlifts" (planned 205, 60% of 345). 215 ≈ 62%. Sets and reps assumed as planned. Speed singles, not a max, so no PR Log entry |
-| KB Swings | 3 x 15–20 | 35 lb KB | Assumed as planned (not reported) |
-| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Assumed as planned (not reported) |
-| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Assumed as planned, half 25s / half 35s (not reported) |
-| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Assumed as planned, half 25s / half 35s (not reported) |
-| Toes-to-Bar | 3 x 10–15 | BW | Assumed as planned (not reported) |
+| KB Swings | 3 x 15–20 | 35 lb KB | ✓ Done as planned (no changes reported) |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | ✓ Done as planned (no changes reported) |
+| DB Curls | 3 x 10–12 | **25–35 lb DBs** | ✓ Done as planned, half 25s / half 35s (no changes reported) |
+| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | ✓ Done as planned, half 25s / half 35s (no changes reported) |
+| Toes-to-Bar | 3 x 10–15 | BW | ✓ Done as planned (no changes reported) |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 
 ---
