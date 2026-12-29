@@ -30,7 +30,6 @@ It does three jobs:
 | **Tooling** | |
 | [skills/](skills/) | Agent skills: [`mike-digital-twin`](skills/mike-digital-twin/SKILL.md) for coding, [`mike-fitness`](skills/mike-fitness/SKILL.md) for training and logging |
 | [scripts/](scripts/) | Setup for the Obsidian MCP bridge and my Claude Code status line |
-| [.cursor/](.cursor/) | Cursor rules for editing this repo, and an MCP config example |
 
 [Home.md](Home.md) is the same map for Obsidian. [CLAUDE.md](CLAUDE.md) has the conventions for editing the vault itself.
 
@@ -118,7 +117,7 @@ Project-local config (`.prettierrc`, `eslint.config.*`, `tsconfig.json`) always 
 
 ## Setup
 
-The Obsidian script is for macOS. The paths in the skills and the MCP example are mine, so change them if your clone lives elsewhere.
+The Obsidian script is for macOS. The paths in the skills and the setup note are mine, so change them if your clone lives elsewhere.
 
 ```bash
 git clone https://github.com/mjweaver01/digi-twin.git ~/Websites/digi-twin
@@ -139,7 +138,7 @@ Then:
 
 | Client | MCP config | Skill |
 |--------|------------|-------|
-| **Cursor** | `~/.cursor/mcp.json`, see [.cursor/mcp.json.example](.cursor/mcp.json.example) | Copy to `~/.cursor/skills/mike-digital-twin/SKILL.md` |
+| **Cursor** | `~/.cursor/mcp.json`, see [the example](Notes/Obsidian%20MCP%20Setup.md#cursor) | Copy to `~/.cursor/skills/mike-digital-twin/SKILL.md` |
 | **Claude Code** | Project or user MCP settings, same server command and API key | Point it at `skills/mike-digital-twin/SKILL.md`, or paste a few-shot prompt |
 | **Other MCP clients** | Equivalent MCP server entry | Same skill file or prompt text |
 
