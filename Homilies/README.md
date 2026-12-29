@@ -29,6 +29,7 @@ Homilies distilled from favorited Philosophizer conversations. Each file is a co
 | [The Long Way Home: The Night God Became the Road](2026-12-25-the-long-way-home.md) | None: written from the Philosophizer library | 2026-12-25 |
 | [Where Every Line Crosses: The Whisper and the Word](2026-12-28-where-every-line-crosses.md) | What is the nature of the Forms? | 2026-12-28 |
 | [His Whole Name: What We Say When We Say Jesus Christ](2026-12-29-his-whole-name.md) | None: a conversation with my mom | 2026-12-29 |
+| [The Road Ends in a Garden: Walking the Way of the Cross](2026-12-29-the-road-ends-in-a-garden.md) | None: from walking the road in Jerusalem | 2026-12-29 |
 
 ## Extracting more
 
