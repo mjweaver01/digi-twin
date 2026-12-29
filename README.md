@@ -64,7 +64,7 @@ flowchart LR
 
 There's no database, sync job or redeploy in between. A push to `master` shows up on both sites within about five minutes.
 
-A homily can also grow into its own project: [where-every-line-crosses](https://github.com/mjweaver01/where-every-line-crosses) ([live](https://mjweaver01.github.io/where-every-line-crosses/)) is a 3D walk through [one of them](Homilies/2026-12-28-where-every-line-crosses.md). It has its own text, so it doesn't update from here.
+A homily can also grow into its own project. [where-every-line-crosses](https://github.com/mjweaver01/where-every-line-crosses) ([live](https://mjweaver01.github.io/where-every-line-crosses/)) is a 3D walk through [one of them](Homilies/2026-12-28-where-every-line-crosses.md), and [the-road-ends-in-a-garden](https://github.com/mjweaver01/the-road-ends-in-a-garden) ([live](https://mjweaver01.github.io/the-road-ends-in-a-garden/)) walks the way of the cross with [another](Homilies/2026-12-29-the-road-ends-in-a-garden.md). They have their own text, so they don't update from here.
 
 **The file layout is the schema.** These projects depend on it, so before changing it:
 
