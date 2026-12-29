@@ -28,7 +28,7 @@ Homilies distilled from favorited Philosophizer conversations. Each file is a co
 | [The Word in the Silence: Keeping Watch on Christmas Eve](2026-12-24-the-word-in-the-silence.md) | None: written from the Philosophizer library | 2026-12-24 |
 | [The Long Way Home: The Night God Became the Road](2026-12-25-the-long-way-home.md) | None: written from the Philosophizer library | 2026-12-25 |
 | [Where Every Line Crosses: The Whisper and the Word](2026-12-28-where-every-line-crosses.md) | What is the nature of the Forms? | 2026-12-28 |
-| [The Last Name He Never Had: What We Say When We Say Christ](2026-12-29-the-last-name-he-never-had.md) | None: a conversation with my mom | 2026-12-29 |
+| [His Whole Name: What We Say When We Say Jesus Christ](2026-12-29-his-whole-name.md) | None: a conversation with my mom | 2026-12-29 |
 
 ## Extracting more
 
