@@ -19,7 +19,7 @@ status: current
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
 | **DE Upper** | 2026-12-20 | 3 of 3 — 140 (Feel 8) | **1 of 3 — 120** (wave resets) |
-| **DE Lower** | 2026-12-19 | 2 of 3 — planned 170 / 190, **did 185 / 195** (Feel 6) | **3 of 3 — 185 / 205** (normal stance; box 185 already moved on 12/19) |
+| **DE Lower** | 2026-12-28 | 3 of 3 — planned 185 / 205, **did 185 / 215** (squats assumed as planned; Feel pending) | **1 of 3 — 155 / 175** (wave resets). ⚠️ Speed pulls at 215 (~62% of 345) and box 185 at wave 2 on 12/19 both suggest the 305 / 345 maxes are stale: test box squat or deadlift at an upcoming ME Lower before the next wave |
 
 | Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
@@ -109,7 +109,7 @@ status: current
 ⚠️ **Stalest ME lifts:** box squat (10/19), pin press (11/12). Rotate these in next. Close-grip refreshed 12/27 (205x3, ~87% of the 235 bench). Paused squat refreshed 12/22 (235x3, ~77% of the 305 box squat). Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
 **Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard). 12/17 ME Upper: 8. 12/19 DE Lower: 6 (went heavier than planned on the speed lifts). 12/20 DE Upper: 8. 12/22 ME Lower: 7 (paused squat 235x3 PR). 12/27 ME Upper: 7 (close-grip 205x3 PR; felt a bit weak after time off). 12/23 hot power Pilates: 6 (hard, had to stop; 256 cal vs his usual ~100–125).
-**Schedule:** 12/23 hot Pilates done (recovery, no lifting). 12/24 no workout (rest). 12/25 rest (Christmas drive to Youngstown and back). 12/26 recovery: 20 minutes on the walking pad, no lifting. ME Upper 12/27 done: close-grip bench 205x3 PR, Feel 7 (felt a bit weak after the days off), then DE Lower 12/28 (wave 3 of 3, 185 / 205), rest 12/29. KB swings and toes-to-bar were skipped 12/22 to save for Pilates.
+**Schedule:** 12/23 hot Pilates done (recovery, no lifting). 12/24 no workout (rest). 12/25 rest (Christmas drive to Youngstown and back). 12/26 recovery: 20 minutes on the walking pad, no lifting. ME Upper 12/27 done: close-grip bench 205x3 PR, Feel 7 (felt a bit weak after the days off), then DE Lower 12/28 (wave 3 of 3: squats 185, deadlifts 215; Feel pending), rest 12/29, DE Upper 12/30 (wave 1 of 3, 120), ME Lower 12/31. KB swings and toes-to-bar were skipped 12/22 to save for Pilates.
 **Equipment:** 45 lb dumbbells **arrived 12/19** — now used for DB press and lawnmowers at fewer reps (4 x 6–8, build up before going heavier). Arnold press stays 35s. **No curls with 45s** (Mike can't curl them, 12/19): curls stay half the sets at 25s, half at 35s. Ask Feel (1–10) after each session; it's the deload signal.
 
 **Weak points:**

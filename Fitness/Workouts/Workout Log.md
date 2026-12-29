@@ -1,5 +1,24 @@
 # Workout Log
 
+## 2026-12-30 — DE Upper (Wave 1 of 3 — 50%)
+
+**Feel:** —
+**Notes:** Upper day after the 12/29 rest. Last upper (12/27) was ME, so this one is **DE**. Wave resets to 1 of 3 = 50% of 235 ≈ **120**. Straight weight, no bands. Rotate grip close / medium / wide, 3 sets each. **Bar speed governs.**
+
+First day of the block (12/29 rest). Lower next (12/31): ME Lower. Speed bench isn't a tricep lift, so triceps get their own slot. Accessories picked by longest gap: lawnmowers (last 12/19), Arnold press (last 12/17), skull crushers (not run recently). Curls take the pair not used on 12/28.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Speed Bench Press | 9 x 3 | **120 lbs** | 50% of 235. Rotate grip: 3 close / 3 medium / 3 wide. 45–60s rest |
+| Lawnmowers | 4 x 6–8 | **45 lb DB** | Build to 10 before going heavier |
+| Arnold Press | 4 x 6–8 | **45 lb DBs** | 45s on all presses since 12/20. Drop to 35s for 10–12 if 45s are too heavy overhead |
+| EZ Bar Skull Crushers | 3 x 8–12 | **20/side (55.5)** | ⚠️ Estimate. Elbows in, lower to the forehead |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. No 45s for curls |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
 ## 2026-12-29 — Rest Day
 
 **Feel:** —
@@ -16,13 +35,13 @@ Second day of the block (12/27 ME Upper), then rest 12/29. Accessories alternate
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Speed Box Squats — normal stance | 10–12 x 2 | **185 lbs** | 60% of 305. Sit back, pause, explode up. 45–60s rest |
-| Speed Deadlifts | 6–8 x 1 | **205 lbs** | 60% of 345. Full reset each rep. Cover the shin if the scab is still there |
-| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven |
-| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
-| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. No 45s for curls |
-| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
-| Toes-to-Bar | 3 x 10–15 | BW | Skipped 12/22, so back in here |
+| Speed Box Squats — normal stance | 10–12 x 2 | **185 lbs** | ✓ Assumed as planned (Mike reported only the deadlift weight). 60% of 305 |
+| Speed Deadlifts | 6–8 x 1 | **215 lbs** | ✓ Mike: "I did 215 for deadlifts" (planned 205, 60% of 345). 215 ≈ 62%. Sets and reps assumed as planned. Speed singles, not a max, so no PR Log entry |
+| KB Swings | 3 x 15–20 | 35 lb KB | Assumed as planned (not reported) |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Assumed as planned (not reported) |
+| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Assumed as planned, half 25s / half 35s (not reported) |
+| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Assumed as planned, half 25s / half 35s (not reported) |
+| Toes-to-Bar | 3 x 10–15 | BW | Assumed as planned (not reported) |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
 
 ---

@@ -51,7 +51,7 @@ Speed lifts cycle through three sessions — **50% → 55% → 60%** of the curr
 | 3 — 60% | **140** | **185** | **205** |
 | *Based on* | *bench 235 (11/30)* | *box squat 305 (10/19)* | *deadlift 345 (11/3)* |
 
-**Next up:** DE Upper → step 1 (**120**); 12/20 step 3 ran at 140. DE Lower → step 3 (**185 / 205**); 12/19 step 2 ran at 185 / 195. Full detail in [[Fitness/Workouts/Program Status]].
+**Next up:** DE Upper → step 1 (**120**); 12/20 step 3 ran at 140. DE Lower → step 1 (**155 / 175**); 12/28 step 3 ran at 185 / 215. Full detail in [[Fitness/Workouts/Program Status]].
 
 ---
 
