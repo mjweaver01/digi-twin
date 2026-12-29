@@ -1,22 +1,97 @@
 # digi-twin
 
-**Mike Weaver's personal digital twin** — a portable knowledge vault for AI-assisted development: who I am, how I code, how AI should behave, and conventions by tech stack.
+**My central repo for notes, skills, work tooling, fitness, homilies, and more.** I'm Mike Weaver, and this is where the things I want to keep, reuse or build on live, as plain markdown in one place.
 
-It is built for me, but the pattern is generic. Fork the structure, swap in your own `Context/` and `Preferences/`, and teach any agent your profile with a few-shot prompt or a copied skill file — no per-repo `CLAUDE.md` or editor-specific rules required.
+It does three jobs:
 
-Works with **Cursor**, **Claude Code**, and any MCP-capable AI client.
+1. **Knowledge vault.** I write and browse it in [Obsidian](https://obsidian.md): notes, project plans, training logs, chess study and homilies.
+2. **Context for AI agents.** It teaches Cursor, Claude Code or any MCP-capable client who I am, how I code and how I train, so I don't repeat myself in every project.
+3. **Repo database.** Other projects read their data straight from the markdown here. I push a change, and the sites that use it pick it up.
 
-**Getting started:** [How to Use the Digital Twin](Notes/How%20to%20Use%20the%20Digital%20Twin.md)  
-**MCP setup:** [Obsidian MCP Setup](Notes/Obsidian%20MCP%20Setup.md)
+**Find your way around:** [What lives here](#what-lives-here) · [What reads from it](#what-reads-from-it) · [AI agents](#ai-agents) · [Setup](#setup) · [Adapting this for yourself](#adapting-this-for-yourself)
 
-## How context reaches your AI agent
+## What lives here
+
+| Area | What's in it |
+|------|--------------|
+| **Work and coding** | |
+| [Context/](Context/) | Bio, career, skills |
+| [Preferences/](Preferences/) | How I code, test and review, and how AI should behave |
+| [Stacks/](Stacks/) | Conventions by tech stack, picked from the open project's `package.json` |
+| [Patterns/](Patterns/) | Architecture patterns that cut across stacks |
+| [Karpathy/](Karpathy/) | AI behavior reference, vendored from [upstream](https://github.com/forrestchang/andrej-karpathy-skills) |
+| **Notes and plans** | |
+| [Notes/](Notes/) | Guides for this vault, plus reference notes such as the local LLMs I run |
+| [Plans/](Plans/) | Project plans and briefs |
+| **Personal** | |
+| [Fitness/](Fitness/) | Training program, workout and meal logs, PRs and progress |
+| [Homilies/](Homilies/) | Homilies I've put together, most of them distilled from [Philosophizer](https://github.com/mjweaver01/philosophizer) conversations |
+| [Chess/](Chess/) | Study notes, from the basics to openings |
+| **Tooling** | |
+| [skills/](skills/) | Agent skills: [`mike-digital-twin`](skills/mike-digital-twin/SKILL.md) for coding, [`mike-fitness`](skills/mike-fitness/SKILL.md) for training and logging |
+| [scripts/](scripts/) | Setup for the Obsidian MCP bridge and my Claude Code status line |
+| [.cursor/](.cursor/) | Cursor rules for editing this repo, and an MCP config example |
+
+[Home.md](Home.md) is the same map for Obsidian. [CLAUDE.md](CLAUDE.md) has the conventions for editing the vault itself.
+
+## What reads from it
+
+```mermaid
+flowchart LR
+    Edits["Me in Obsidian,<br/>or an AI agent"]
+    Phil["Philosophizer<br/>conversations"]
+
+    subgraph Twin["digi-twin (markdown on master)"]
+        Fit["Fitness/"]
+        Hom["Homilies/"]
+        Code["Context · Preferences<br/>Stacks · Patterns"]
+    end
+
+    Dash["fitness-dashboard"]
+    Site["homilies site"]
+    Agents["AI agents in<br/>my other repos"]
+
+    Edits --> Twin
+    Phil --> Hom
+    Fit -->|"read from GitHub"| Dash
+    Hom -->|"read from GitHub"| Site
+    Code -->|"Obsidian MCP"| Agents
+```
+
+| Project | Reads | How |
+|---------|-------|-----|
+| [fitness-dashboard](https://github.com/mjweaver01/fitness-dashboard) ([live](https://mjweaver01.github.io/fitness-dashboard/)) | The logs in `Fitness/` | The browser fetches the markdown from GitHub and parses it on every visit. Run locally, it reads the vault from disk |
+| [homilies](https://github.com/mjweaver01/homilies) ([live](https://mjweaver01.github.io/homilies/)) | `Homilies/` | Built from the folder, then checks GitHub for anything newer each time it's opened |
+
+There's no database, sync job or redeploy in between. A push to `master` shows up on both sites within about five minutes.
+
+A homily can also grow into its own project: [where-every-line-crosses](https://github.com/mjweaver01/where-every-line-crosses) ([live](https://where-every-line-crosses.netlify.app)) is a 3D walk through [one of them](Homilies/2026-12-28-where-every-line-crosses.md). It has its own text, so it doesn't update from here.
+
+**The file layout is the schema.** These projects depend on it, so before changing it:
+
+- Don't rename or move the logs in `Fitness/`, and keep their headings and tables in the format set out in [`mike-fitness`](skills/mike-fitness/SKILL.md).
+- Name homilies `YYYY-MM-DD-name.md`. Adding `status: draft` to the frontmatter keeps one off the site.
+- Both sites read the `master` branch of this repo, which has to stay public.
+
+## AI agents
+
+Two skills tell an agent what to load, and they keep to their own areas:
+
+| Skill | Use it for | Loads |
+|-------|------------|-------|
+| [`mike-digital-twin`](skills/mike-digital-twin/SKILL.md) | Any coding work | `Preferences/`, `Patterns/` and the matching `Stacks/` profile, with `Context/` and `Karpathy/` for reference |
+| [`mike-fitness`](skills/mike-fitness/SKILL.md) | Programming workouts, logging training, meals and weight | `Fitness/` only |
+
+`Fitness/`, `Chess/` and `Homilies/` are **never loaded for coding tasks**, and `Plans/` only when I name one.
+
+### How context reaches a coding agent
 
 ```mermaid
 flowchart BT
-    Vault["Obsidian vault<br/>(digi-twin — personal profile)"]
+    Vault["digi-twin<br/>(open in Obsidian)"]
     Bridge["Local REST API + MCP Tools"]
     MCP["MCP client config"]
-    Policy["Digital twin skill / few-shot prompt"]
+    Policy["Skill or few-shot prompt"]
     Agent["AI agent<br/>Cursor · Claude Code · …"]
     Project["Open project repo"]
 
@@ -27,79 +102,65 @@ flowchart BT
     Project -->|"stack detection<br/>(package.json)"| Agent
 ```
 
-Keep **digi-twin** open in Obsidian while coding in other repos. The agent fetches notes via MCP; the skill (or a short prompt) defines what to load and how to detect stack from the open project.
+I keep digi-twin open in Obsidian while I code in other repos. The agent fetches notes over MCP, or from disk if MCP is down, in three layers:
 
-## Adapting this for yourself
+1. **How AI should behave:** [AI Behavior](Preferences/AI%20Behavior.md) and [Code Review with AI](Preferences/Code%20Review%20with%20AI.md), backed by [Karpathy/CLAUDE](Karpathy/CLAUDE.md)
+2. **How I code:** the rest of `Preferences/`, plus `Patterns/`
+3. **What shape this project is:** the `Stacks/` profile that matches the open project
 
-1. **Clone the folder layout** — `Context/`, `Preferences/`, `Stacks/`, `Patterns/`
-2. **Replace personal content** — start with `Context/About Me.md` and the preference notes
-3. **Wire up MCP** — same Obsidian plugins; point your client's MCP config at the vault server (see [Obsidian MCP Setup](Notes/Obsidian%20MCP%20Setup.md))
-4. **Give the agent a policy** — copy and rename `skills/mike-digital-twin/SKILL.md`, or paste a few-shot prompt at session start:
+### Stack detection
 
-   > Follow my digital twin vault. Before non-trivial work, search Preferences and Stacks via MCP, detect stack from the open project's package.json, and match project-local config over stack defaults.
+There's no catalog of repos. The agent reads the open project's `package.json` and lockfile and matches them against [Stacks/Index](Stacks/Index.md), first match wins. If `ai` or `@ai-sdk/*` is present, it also loads [AI Agent App](Stacks/AI%20Agent%20App.md).
 
-5. **Iterate from real sessions** — when the agent gets something wrong, patch the matching note instead of repeating the correction
+Project-local config (`.prettierrc`, `eslint.config.*`, `tsconfig.json`) always wins over stack defaults.
 
-## Folder guide
-
-| Folder | Purpose |
-|--------|---------|
-| [Context/](Context/) | Bio, career, skills |
-| [Preferences/](Preferences/) | Coding preferences and AI behavior |
-| [Stacks/](Stacks/) | Conventions by tech stack (detected at runtime) |
-| [Patterns/](Patterns/) | Cross-cutting architectural patterns |
-| [Notes/](Notes/) | Guides and operational notes |
-| [Karpathy/](Karpathy/) | AI behavioral reference ([upstream source](https://github.com/forrestchang/andrej-karpathy-skills)) |
-| [Plans/](Plans/) | Project plans and briefs — loaded only when named explicitly |
-| [Fitness/](Fitness/) | Personal fitness twin (profile, workouts, meals) — **never loaded for coding tasks** |
-| [Chess/](Chess/) | Personal chess study notes — **never loaded for coding tasks** |
-| [Homilies/](Homilies/) | Homilies distilled from Philosophizer conversations — **never loaded for coding tasks** |
-| [.cursor/](.cursor/) | Optional Cursor rules and MCP config example |
-| [scripts/](scripts/) | Vault setup scripts |
-| [skills/](skills/) | Agent policy templates: `mike-digital-twin` (coding), `mike-fitness` (fitness) |
-
-## Context stack
-
-1. **How AI should behave** — [Preferences/AI Behavior](Preferences/AI%20Behavior.md), [Code Review with AI](Preferences/Code%20Review%20with%20AI.md), backed by [Karpathy/CLAUDE](Karpathy/CLAUDE.md)
-2. **How I code** — `Preferences/*`, `Patterns/*` (via Obsidian MCP)
-3. **What shape this project is** — detect stack from the open project's `package.json` → load `Stacks/<profile>.md`
-
-## Stack detection
-
-No repo catalog. When working in a project, AI reads `package.json` and matches against [Stacks/Index](Stacks/Index.md). If `@ai-sdk/*` is present, also load [Stacks/AI Agent App](Stacks/AI%20Agent%20App.md).
-
-Project-local config (`.prettierrc`, `tsconfig.json`) always wins over stack defaults.
+**Day-to-day guide:** [How to Use the Digital Twin](Notes/How%20to%20Use%20the%20Digital%20Twin.md)
 
 ## Setup
 
+The Obsidian script is for macOS. The paths in the skills and the MCP example are mine, so change them if your clone lives elsewhere.
+
 ```bash
-git clone <your-repo-url> ~/Websites/digi-twin
+git clone https://github.com/mjweaver01/digi-twin.git ~/Websites/digi-twin
 cd ~/Websites/digi-twin
 
 # Obsidian plugins + MCP server binary
 ./scripts/setup-obsidian-mcp.sh
+
+# Optional: my Claude Code status line (needs jq)
+bash scripts/setup-claude-statusline.sh
 ```
 
 Then:
 
-1. Open the vault in [Obsidian](https://obsidian.md), enable **Local REST API** and **MCP Tools**
+1. Open the vault in Obsidian and enable **Local REST API** and **MCP Tools**
 2. Add the MCP server to your AI client (see [Obsidian MCP Setup](Notes/Obsidian%20MCP%20Setup.md))
-3. Copy `skills/mike-digital-twin/SKILL.md` into your client's skill or prompt location — or use a few-shot prompt instead
+3. Give the client a skill, or paste a few-shot prompt instead
 
-`.obsidian/` is gitignored (local plugins and workspace state).
-
-## AI client integration
-
-| Client | MCP config | Policy (skill / prompt) |
-|--------|------------|-------------------------|
-| **Cursor** | `~/.cursor/mcp.json` — see [.cursor/mcp.json.example](.cursor/mcp.json.example) | `~/.cursor/skills/mike-digital-twin/SKILL.md` |
-| **Claude Code** | Project or user MCP settings — same server command and API key | Point at `skills/mike-digital-twin/SKILL.md` or paste a few-shot prompt |
+| Client | MCP config | Skill |
+|--------|------------|-------|
+| **Cursor** | `~/.cursor/mcp.json`, see [.cursor/mcp.json.example](.cursor/mcp.json.example) | Copy to `~/.cursor/skills/mike-digital-twin/SKILL.md` |
+| **Claude Code** | Project or user MCP settings, same server command and API key | Point it at `skills/mike-digital-twin/SKILL.md`, or paste a few-shot prompt |
 | **Other MCP clients** | Equivalent MCP server entry | Same skill file or prompt text |
 
-Optional Cursor-only extras in `.cursor/rules/` — pointers to vault sources when editing this repo directly.
+`mike-fitness` installs the same way. `.obsidian/` is gitignored (local plugins and workspace state).
+
+## Adapting this for yourself
+
+It's built for me, but the pattern is generic:
+
+1. **Clone the folder layout:** `Context/`, `Preferences/`, `Stacks/`, `Patterns/`, plus whatever personal areas you want to keep
+2. **Replace the personal content:** start with `Context/About Me.md` and the preference notes
+3. **Wire up MCP:** same Obsidian plugins, with your client's MCP config pointed at the vault server
+4. **Give the agent a policy:** copy and rename `skills/mike-digital-twin/SKILL.md`, or paste a few-shot prompt at session start:
+
+   > Follow my digital twin vault. Before non-trivial work, search Preferences and Stacks via MCP, detect stack from the open project's package.json, and match project-local config over stack defaults.
+
+5. **Iterate from real sessions:** when the agent gets something wrong, patch the matching note instead of repeating the correction
+6. **Build on the data:** if a folder has a steady format, a small site can read it straight from GitHub, the way mine do
 
 ## Credits
 
 Behavioral guidelines adapted from [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) by Forrest Chang, derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls.
 
-`Karpathy/` is vendored from that upstream repo (snapshot ~2026-05; only `CLAUDE.md` and `EXAMPLES.md` are load-bearing here — install docs and translations are not carried). Don't edit vendored files; re-copy from upstream to update.
+`Karpathy/` is vendored from that upstream repo (snapshot ~2026-05; only `CLAUDE.md` and `EXAMPLES.md` are load-bearing here, and install docs and translations are not carried). Don't edit vendored files; re-copy from upstream to update.
