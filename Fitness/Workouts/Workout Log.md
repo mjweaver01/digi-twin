@@ -1,11 +1,11 @@
 # Workout Log
 
-## 2026-12-30 — DE Upper (Wave 1 of 3 — 50%)
+## 2026-12-31 — DE Upper (Wave 1 of 3 — 50%)
 
 **Feel:** —
-**Notes:** Upper day after the 12/29 rest. Last upper (12/27) was ME, so this one is **DE**. Wave resets to 1 of 3 = 50% of 235 ≈ **120**. Straight weight, no bands. Rotate grip close / medium / wide, 3 sets each. **Bar speed governs.**
+**Notes:** Upper day, moved from 12/30 (no workout). Last upper (12/27) was ME, so this one is **DE**. Wave resets to 1 of 3 = 50% of 235 ≈ **120**. Straight weight, no bands. Rotate grip close / medium / wide, 3 sets each. **Bar speed governs.**
 
-First day of the block (12/29 rest). Lower next (12/31): ME Lower. Speed bench isn't a tricep lift, so triceps get their own slot. Accessories picked by longest gap: lawnmowers (last 12/19), Arnold press (last 12/17), skull crushers (not run recently). Curls take the pair not used on 12/28.
+First day of the block (12/29–12/30 rest). Lower next (1/1): ME Lower, then rest 1/2. Speed bench isn't a tricep lift, so triceps get their own slot. Accessories picked by longest gap: lawnmowers (last 12/19), Arnold press (last 12/17), skull crushers (not run recently). Curls take the pair not used on 12/28.
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
@@ -16,6 +16,13 @@ First day of the block (12/29 rest). Lower next (12/31): ME Lower. Speed bench i
 | EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
 | Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. No 45s for curls |
 | Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
+## 2026-12-30 — Rest Day
+
+**Feel:** —
+**Notes:** No workout. The planned DE Upper moved to 12/31.
 
 ---
 
