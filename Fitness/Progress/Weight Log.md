@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, weight]
 owner: Mike
-updated: 2026-12-24
+updated: 2026-12-30
 status: current
 ---
 
@@ -27,6 +27,7 @@ Track 2–3 morning weigh-ins a week; go by their average. Weigh in same conditi
 | 2026-09-24 | 178 | +3 lbs in ~5 weeks. Includes the Cincinnati trip (9/15–9/17). |
 | 2026-10-19 | 180 | +2 lbs in ~4 weeks. Logged the day of the 305 box squat PR. |
 | 2026-12-24 | 187 | +7 lbs in ~9 weeks (~0.75 lb/week). Morning weigh-in, felt "full". |
+| 2026-12-30 | 184 | Evening weigh-in (8:36 PM), so not directly comparable to the 12/24 morning 187. |
 
 ---
 
