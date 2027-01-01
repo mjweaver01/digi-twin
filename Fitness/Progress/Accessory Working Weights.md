@@ -28,7 +28,7 @@ What to load for every accessory. Main lifts and PRs live in [[Fitness/Progress/
 | Arnold Press | **35 lb DBs** | 4 x 10–12 | ✅ |
 | **— Triceps —** | | | |
 | JM Press | **65.5** (25/side) | 3 x 8–10 | ⚠️ |
-| EZ Bar Skull Crushers | **55.5** (20/side) | 3 x 8–12 | ⚠️ |
+| EZ Bar Skull Crushers | **65.5** (25/side) | 3 x 8–12 | ✅ 12/31 (sets and reps not reported) |
 | Rolling DB Tricep Extensions | **25 lb DBs** | 3 x 10–12 | ✅ |
 | **— Arms —** | | | |
 | EZ Bar Curls | **65.5** (25/side) | 3 x 10–12 | ⚠️ |
@@ -51,7 +51,7 @@ Speed lifts cycle through three sessions — **50% → 55% → 60%** of the curr
 | 3 — 60% | **140** | **185** | **205** |
 | *Based on* | *bench 235 (11/30)* | *box squat 305 (10/19)* | *deadlift 345 (11/3)* |
 
-**Next up:** DE Upper → step 1 (**120**); 12/20 step 3 ran at 140. DE Lower → step 1 (**155 / 175**); 12/28 step 3 ran at 185 / 215. Full detail in [[Fitness/Workouts/Program Status]].
+**Next up:** DE Upper → step 2 (**130**); 12/31 step 1 ran at 135. DE Lower → step 1 (**155 / 175**); 12/28 step 3 ran at 185 / 215. Full detail in [[Fitness/Workouts/Program Status]].
 
 ---
 
@@ -98,6 +98,7 @@ Use these to estimate a first weight, then mark it ⚠️ until it's logged.
 
 | Date | Exercise | Weight x Reps | Notes |
 |---|---|---|---|
+| 2026-12-31 | EZ Bar Skull Crushers | 65.5 (25/side) | Planned 20/side; Mike went heavier. Sets and reps not reported |
 | 2026-12-20 | Flat DB Press | 45 lb DBs | First press with the 45s. Reps not reported |
 | 2026-12-20 | Cross-Body Hammer Curls | 25 lb DBs, all sets | Reps not reported. Plan was half 25s / half 35s |
 | 2026-12-19 | Lawnmowers | 45 lb DB | First session with the 45s. Sets and reps not reported |
