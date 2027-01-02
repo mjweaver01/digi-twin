@@ -2,7 +2,7 @@
 type: homily
 tags: [digi-twin, homily]
 owner: Mike
-updated: 2027-01-01
+updated: 2027-01-02
 status: current
 ---
 
@@ -70,15 +70,55 @@ That's what Jesus put there. *"When he was reviled,"* Peter says, He *"reviled n
 
 Seneca came close even to that. When Nature asks for our life back, he wrote, we should tell her, *"Take back my spirit"* (*On Peace of Mind* 11). It's a brave thing to say. But Nature isn't your Father.
 
+## When Somebody Is Standing in Front of You
+
+So here is how to do it, step by step, the next time you have a hard conversation coming. Seneca didn't write these steps. They're what his two ideas and that one prayer look like on an ordinary day.
+
+**Before.** Take five minutes and write down three things.
+
+1. What you need, and by when.
+2. What you're going to say, with the hard part in it.
+3. What you'll say if they get angry or won't give you an answer. It can be as simple as, *I hear you. My question still stands.*
+
+Read it out loud, twice, so the words are already in your mouth. Then pray for the person, and leave the outcome with God. *"Commit thy way unto the LORD; trust also in him"* (Psalm 37:5). You do your part well. How it turns out is His.
+
+**When it hits.** Start with your body, because that's where it lands first.
+
+1. Breathe out slowly, and make it longer than the breath you took in.
+2. Loosen your jaw, your shoulders and your hands. Put both feet flat on the floor.
+3. Don't answer the first burst. Say, *Give me a second,* or ask them to say it again, or take a drink of water.
+4. Pray in that gap. *Into thy hands.*
+5. When you do speak, go slower and lower than feels natural.
+
+Seneca knew this much about it. He says to make our face *"more composed than usual, our voice milder, our step slower,"* because little by little the inside follows the outside (3.13).
+
+**While you talk.** You can be firm without the heat. When a thing has to be done briskly, Seneca says, let the wise man *"call force, not anger, to his aid"* (2.17).
+
+1. Say what happened, and only what happened.
+2. Say where you stand, without accusing anyone.
+3. Ask for one thing, and make it plain.
+4. Then stop talking, and let them answer.
+
+Ask questions. Don't make speeches. If you feel the heat coming back, ask yourself whether this is about what's wrong, or about how you look. And remember what you came for. You came to get something put right, and that isn't the same as winning. You can't make anybody admit they were wrong. But you can stop needing them to, because you've already handed that verdict over.
+
+**Afterward.** Don't grade yourself on how calm you sounded. Ask two things.
+
+1. Did I get what was needed?
+2. Did I hand it over?
+
+The anger is going to come. What you're watching is how long it gets to be in charge. If it used to have you for a whole day, and now it has you for an hour, thank God for that.
+
+## When You Get It Wrong
+
 And some days you'll get ready, and you'll wait, and you'll still get it wrong. Seneca knew about those days. At night, when the lamp was out, he went back over everything he had said and done, and he pleaded his case in front of himself. *"I pardon you this time,"* he would say (3.36). He was the one on trial, and he was the only judge in the room.
 
-You don't have to do it that way. *"If any man sin, we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). So put out the lamp, and tell Him how it went. Tell Him all of it.
+You don't have to do it that way. *"If any man sin, we have an advocate with the Father, Jesus Christ the righteous"* (1 John 2:1). So put out the lamp, and tell Him how it went. Thank Him for one moment of peace, even if there was only one. Show Him where you held on, and where you let go. Ask Him for what you'll need tomorrow. Then leave it there, and go to sleep.
 
 He is slow to anger.
 
 ---
 
-**Scripture & Sources:** Psalm 103:8; Matthew 26:35–44; Luke 22:41, 22:50–51, 23:46; John 8:3–9, 18:3, 18:10–11; Acts 18:12–17; Ephesians 4:26; James 1:19; 1 Peter 2:23; 2 Peter 3:9; 1 John 2:1 (King James Version) · Seneca, *On Anger* 1.1, 2.3–4, 2.10, 2.29, 2.31, 3.12, 3.36, and *On Peace of Mind* 11 (translated by Aubrey Stewart).
+**Scripture & Sources:** Psalm 37:5, 103:8; Matthew 26:35–44; Luke 22:41, 22:50–51, 23:46; John 8:3–9, 18:3, 18:10–11; Acts 18:12–17; Ephesians 4:26; James 1:19; 1 Peter 2:23; 2 Peter 3:9; 1 John 2:1 (King James Version) · Seneca, *On Anger* 1.1, 2.3–4, 2.10, 2.17, 2.29, 2.31, 3.12, 3.13, 3.36, and *On Peace of Mind* 11 (translated by Aubrey Stewart).
 
 *Source: "How can I achieve nirvana?" — 2027-01-01 · Conversation ID: `45b15363-5c2e-4ce0-9d1c-3b29c5d7e5de`*
 
