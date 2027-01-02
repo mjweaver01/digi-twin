@@ -30,6 +30,7 @@ Homilies distilled from favorited Philosophizer conversations. Each file is a co
 | [Where Every Line Crosses: The Whisper and the Word](2026-12-28-where-every-line-crosses.md) | What is the nature of the Forms? | 2026-12-28 |
 | [His Whole Name: What We Say When We Say Jesus Christ](2026-12-29-his-whole-name.md) | None: a conversation with my mom | 2026-12-29 |
 | [The Road Ends in a Garden: Walking the Way of the Cross](2026-12-29-the-road-ends-in-a-garden.md) | None: from walking the road in Jerusalem | 2026-12-29 |
+| [Slow to Anger: Seneca, Jesus, and the Moment Before You Answer](2027-01-01-slow-to-anger.md) | How can I achieve nirvana? | 2027-01-01 |
 
 ## Extracting more
 
