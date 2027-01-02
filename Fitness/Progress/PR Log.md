@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, prs]
 owner: Mike
-updated: 2026-12-27
+updated: 2027-01-01
 status: current
 ---
 
@@ -19,7 +19,7 @@ status: current
 | Bench Press | 235 | 2026-11-30 |
 | Incline Bench | 205 (30°); triple 185x3 | 2026-12-11 |
 | Floor Press | 225; triple 210x3 | 2026-12-17 |
-| Box Squat | 305 | 2026-10-19 |
+| Box Squat | 315x3 (single: 305, 10/19) | 2027-01-01 |
 | Conventional Deadlift | 345 | 2026-11-03 |
 | Sumo Deadlift | 315 | 2026-11-27 |
 | Deficit Deadlift | 290x3 | 2026-11-18 |
@@ -37,6 +37,7 @@ status: current
 
 | Date | Lift | Weight | Notes |
 |---|---|---|---|
+| 2027-01-01 | Box Squat | 315x3 (x2) | Two triples at 315, +10 over the 305 single (10/19). Feel 9. Estimated max ~335; speed box squat wave recalculated off it |
 | 2026-12-27 | Close-Grip Bench | 205x3 | +10 over 195x3 (11/6). ~87% of the 235 bench. Reported as "I hit 205"; triple assumed per the plan |
 | 2026-12-22 | Paused Squat | 235x3 | +10 over 225x3 (10/12); 2–3s pause. ~77% of the 305 box squat, matching the Anderson squat (235x3). Bottom-position strength still climbing |
 | 2026-12-17 | Floor Press | 225 / 210x3 | Triple +5 over 205x3 (10/31); single is the best floor press logged, ~96% of the 235 bench. Feet flat, no bench needed |

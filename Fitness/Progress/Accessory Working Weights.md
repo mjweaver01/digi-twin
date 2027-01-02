@@ -46,12 +46,12 @@ Speed lifts cycle through three sessions — **50% → 55% → 60%** of the curr
 
 | Step | Speed Bench | Speed Box Squat | Speed Deadlift |
 |---|---|---|---|
-| 1 — 50% | **120** | **155** | **175** |
-| 2 — 55% | **130** | **170** | **190** |
-| 3 — 60% | **140** | **185** | **205** |
-| *Based on* | *bench 235 (11/30)* | *box squat 305 (10/19)* | *deadlift 345 (11/3)* |
+| 1 — 50% | **120** | **170** | **175** |
+| 2 — 55% | **130** | **185** | **190** |
+| 3 — 60% | **140** | **200** | **205** |
+| *Based on* | *bench 235 (11/30)* | *box squat ~335 est. (315x3, 1/1)* | *deadlift 345 (11/3)* |
 
-**Next up:** DE Upper → step 2 (**130**); 12/31 step 1 ran at 135. DE Lower → step 1 (**155 / 175**); 12/28 step 3 ran at 185 / 215. Full detail in [[Fitness/Workouts/Program Status]].
+**Next up:** DE Upper → step 2 (**130**); 12/31 step 1 ran at 135. DE Lower → step 1 (**170 / 175**); 12/28 step 3 ran at 185 / 215. Box squat grid now off ~335 (315x3 on 1/1). Full detail in [[Fitness/Workouts/Program Status]].
 
 ---
 
@@ -89,7 +89,7 @@ Use these to estimate a first weight, then mark it ⚠️ until it's logged.
 | Barbell Row (8–12) | 60–70% | Bench — 235 |
 | Close-Grip Bench (3–5) | 85–90% | Bench — 235 |
 | Overhead Press (3–5) | 55–65% | Bench — 235 |
-| Front Squat (3–5) | 80–85% | Box Squat — 305 |
+| Front Squat (3–5) | 80–85% | Box Squat — ~335 est. (315x3, 1/1) |
 | Deficit Deadlift (3–5) | 85–90% | Deadlift — 345 |
 
 ---

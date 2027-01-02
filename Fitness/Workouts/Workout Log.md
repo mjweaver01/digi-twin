@@ -1,5 +1,23 @@
 # Workout Log
 
+## 2027-01-03 — ME Upper (Pin Press)
+
+**Feel:** —
+**Notes:** Upper day after the 1/2 rest. Last upper (12/31) was DE, so this one is **ME**. **Pin press** is the stalest eligible upper lift (205x3 on 11/12). Bench, close-grip (205x3) and floor press (210x3) have all moved since, so aim **210x3**; if 205 moves well, try **215x3**. Bar starts on the safety arms at the sticking point (a few inches off the chest), dead stop each rep. **Feet planted.** Jumps in 5s near the top. Moderate Valsalva.
+
+First day of the block (1/2 rest). Lower next (1/4): DE Lower, wave 1 of 3 (box 170 / speed deads 175). Pin press is a lockout press, so no tricep accessory. Accessories by longest gap and the B side (12/27 ran pull-ups and DB incline): supinated rows (last 12/28), flat DB press (last 12/20). Curls take the pair not used on 1/1.
+
+| Exercise | Sets x Reps | Weight | Notes |
+|---|---|---|---|
+| Pin Press | Ramp → top triple | 45 / 95 / 135 / 155 / 175 / 185 / 195 / 205 / **210** | Target 210x3 (+5 over 205x3, 11/12); 215x3 if it moves well |
+| Barbell Rows — Supinated | 4 x 8–12 | **145 lbs** | Underhand. Add reps toward 10–12 |
+| Flat DB Press | 4 x 6–8 | **45 lb DBs** | Build to 10–12 before going heavier |
+| EZ Bar Curls | 3 x 10–12 | **25/side (65.5)** | Strict, no swing |
+| Cross-Body Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. No 45s for curls |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+
+---
+
 ## 2027-01-02 — Rest Day
 
 **Feel:** —
@@ -7,22 +25,24 @@
 
 ---
 
-## 2027-01-01 — ME Lower (Box Squat)
+## 2027-01-01 — ME Lower (Box Squat) ✓
 
-**Feel:** —
+**Feel:** 9
 **Notes:** Lower day, alternating off 12/31's DE Upper. Last lower (12/28) was DE, so this one is **ME**. **Box squat** is the stalest eligible lower lift (305 on 10/19) and the max the speed box squat wave runs off. Box 185 moved easily at wave 2 (12/19) and paused squat is up to 235x3, so 305 is likely stale. **Work up to a top single: aim 315, try 325 if 315 moves well.** Parallel box, sit back, pause on the box, explode up. Jumps in 10s to 285, then 5s–10s. Safety arms ~1" below the box. Moderate Valsalva. The 345 deadlift (11/3) is the next max to retest at a following ME Lower.
 
 Second day of the block (12/31 DE Upper), then rest 1/2. Squat day, so KB swings stay as the one hinge. Accessories picked by longest gap: pull-ups (last 12/27), DB + hammer curls (EZ + cross-body ran 12/31).
 
 | Exercise | Sets x Reps | Weight | Notes |
 |---|---|---|---|
-| Box Squat | Ramp → top single | 135 / 185 / 225 / 255 / 285 / 305 / **315** | Target 315 (+10 over 305, 10/19); 325 if 315 moves well. A new max resets the speed box squat wave |
-| KB Swings | 3 x 15–20 | 35 lb KB | Hip-driven |
-| Pull-ups / Chin-ups | 4 x 6–12 | BW | Rows ran 12/28, lawnmowers 12/31 |
-| DB Curls | 3 x 10–12 | **25–35 lb DBs** | Half the sets at 25s, half at 35s. No 45s for curls |
-| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | Half the sets at 25s, half at 35s |
-| Toes-to-Bar | 3 x 10–15 | BW | Slower tempo |
-| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | Shoulder health |
+| Box Squat | Ramp → 2 top triples | 135 / 185 / 225 / 255 / 285 / 305 / **315 x3 (PR)** ×2 | ✓ Mike: "i hit 315x3, twice". Plan was a single at 315, then 325; he did two triples instead. 325 not reported. Best box squat before: 305x1 (10/19). Ramp sets not reported |
+| KB Swings | 3 x 15–20 | 35 lb KB | ✓ Assumed as planned (not reported) |
+| Pull-ups / Chin-ups | 4 x 6–12 | BW | ✓ Assumed as planned (not reported) |
+| DB Curls | 3 x 10–12 | **25–35 lb DBs** | ✓ Assumed as planned, half 25s / half 35s (not reported) |
+| Hammer Curls | 3 x 12–15 | **25–35 lb DBs** | ✓ Assumed as planned, half 25s / half 35s (not reported) |
+| Toes-to-Bar | 3 x 10–15 | BW | ✓ Assumed as planned (not reported) |
+| Band Pull-Aparts / Face Pulls | 3 x 20 | Band | ✓ Assumed as planned |
+
+**Result 1/1:** box squat 315x3 for two sets, a PR (previous best 305x1 on 10/19). Feel 9. Accessories assumed as planned. Estimated box squat max now ~335 (from 315x3); the speed box squat wave runs off that until a single is tested.
 
 ---
 

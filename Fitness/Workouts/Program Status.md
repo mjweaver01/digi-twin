@@ -2,7 +2,7 @@
 type: fitness
 tags: [digi-twin, fitness, status]
 owner: Mike
-updated: 2026-12-27
+updated: 2027-01-01
 status: current
 ---
 
@@ -19,13 +19,13 @@ status: current
 | Wave | Last session | Position used | Next session is |
 |---|---|---|---|
 | **DE Upper** | 2026-12-31 | 1 of 3 — planned 120, **did 135** (Feel 7) | **2 of 3 — 130** (135 already moved at step 1; if bar speed stays fast, 140 is fine) |
-| **DE Lower** | 2026-12-28 | 3 of 3 — planned 185 / 205, **did 185 / 215** (Feel 8) | **1 of 3 — 155 / 175** (wave resets). ⚠️ Speed pulls at 215 (~62% of 345) and box 185 at wave 2 on 12/19 both suggest the 305 / 345 maxes are stale: test box squat or deadlift at an upcoming ME Lower before the next wave |
+| **DE Lower** | 2026-12-28 | 3 of 3 — planned 185 / 205, **did 185 / 215** (Feel 8) | **1 of 3 — 170 / 175** (wave resets; box now off an estimated 335 after 315x3 on 1/1). ⚠️ Speed pulls at 215 (~62% of 345) suggest the 345 deadlift is stale too: retest it at the next ME Lower |
 
-| Wave position | Speed Bench (of **235**) | Speed Box Squat (of **305**) | Speed Deadlift (of **345**) |
+| Wave position | Speed Bench (of **235**) | Speed Box Squat (of **~335 est.**) | Speed Deadlift (of **345**) |
 |---|---|---|---|
-| 1 — 50% | **120** | **155** | **175** |
-| 2 — 55% | **130** | **170** | **190** |
-| 3 — 60% | **140** | **185** | **205** |
+| 1 — 50% | **120** | **170** | **175** |
+| 2 — 55% | **130** | **185** | **190** |
+| 3 — 60% | **140** | **200** | **205** |
 
 **Straight weight — no bands.** Mike dislikes banded barbell work. Bar speed is the governor: when speed visibly drops, the set is over.
 
@@ -66,6 +66,7 @@ status: current
 
 | Date | Variation | Result |
 |---|---|---|
+| 2027-01-01 | Box Squat | **315x3 PR, twice** (+10 over the 305 single; Feel 9) |
 | 2026-12-22 | Paused Squat | **235x3 PR** (+10 over 225x3) |
 | 2026-12-15 | Front Squat | **205x3 PR** (clean, as prescribed) |
 | 2026-11-27 | Sumo Deadlift | **315 PR** |
@@ -84,7 +85,7 @@ status: current
 | 2026-08-15 | Front Squat | 185x3 |
 | 2026-08-09 | Deficit Deadlift | 255x3 |
 
-**Eligible next** (3+ weeks clear): Box Squat. Paused Squat ran 12/22 (eligible again 1/12). Never run: **Rack/Pin Pulls** ⭐(newly unlocked), **Zercher Squat**.
+**Eligible next** (3+ weeks clear): Conventional Deadlift (11/3; retest the 345), Anderson Squat (11/11), Deficit Deadlift (11/18), Sumo Deadlift (11/27). Front Squat eligible again 1/5, Paused Squat 1/12, Box Squat 1/22. Never run: **Rack/Pin Pulls** ⭐(newly unlocked), **Zercher Squat**.
 
 > ✅ **Safety arms added 2026-09-19** — **Pin Press**, **Anderson Squat**, and **Rack/Pin Pulls** are now available and never run. All three are fresh stimulus and target lockout / dead-stop strength.
 
@@ -105,15 +106,15 @@ status: current
 
 ## Current status
 
-✅ **All three speed lifts run off tested maxes** — bench 235 (11/30), box squat 305 (10/19), deadlift 345 (11/3).
-⚠️ **Stalest ME lifts:** box squat (10/19), pin press (11/12). Rotate these in next. Close-grip refreshed 12/27 (205x3, ~87% of the 235 bench). Paused squat refreshed 12/22 (235x3, ~77% of the 305 box squat). Front squat refreshed 12/15 (205x3, ~67% of the 305 box squat). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
+✅ **Speed lifts** run off bench 235 (11/30, tested), box squat ~335 (estimated from 315x3 on 1/1; tested single still 305), deadlift 345 (11/3, likely stale).
+⚠️ **Stalest ME lifts:** conventional deadlift (11/3), pin press (11/12). Rotate these in next. Box squat refreshed 1/1 (315x3 twice). Close-grip refreshed 12/27 (205x3, ~87% of the 235 bench). Paused squat refreshed 12/22 (235x3, ~70% of the ~335 box squat estimate). Front squat refreshed 12/15 (205x3, ~61% of it). Floor press refreshed 12/17 (210x3, and 225x1 ≈ 96% of the 235 bench).
 ⚠️ **Most accessory weights are estimates or stale** — see [[Fitness/Progress/Accessory Working Weights]]. Ask for actual numbers.
-**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard). 12/17 ME Upper: 8. 12/19 DE Lower: 6 (went heavier than planned on the speed lifts). 12/20 DE Upper: 8. 12/22 ME Lower: 7 (paused squat 235x3 PR). 12/27 ME Upper: 7 (close-grip 205x3 PR; felt a bit weak after time off). 12/28 DE Lower: 8 (speed deads 215). 12/31 DE Upper: 7 (speed bench 135, felt good). 12/23 hot power Pilates: 6 (hard, had to stop; 256 cal vs his usual ~100–125).
-**Schedule:** 12/23 hot Pilates done (recovery, no lifting). 12/24 no workout (rest). 12/25 rest (Christmas drive to Youngstown and back). 12/26 recovery: 20 minutes on the walking pad, no lifting. ME Upper 12/27 done: close-grip bench 205x3 PR, Feel 7 (felt a bit weak after the days off), then DE Lower 12/28 (wave 3 of 3: squats 185, deadlifts 215; done, Feel 8), rest 12/29, 12/30 no workout (rest), DE Upper 12/31 done (speed bench 135, Feel 7), ME Lower 1/1 (box squat, test the 305 max), rest 1/2. KB swings and toes-to-bar were skipped 12/22 to save for Pilates.
+**Feel scores** started 2026-12-14 (DE Upper: 9). 12/15 ME Lower: 7 (front squats were hard). 12/17 ME Upper: 8. 12/19 DE Lower: 6 (went heavier than planned on the speed lifts). 12/20 DE Upper: 8. 12/22 ME Lower: 7 (paused squat 235x3 PR). 12/27 ME Upper: 7 (close-grip 205x3 PR; felt a bit weak after time off). 12/28 DE Lower: 8 (speed deads 215). 12/31 DE Upper: 7 (speed bench 135, felt good). 1/1 ME Lower: 9 (box squat 315x3 twice). 12/23 hot power Pilates: 6 (hard, had to stop; 256 cal vs his usual ~100–125).
+**Schedule:** 12/23 hot Pilates done (recovery, no lifting). 12/24 no workout (rest). 12/25 rest (Christmas drive to Youngstown and back). 12/26 recovery: 20 minutes on the walking pad, no lifting. ME Upper 12/27 done: close-grip bench 205x3 PR, Feel 7 (felt a bit weak after the days off), then DE Lower 12/28 (wave 3 of 3: squats 185, deadlifts 215; done, Feel 8), rest 12/29, 12/30 no workout (rest), DE Upper 12/31 done (speed bench 135, Feel 7), ME Lower 1/1 done (box squat 315x3 twice, PR, Feel 9), rest 1/2, ME Upper 1/3 (pin press, target 210x3). KB swings and toes-to-bar were skipped 12/22 to save for Pilates.
 **Equipment:** 45 lb dumbbells **arrived 12/19** — now used for DB press and lawnmowers at fewer reps (4 x 6–8, build up before going heavier). Arnold press stays 35s. **No curls with 45s** (Mike can't curl them, 12/19): curls stay half the sets at 25s, half at 35s. Ask Feel (1–10) after each session; it's the deload signal.
 
 **Weak points:**
-- **Bottom of the squat / forward lean** — Anderson squat 205x3 → 235x3 (11/11), now ~77% of the 305 box squat (was 72%). Paused squat 225x3 → 235x3 (12/22), also ~77%. Still the main lower-body focus.
+- **Bottom of the squat / forward lean** — Anderson squat 205x3 → 235x3 (11/11). Paused squat 225x3 → 235x3 (12/22). Both ~70% of the ~335 box squat estimate (1/1), ~77% of the old 305. Still the main lower-body focus.
 - **Off the floor** — deficit deadlift 275x3 → 290x3 (11/18), ~84% of the 345 conventional. Holding in the normal 85–90% range.
 
 **Health:** shin struck by the bar 12/11 — scabbed, cleared for deadlifts 12/14, keep it covered. Eye procedure 12/9 — no restrictions.

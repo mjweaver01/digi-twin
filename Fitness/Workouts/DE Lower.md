@@ -9,7 +9,7 @@
 
 ## Speed Box Squats
 10–12 x 2 — **wave the bar weight on a 3-session pendulum**
-- **Wave 1 = 50%, Wave 2 = 55%, Wave 3 = 60%** of current ME box squat (**305** as of 10/19 → 155 / 170 / 185), then reset
+- **Wave 1 = 50%, Wave 2 = 55%, Wave 3 = 60%** of current ME box squat (**~335 estimated** from 315x3 on 1/1/2027 → 170 / 185 / 200; tested single 305 on 10/19), then reset
 - Sit back onto bench, pause, explode up
 - 45–60s rest
 
